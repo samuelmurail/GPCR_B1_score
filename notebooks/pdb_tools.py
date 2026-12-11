@@ -1,14 +1,13 @@
 import os
 import pdb_cpp
-from pdb_cpp import rcsb, core, alignment
+from pdb_cpp import rcsb, core, alignment, geom
+from pdb_cpp.core import tmalign_ca
 
 
 def load_pdb_assembly(pdb_id, pdb_path):
     pdb_id = pdb_id.lower()
     pdb_file_path = os.path.join(pdb_path, f"{pdb_id}-assembly1.cif")
-    if os.path.exists(pdb_file_path):
-        print(f"PDB file {pdb_file_path} already exists. Using existing file.")
-    else:
+    if not os.path.exists(pdb_file_path):
         rcsb.download_structure(
             pdb_id,
             structure="biological_assembly",
@@ -17,6 +16,32 @@ def load_pdb_assembly(pdb_id, pdb_path):
             cache_dir=pdb_path,
             force_download=False)
     return pdb_cpp.Coor(pdb_file_path)
+
+
+def align_coor(prot_coor, ref_coor, chain_1, chain_2):
+    # Align the protein coordinates to the reference coordinates
+    
+    # rmsd_list, align_idx_1, align_idx_2 = core.align_seq_based(
+    #     prot_coor, ref_coor, chain_1=chain_1, chain_2=chain_2
+    # )
+
+    tm = tmalign_ca(
+        prot_coor,
+        ref_coor,
+        chain_1=chain_1,
+        chain_2=chain_2,
+        mm=0,
+        include_transform=True,
+    )
+
+    R = tm.rotation
+    t = tm.translation
+
+    # Apply x' = R x + t to the mobile structure coordinates
+    prot_coor.xyz = geom.apply_transform(prot_coor.xyz, R, t)
+
+    # print(f"L_ali={tm.L_ali}, RMSD={tm.rmsd:.3f}, TM1={tm.TM1:.4f}, TM2={tm.TM2:.4f}")
+    return tm.rmsd, tm.L_ali, tm.TM1, tm.TM2
 
 
 def compute_identity(seq1, seq2, print_alignment=False):
@@ -39,12 +64,3 @@ def compute_identity(seq1, seq2, print_alignment=False):
     identity = id_num / min(len(align_seqs[0]) - insert_num_1, len(align_seqs[1]) - insert_num_2)
     # coverage = (len(seq1) - insert_num_1) / len(seq1)
     return identity
-
-
-def align_coor(prot_coor, ref_coor, chain_1, chain_2):
-    # Align the protein coordinates to the reference coordinates
-    
-    rmsd_list, align_idx_1, align_idx_2 = core.align_seq_based(
-        prot_coor, ref_coor, chain_1=chain_1, chain_2=chain_2
-    )
-    return rmsd_list, align_idx_1, align_idx_2
