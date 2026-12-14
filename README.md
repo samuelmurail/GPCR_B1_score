@@ -22,3 +22,5 @@ conda create -n gpcr_b1_score python=3.13
 conda activate gpcr_b1_score
 pip install -r requirements.txt 
 ```
+
+Install the last git version of pdb_cpp.

@@ -9,7 +9,7 @@ amylin (Mouse)
 α-CGRP (Mouse)
 β-CGRP (Rat)
 calcitonin (Mouse)
-β-CGRP (Mouse)",Peptide,No,No,"Liang YL, Khoshouei M, Radjainia M, Zhang Y, Glukhova A, Tarrasch J, Thal DM, Furness SGB, Christopoulos G, Coudrat T, Danev R, Baumeister W, Miller LJ, Christopoulos A, Kobilka BK, Wootten D, Skiniotis G, Sexton PM",10.1038/NATURE22327,2017-05-03,E,0.34962406015037595,0.61682925066309,2.095573400417487,../data/align_pdb//5uz7_aligned.pdb,P30988,calcr_human
+β-CGRP (Mouse)",Peptide,No,No,"Liang YL, Khoshouei M, Radjainia M, Zhang Y, Glukhova A, Tarrasch J, Thal DM, Furness SGB, Christopoulos G, Coudrat T, Danev R, Baumeister W, Miller LJ, Christopoulos A, Kobilka BK, Wootten D, Skiniotis G, Sexton PM",10.1038/NATURE22327,2017-05-03,E,0.34962406015037595,0.6168292506630898,2.095573400417487,../data/align_pdb//5uz7_aligned.pdb,P30988,calcr_human
 calcr_human,CALCR,CT,Calcitonin,B1,Human,Cryo-EM,8F0J,-,2.0,R,Active,100,78,Gs,αs,DNGs: short isoform (Gnas2),58,"San45
 N-hexadecanoyl-L-glutamic acid","Peptide
 Small molecule",Agonist,,Nanobody-35,"Palmitic acid
@@ -27,7 +27,7 @@ amylin (Mouse)
 α-CGRP (Mouse)
 β-CGRP (Rat)
 calcitonin (Mouse)
-β-CGRP (Mouse)",Peptide,No,No,"Cao J, Belousoff MJ, Gerrard E, Danev R, Fletcher MM, Dal Maso E, Schreuder H, Lorenz K, Evers A, Tiwari G, Besenius M, Li Z, Johnson RM, Wootten D, Sexton PM",10.1038/S41589-023-01393-4,2023-08-02,B,0.3288409703504043,0.6641571028740646,3.1809971147585023,../data/align_pdb//8f0j_aligned.pdb,P30988,calcr_human
+β-CGRP (Mouse)",Peptide,No,No,"Cao J, Belousoff MJ, Gerrard E, Danev R, Fletcher MM, Dal Maso E, Schreuder H, Lorenz K, Evers A, Tiwari G, Besenius M, Li Z, Johnson RM, Wootten D, Sexton PM",10.1038/S41589-023-01393-4,2023-08-02,B,0.3288409703504043,0.6641571028740646,3.180997114758438,../data/align_pdb//8f0j_aligned.pdb,P30988,calcr_human
 calcr_human,CALCR,CT,Calcitonin,B1,Human,Cryo-EM,8F2B,-,2.0,R,Active,100,77,Gs,αs,DNGs: dominant-negative Gs protein,58,"pramlintide analogue San45
 N-hexadecanoyl-L-glutamic acid","Peptide
 Small molecule",Agonist,,"Nanobody-35
@@ -45,7 +45,7 @@ amylin (Mouse)
 α-CGRP (Mouse)
 β-CGRP (Rat)
 calcitonin (Mouse)
-β-CGRP (Mouse)",Peptide,No,No,"Cao J, Belousoff MJ, Gerrard E, Danev R, Fletcher MM, Dal Maso E, Schreuder H, Lorenz K, Evers A, Tiwari G, Besenius M, Li Z, Johnson RM, Wootten D, Sexton PM",10.1038/S41589-023-01393-4,2023-08-02,G,0.32791327913279134,0.684962870412487,3.3203923480757327,../data/align_pdb//8f2b_aligned.pdb,P30988,calcr_human
+β-CGRP (Mouse)",Peptide,No,No,"Cao J, Belousoff MJ, Gerrard E, Danev R, Fletcher MM, Dal Maso E, Schreuder H, Lorenz K, Evers A, Tiwari G, Besenius M, Li Z, Johnson RM, Wootten D, Sexton PM",10.1038/S41589-023-01393-4,2023-08-02,G,0.32791327913279134,0.6849628704124869,3.320392348075674,../data/align_pdb//8f2b_aligned.pdb,P30988,calcr_human
 calcr_human,CALCR,CT,Calcitonin,B1,Human,Cryo-EM,9BP3,-,2.2,R,Active,100,77,Gs,αs,DNGs: dominant-negative Gs protein,58,cagrilintide,Peptide,Agonist,,"Nanobody-35
 RAMP1","1-stearoyl-2-palmitoyl-sn-glycero-3-phosphocholine
 D-glcnac
@@ -72,7 +72,7 @@ amylin (Mouse)
 α-CGRP (Mouse)
 β-CGRP (Rat)
 calcitonin (Mouse)
-β-CGRP (Mouse)",Peptide,No,No,-,-,2025-04-23,C,0.3407202216066482,0.6588464494146158,2.9026903969401463,../data/align_pdb//9bq3_aligned.pdb,P30988,calcr_human
+β-CGRP (Mouse)",Peptide,No,No,-,-,2025-04-23,C,0.3407202216066482,0.6588464494146157,2.9026903969400566,../data/align_pdb//9bq3_aligned.pdb,P30988,calcr_human
 calcr_human,CALCR,CT,Calcitonin,B1,Human,Cryo-EM,9BUB,-,2.3,R,Active,100,77,Gs,αs,DNGs: DN Gs for active complex stability,58,cagrilintide,Peptide,Agonist,,Nanobody-35,1-stearoyl-2-palmitoyl-sn-glycero-3-phosphocholine,Other,Cofactor,"α-CGRP (Human)
 β-CGRP (Human)
 adrenomedullin (Human)
@@ -94,7 +94,7 @@ amylin (Mouse)
 α-CGRP (Mouse)
 β-CGRP (Rat)
 calcitonin (Mouse)
-β-CGRP (Mouse)",Peptide,No,No,"Gu YM, Yuan QN, Li X, He Q, Xu HE, Zhao LH",10.1038/S41401-025-01635-2,2026-05-27,E,0.32791327913279134,0.6567441285213517,2.8083573660521335,../data/align_pdb//9uwm_aligned.pdb,P30988,calcr_human
+β-CGRP (Mouse)",Peptide,No,No,"Gu YM, Yuan QN, Li X, He Q, Xu HE, Zhao LH",10.1038/S41401-025-01635-2,2026-05-27,E,0.32791327913279134,0.656744128521351,2.8083573660519283,../data/align_pdb//9uwm_aligned.pdb,P30988,calcr_human
 calcr_human,CALCR,CT,Calcitonin,B1,Human,Cryo-EM,9UWQ,-,3.1,R,Active,100,77,Gs,αs,"mDN-Gs: Gs/Gi1 chimera, 8 stability muts, Δ254-263",60,cagrilintide,Peptide,Agonist,,RAMP1,,,,"α-CGRP (Human)
 β-CGRP (Human)
 adrenomedullin (Human)
@@ -105,7 +105,7 @@ amylin (Mouse)
 α-CGRP (Mouse)
 β-CGRP (Rat)
 calcitonin (Mouse)
-β-CGRP (Mouse)",Peptide,No,No,"Gu YM, Yuan QN, Li X, He Q, Xu HE, Zhao LH",10.1038/S41401-025-01635-2,2026-05-27,F,0.32791327913279134,0.672373946037723,3.116836956388749,../data/align_pdb//9uwq_aligned.pdb,P30988,calcr_human
+β-CGRP (Mouse)",Peptide,No,No,"Gu YM, Yuan QN, Li X, He Q, Xu HE, Zhao LH",10.1038/S41401-025-01635-2,2026-05-27,F,0.32791327913279134,0.6723739460377228,3.1168369563887808,../data/align_pdb//9uwq_aligned.pdb,P30988,calcr_human
 calcr_human,CALCR,CT,Calcitonin,B1,Human,Cryo-EM,6NIY,-,3.3,R,Active,100,55,Gs,αs,Gs heterotrimer complex,43,CALCITONIN SALMON,Protein,Agonist,,Nanobody-35,,,,"α-CGRP (Human)
 β-CGRP (Human)
 adrenomedullin (Human)
@@ -116,7 +116,7 @@ amylin (Mouse)
 α-CGRP (Mouse)
 β-CGRP (Rat)
 calcitonin (Mouse)
-β-CGRP (Mouse)",Peptide,No,No,"Dal Maso E, Glukhova A, Zhu Y, Garcia-Nafria J, Tate CG, Atanasio S, Reynolds CA, Ramirez-Aportela E, Carazo JM, Hick CA, Furness SGB, Hay DL, Liang YL, Miller LJ, Christopoulos A, Wang MW, Wootten D, Sexton PM",10.1021/ACSPTSCI.8B00056,2019-01-23,C,0.3448275862068966,0.6240865372279949,2.1834847438714826,../data/align_pdb//6niy_aligned.pdb,P30988,calcr_human
+β-CGRP (Mouse)",Peptide,No,No,"Dal Maso E, Glukhova A, Zhu Y, Garcia-Nafria J, Tate CG, Atanasio S, Reynolds CA, Ramirez-Aportela E, Carazo JM, Hick CA, Furness SGB, Hay DL, Liang YL, Miller LJ, Christopoulos A, Wang MW, Wootten D, Sexton PM",10.1021/ACSPTSCI.8B00056,2019-01-23,C,0.3448275862068966,0.6240865372279949,2.1834847438714564,../data/align_pdb//6niy_aligned.pdb,P30988,calcr_human
 calcr_human,CALCR,CT,Calcitonin,B1,Human,Cryo-EM,7TYF,-,2.2,R,Active,100,77,Gs,αs,DN heterotrimeric Gs (DNGs),58,rat amylin,Peptide,Agonist,,"Nanobody-35
 RAMP1","Palmitic acid
 1-stearoyl-2-palmitoyl-sn-glycero-3-phosphocholine
@@ -133,7 +133,7 @@ amylin (Mouse)
 α-CGRP (Mouse)
 β-CGRP (Rat)
 calcitonin (Mouse)
-β-CGRP (Mouse)",Peptide,No,No,"Cao J, Belousoff MJ, Liang YL, Johnson RM, Josephs TM, Fletcher MM, Christopoulos A, Hay DL, Danev R, Wootten D, Sexton PM",10.1126/SCIENCE.ABM9609,2022-03-23,G,0.329700272479564,0.6724893322350818,3.2284489087456936,../data/align_pdb//7tyf_aligned.pdb,P30988,calcr_human
+β-CGRP (Mouse)",Peptide,No,No,"Cao J, Belousoff MJ, Liang YL, Johnson RM, Josephs TM, Fletcher MM, Christopoulos A, Hay DL, Danev R, Wootten D, Sexton PM",10.1126/SCIENCE.ABM9609,2022-03-23,G,0.329700272479564,0.6724893322350814,3.2284489087456003,../data/align_pdb//7tyf_aligned.pdb,P30988,calcr_human
 calcr_human,CALCR,CT,Calcitonin,B1,Human,Cryo-EM,7TYH,-,3.3,R,Active,100,77,Gs,αs,Dominant-negative Gs (DNGs),58,calcitonin (Human),Peptide,Agonist,,"Nanobody-35
 RAMP2",,,,"α-CGRP (Human)
 β-CGRP (Human)
@@ -145,7 +145,7 @@ amylin (Mouse)
 α-CGRP (Mouse)
 β-CGRP (Rat)
 calcitonin (Mouse)
-β-CGRP (Mouse)",Peptide,No,No,"Cao J, Belousoff MJ, Liang YL, Johnson RM, Josephs TM, Fletcher MM, Christopoulos A, Hay DL, Danev R, Wootten D, Sexton PM",10.1126/SCIENCE.ABM9609,2022-03-23,G,0.32791327913279134,0.6606609485913485,2.962335268805608,../data/align_pdb//7tyh_aligned.pdb,P30988,calcr_human
+β-CGRP (Mouse)",Peptide,No,No,"Cao J, Belousoff MJ, Liang YL, Johnson RM, Josephs TM, Fletcher MM, Christopoulos A, Hay DL, Danev R, Wootten D, Sexton PM",10.1126/SCIENCE.ABM9609,2022-03-23,G,0.32791327913279134,0.6606609485913483,2.962335268805608,../data/align_pdb//7tyh_aligned.pdb,P30988,calcr_human
 calcr_human,CALCR,CT,Calcitonin,B1,Human,Cryo-EM,7TYI,-,3.3,R,Active,100,77,Gs,αs,DN Gs (DNGs) with stabilizing mutations,58,Islet amyloid polypeptide,Peptide,Agonist,,Nanobody-35,"Palmitic acid
 D-glcnac","Lipid
 Other",Cofactor,"α-CGRP (Human)
@@ -158,7 +158,7 @@ amylin (Mouse)
 α-CGRP (Mouse)
 β-CGRP (Rat)
 calcitonin (Mouse)
-β-CGRP (Mouse)",Peptide,No,No,"Cao J, Belousoff MJ, Liang YL, Johnson RM, Josephs TM, Fletcher MM, Christopoulos A, Hay DL, Danev R, Wootten D, Sexton PM",10.1126/SCIENCE.ABM9609,2022-03-30,F,0.33242506811989103,0.6567236446890565,2.961458824327545,../data/align_pdb//7tyi_aligned.pdb,P30988,calcr_human
+β-CGRP (Mouse)",Peptide,No,No,"Cao J, Belousoff MJ, Liang YL, Johnson RM, Josephs TM, Fletcher MM, Christopoulos A, Hay DL, Danev R, Wootten D, Sexton PM",10.1126/SCIENCE.ABM9609,2022-03-30,F,0.33242506811989103,0.6567236446890564,2.9614588243276336,../data/align_pdb//7tyi_aligned.pdb,P30988,calcr_human
 calcr_human,CALCR,CT,Calcitonin,B1,Human,Cryo-EM,7TYL,-,3.3,R,Active,100,77,Gs,αs,DNGs: dominant-negative Gs protein,58,rat amylin,Peptide,Agonist,,Nanobody-35,,,,"α-CGRP (Human)
 β-CGRP (Human)
 adrenomedullin (Human)
@@ -169,7 +169,7 @@ amylin (Mouse)
 α-CGRP (Mouse)
 β-CGRP (Rat)
 calcitonin (Mouse)
-β-CGRP (Mouse)",Peptide,No,No,"Cao J, Belousoff MJ, Liang YL, Johnson RM, Josephs TM, Fletcher MM, Christopoulos A, Hay DL, Danev R, Wootten D, Sexton PM",10.1126/SCIENCE.ABM9609,2022-03-23,F,0.32791327913279134,0.6620088942984558,2.7954122284185026,../data/align_pdb//7tyl_aligned.pdb,P30988,calcr_human
+β-CGRP (Mouse)",Peptide,No,No,"Cao J, Belousoff MJ, Liang YL, Johnson RM, Josephs TM, Fletcher MM, Christopoulos A, Hay DL, Danev R, Wootten D, Sexton PM",10.1126/SCIENCE.ABM9609,2022-03-23,F,0.32791327913279134,0.662008894298456,2.7954122284184466,../data/align_pdb//7tyl_aligned.pdb,P30988,calcr_human
 calcr_human,CALCR,CT,Calcitonin,B1,Human,Cryo-EM,7TYN,-,2.6,R,Active,100,78,Gs,αs,DNGs: dominant-negative Gs protein,58,CALCITONIN SALMON,Protein,Agonist,,Nanobody-35,"Palmitic acid
 1-stearoyl-2-palmitoyl-sn-glycero-3-phosphocholine
 D-glcnac
@@ -184,7 +184,7 @@ amylin (Mouse)
 α-CGRP (Mouse)
 β-CGRP (Rat)
 calcitonin (Mouse)
-β-CGRP (Mouse)",Peptide,No,No,"Cao J, Belousoff MJ, Liang YL, Johnson RM, Josephs TM, Fletcher MM, Christopoulos A, Hay DL, Danev R, Wootten D, Sexton PM",10.1126/SCIENCE.ABM9609,2022-03-30,B,0.32439678284182305,0.6762772648900142,2.9449272890209612,../data/align_pdb//7tyn_aligned.pdb,P30988,calcr_human
+β-CGRP (Mouse)",Peptide,No,No,"Cao J, Belousoff MJ, Liang YL, Johnson RM, Josephs TM, Fletcher MM, Christopoulos A, Hay DL, Danev R, Wootten D, Sexton PM",10.1126/SCIENCE.ABM9609,2022-03-30,B,0.32439678284182305,0.6762772648900143,2.944927289020893,../data/align_pdb//7tyn_aligned.pdb,P30988,calcr_human
 calcr_human,CALCR,CT,Calcitonin,B1,Human,Cryo-EM,7TYO,-,2.7,R,Active,100,75,Gs,αs,DNGs: DN Gs for stabilization,58,calcitonin (Human),Peptide,Agonist,,Nanobody-35,"D-glcnac
 Cholesterol hemisuccinate","Lipid
 Other",,"α-CGRP (Human)
@@ -197,7 +197,7 @@ amylin (Mouse)
 α-CGRP (Mouse)
 β-CGRP (Rat)
 calcitonin (Mouse)
-β-CGRP (Mouse)",Peptide,No,No,"Cao J, Belousoff MJ, Liang YL, Johnson RM, Josephs TM, Fletcher MM, Christopoulos A, Hay DL, Danev R, Wootten D, Sexton PM",10.1126/SCIENCE.ABM9609,2022-03-23,F,0.3370473537604457,0.6731304534983552,3.4661720741532114,../data/align_pdb//7tyo_aligned.pdb,P30988,calcr_human
+β-CGRP (Mouse)",Peptide,No,No,"Cao J, Belousoff MJ, Liang YL, Johnson RM, Josephs TM, Fletcher MM, Christopoulos A, Hay DL, Danev R, Wootten D, Sexton PM",10.1126/SCIENCE.ABM9609,2022-03-23,F,0.3370473537604457,0.6731304534983552,3.466172074152954,../data/align_pdb//7tyo_aligned.pdb,P30988,calcr_human
 calcr_human,CALCR,CT,Calcitonin,B1,Human,Cryo-EM,7TYW,-,3.0,R,Active,100,78,Gs,αs,DNGs: dominant-negative Gs protein,58,CALCITONIN SALMON,Protein,Agonist,,"Nanobody-35
 RAMP1","Palmitic acid
 D-glcnac
@@ -212,7 +212,7 @@ amylin (Mouse)
 α-CGRP (Mouse)
 β-CGRP (Rat)
 calcitonin (Mouse)
-β-CGRP (Mouse)",Peptide,No,No,"Cao J, Belousoff MJ, Liang YL, Johnson RM, Josephs TM, Fletcher MM, Christopoulos A, Hay DL, Danev R, Wootten D, Sexton PM",10.1126/SCIENCE.ABM9609,2022-03-23,C,0.32972972972972975,0.6710764557915395,3.5295829267760928,../data/align_pdb//7tyw_aligned.pdb,P30988,calcr_human
+β-CGRP (Mouse)",Peptide,No,No,"Cao J, Belousoff MJ, Liang YL, Johnson RM, Josephs TM, Fletcher MM, Christopoulos A, Hay DL, Danev R, Wootten D, Sexton PM",10.1126/SCIENCE.ABM9609,2022-03-23,C,0.32972972972972975,0.6710764557915394,3.5295829267762624,../data/align_pdb//7tyw_aligned.pdb,P30988,calcr_human
 calcr_human,CALCR,CT,Calcitonin,B1,Human,Cryo-EM,7TYX,-,2.5,R,Active,100,77,Gs,αs,DNGs: dominant-negative Gs protein,59,rat amylin,Peptide,Agonist,,"Nanobody-35
 RAMP2","Palmitic acid
 D-glcnac
@@ -227,7 +227,7 @@ amylin (Mouse)
 α-CGRP (Mouse)
 β-CGRP (Rat)
 calcitonin (Mouse)
-β-CGRP (Mouse)",Peptide,No,No,"Cao J, Belousoff MJ, Liang YL, Johnson RM, Josephs TM, Fletcher MM, Christopoulos A, Hay DL, Danev R, Wootten D, Sexton PM",10.1126/SCIENCE.ABM9609,2022-03-30,C,0.33424657534246577,0.6645404066241236,3.0526360765501,../data/align_pdb//7tyx_aligned.pdb,P30988,calcr_human
+β-CGRP (Mouse)",Peptide,No,No,"Cao J, Belousoff MJ, Liang YL, Johnson RM, Josephs TM, Fletcher MM, Christopoulos A, Hay DL, Danev R, Wootten D, Sexton PM",10.1126/SCIENCE.ABM9609,2022-03-30,C,0.33424657534246577,0.6645404066241237,3.052636076549999,../data/align_pdb//7tyx_aligned.pdb,P30988,calcr_human
 calcr_human,CALCR,CT,Calcitonin,B1,Human,Cryo-EM,7TYY,-,3.0,R,Active,100,77,Gs,αs,DNGs: dominant-negative Gs protein,58,CALCITONIN SALMON,Protein,Agonist,,"Nanobody-35
 RAMP2","Palmitic acid
 D-glcnac
@@ -242,7 +242,7 @@ amylin (Mouse)
 α-CGRP (Mouse)
 β-CGRP (Rat)
 calcitonin (Mouse)
-β-CGRP (Mouse)",Peptide,No,No,"Cao J, Belousoff MJ, Liang YL, Johnson RM, Josephs TM, Fletcher MM, Christopoulos A, Hay DL, Danev R, Wootten D, Sexton PM",10.1126/SCIENCE.ABM9609,2022-03-23,C,0.33424657534246577,0.6623319164399532,3.3095610951454497,../data/align_pdb//7tyy_aligned.pdb,P30988,calcr_human
+β-CGRP (Mouse)",Peptide,No,No,"Cao J, Belousoff MJ, Liang YL, Johnson RM, Josephs TM, Fletcher MM, Christopoulos A, Hay DL, Danev R, Wootten D, Sexton PM",10.1126/SCIENCE.ABM9609,2022-03-23,C,0.33424657534246577,0.6623319164399529,3.309561095145357,../data/align_pdb//7tyy_aligned.pdb,P30988,calcr_human
 calcr_human,CALCR,CT,Calcitonin,B1,Human,Cryo-EM,7TZF,-,2.4,R,Active,100,77,Gs,αs,DNGs: dominant-negative Gs protein,59,rat amylin,Peptide,Agonist,,"Nanobody-35
 RAMP3","Palmitic acid
 D-glcnac
@@ -257,7 +257,7 @@ amylin (Mouse)
 α-CGRP (Mouse)
 β-CGRP (Rat)
 calcitonin (Mouse)
-β-CGRP (Mouse)",Peptide,No,No,"Cao J, Belousoff MJ, Liang YL, Johnson RM, Josephs TM, Fletcher MM, Christopoulos A, Hay DL, Danev R, Wootten D, Sexton PM",10.1126/SCIENCE.ABM9609,2022-03-23,C,0.329700272479564,0.6701263608237867,3.3590588545773032,../data/align_pdb//7tzf_aligned.pdb,P30988,calcr_human
+β-CGRP (Mouse)",Peptide,No,No,"Cao J, Belousoff MJ, Liang YL, Johnson RM, Josephs TM, Fletcher MM, Christopoulos A, Hay DL, Danev R, Wootten D, Sexton PM",10.1126/SCIENCE.ABM9609,2022-03-23,C,0.329700272479564,0.6701263608237865,3.3590588545773334,../data/align_pdb//7tzf_aligned.pdb,P30988,calcr_human
 calcr_human,CALCR,CT,Calcitonin,B1,Human,Cryo-EM,8F0K,-,1.9,R,Active,100,77,Gs,αs,DNGs: dominant-negative Gs protein,58,San385,Peptide,Agonist,,"Nanobody-35
 RAMP3","D-glcnac
 Palmitic acid
@@ -274,7 +274,7 @@ amylin (Mouse)
 α-CGRP (Mouse)
 β-CGRP (Rat)
 calcitonin (Mouse)
-β-CGRP (Mouse)",Peptide,No,No,"Cao J, Belousoff MJ, Gerrard E, Danev R, Fletcher MM, Dal Maso E, Schreuder H, Lorenz K, Evers A, Tiwari G, Besenius M, Li Z, Johnson RM, Wootten D, Sexton PM",10.1038/S41589-023-01393-4,2023-08-02,C,0.32791327913279134,0.6717981767508293,3.4189701099617773,../data/align_pdb//8f0k_aligned.pdb,P30988,calcr_human
+β-CGRP (Mouse)",Peptide,No,No,"Cao J, Belousoff MJ, Gerrard E, Danev R, Fletcher MM, Dal Maso E, Schreuder H, Lorenz K, Evers A, Tiwari G, Besenius M, Li Z, Johnson RM, Wootten D, Sexton PM",10.1038/S41589-023-01393-4,2023-08-02,C,0.32791327913279134,0.6717981767508298,3.418970109961748,../data/align_pdb//8f0k_aligned.pdb,P30988,calcr_human
 calcr_human,CALCR,CT,Calcitonin,B1,Human,Cryo-EM,8F2A,-,2.2,R,Active,100,77,Gs,αs,DNGs: dominant-negative Gs protein,59,San385,Peptide,Agonist,,"Nanobody-35
 RAMP3",D-glcnac,Other,,"α-CGRP (Human)
 β-CGRP (Human)
@@ -286,7 +286,7 @@ amylin (Mouse)
 α-CGRP (Mouse)
 β-CGRP (Rat)
 calcitonin (Mouse)
-β-CGRP (Mouse)",Peptide,No,No,"Cao J, Belousoff MJ, Gerrard E, Danev R, Fletcher MM, Dal Maso E, Schreuder H, Lorenz K, Evers A, Tiwari G, Besenius M, Li Z, Johnson RM, Wootten D, Sexton PM",10.1038/S41589-023-01393-4,2023-08-02,C,0.32791327913279134,0.688738467783033,3.311589335356614,../data/align_pdb//8f2a_aligned.pdb,P30988,calcr_human
+β-CGRP (Mouse)",Peptide,No,No,"Cao J, Belousoff MJ, Gerrard E, Danev R, Fletcher MM, Dal Maso E, Schreuder H, Lorenz K, Evers A, Tiwari G, Besenius M, Li Z, Johnson RM, Wootten D, Sexton PM",10.1038/S41589-023-01393-4,2023-08-02,C,0.32791327913279134,0.6887384677830329,3.311589335356585,../data/align_pdb//8f2a_aligned.pdb,P30988,calcr_human
 calcr_human,CALCR,CT,Calcitonin,B1,Human,Cryo-EM,9AUC,-,2.4,R,Active,100,77,Gs,αs,DN Gs: G226A mutation,59,Calcitonin gene-related peptide 1,Peptide,Agonist,,"Nanobody-35
 RAMP1","Palmitic acid
 Cholesterol hemisuccinate
@@ -301,7 +301,7 @@ amylin (Mouse)
 α-CGRP (Mouse)
 β-CGRP (Rat)
 calcitonin (Mouse)
-β-CGRP (Mouse)",Peptide,No,No,"Cao J, Belousoff MJ, Danev R, Christopoulos A, Wootten D, Sexton PM",10.1021/ACS.BIOCHEM.4C00114,2024-04-24,G,0.328804347826087,0.6769887438117231,3.321406023344086,../data/align_pdb//9auc_aligned.pdb,P30988,calcr_human
+β-CGRP (Mouse)",Peptide,No,No,"Cao J, Belousoff MJ, Danev R, Christopoulos A, Wootten D, Sexton PM",10.1021/ACS.BIOCHEM.4C00114,2024-04-24,G,0.328804347826087,0.6769887438117227,3.3214060233440263,../data/align_pdb//9auc_aligned.pdb,P30988,calcr_human
 calcr_human,CALCR,CT,Calcitonin,B1,Human,Cryo-EM,9BLB,-,3.2,R,Active,100,75,Gs,αs,DNGs: dominant-negative Gs protein,57,Cagrilintide backbone (non-acylated),Peptide,Agonist,,Nanobody-35,,,,"α-CGRP (Human)
 β-CGRP (Human)
 adrenomedullin (Human)
@@ -312,7 +312,7 @@ amylin (Mouse)
 α-CGRP (Mouse)
 β-CGRP (Rat)
 calcitonin (Mouse)
-β-CGRP (Mouse)",Peptide,No,No,"Cao J, Belousoff MJ, Johnson RM, Keov P, Mariam Z, Deganutti G, Christopoulos G, Hick CA, Reedtz-Runge S, Glendorf T, Ballarin-Gonzalez B, Raun K, Bayly-Jones C, Wootten D, Sexton PM",10.1038/S41467-025-58680-Y,2025-04-16,B,0.3333333333333333,0.6566725242515608,2.7644627294539457,../data/align_pdb//9blb_aligned.pdb,P30988,calcr_human
+β-CGRP (Mouse)",Peptide,No,No,"Cao J, Belousoff MJ, Johnson RM, Keov P, Mariam Z, Deganutti G, Christopoulos G, Hick CA, Reedtz-Runge S, Glendorf T, Ballarin-Gonzalez B, Raun K, Bayly-Jones C, Wootten D, Sexton PM",10.1038/S41467-025-58680-Y,2025-04-16,B,0.3333333333333333,0.6566725242515609,2.76446272945425,../data/align_pdb//9blb_aligned.pdb,P30988,calcr_human
 calcr_human,CALCR,CT,Calcitonin,B1,Human,Cryo-EM,9BLC,-,3.3,R,Active,100,78,Gs,αs,DN Gs protein,58,Cagrilintide backbone (non-acylated),Peptide,Agonist,,Nanobody-35,,,,"α-CGRP (Human)
 β-CGRP (Human)
 adrenomedullin (Human)
@@ -323,7 +323,7 @@ amylin (Mouse)
 α-CGRP (Mouse)
 β-CGRP (Rat)
 calcitonin (Mouse)
-β-CGRP (Mouse)",Peptide,No,No,"Cao J, Belousoff MJ, Johnson RM, Keov P, Mariam Z, Deganutti G, Christopoulos G, Hick CA, Reedtz-Runge S, Glendorf T, Ballarin-Gonzalez B, Raun K, Bayly-Jones C, Wootten D, Sexton PM",10.1038/S41467-025-58680-Y,2025-04-16,B,0.32432432432432434,0.6661863689968734,3.1538596472769753,../data/align_pdb//9blc_aligned.pdb,P30988,calcr_human
+β-CGRP (Mouse)",Peptide,No,No,"Cao J, Belousoff MJ, Johnson RM, Keov P, Mariam Z, Deganutti G, Christopoulos G, Hick CA, Reedtz-Runge S, Glendorf T, Ballarin-Gonzalez B, Raun K, Bayly-Jones C, Wootten D, Sexton PM",10.1038/S41467-025-58680-Y,2025-04-16,B,0.32432432432432434,0.6661863689968736,3.1538596472768456,../data/align_pdb//9blc_aligned.pdb,P30988,calcr_human
 calcr_human,CALCR,CT,Calcitonin,B1,Human,Cryo-EM,9BLW,-,3.2,R,Active,100,77,Gs,αs,DNGs: dominant-negative Gs protein,58,Cagrilintide backbone (non-acylated),Peptide,Agonist,,"Nanobody-35
 RAMP1",D-glcnac,Other,,"α-CGRP (Human)
 β-CGRP (Human)
@@ -335,7 +335,7 @@ amylin (Mouse)
 α-CGRP (Mouse)
 β-CGRP (Rat)
 calcitonin (Mouse)
-β-CGRP (Mouse)",Peptide,No,No,"Cao J, Belousoff MJ, Johnson RM, Keov P, Mariam Z, Deganutti G, Christopoulos G, Hick CA, Reedtz-Runge S, Glendorf T, Ballarin-Gonzalez B, Raun K, Bayly-Jones C, Wootten D, Sexton PM",10.1038/S41467-025-58680-Y,2025-04-16,G,0.3315068493150685,0.6647579257256289,3.158722454478209,../data/align_pdb//9blw_aligned.pdb,P30988,calcr_human
+β-CGRP (Mouse)",Peptide,No,No,"Cao J, Belousoff MJ, Johnson RM, Keov P, Mariam Z, Deganutti G, Christopoulos G, Hick CA, Reedtz-Runge S, Glendorf T, Ballarin-Gonzalez B, Raun K, Bayly-Jones C, Wootten D, Sexton PM",10.1038/S41467-025-58680-Y,2025-04-16,G,0.3315068493150685,0.6647579257256289,3.158722454478177,../data/align_pdb//9blw_aligned.pdb,P30988,calcr_human
 calcr_human,CALCR,CT,Calcitonin,B1,Human,Cryo-EM,9BTW,-,3.0,R,Active,100,77,Gs,αs,DNGs: dominant-negative Gs protein,59,cagrilintide,Peptide,Agonist,,"Nanobody-35
 RAMP3",D-glcnac,Other,,"α-CGRP (Human)
 β-CGRP (Human)
@@ -347,7 +347,7 @@ amylin (Mouse)
 α-CGRP (Mouse)
 β-CGRP (Rat)
 calcitonin (Mouse)
-β-CGRP (Mouse)",Peptide,No,No,"Cao J, Belousoff MJ, Johnson RM, Keov P, Mariam Z, Deganutti G, Christopoulos G, Hick CA, Reedtz-Runge S, Glendorf T, Ballarin-Gonzalez B, Raun K, Bayly-Jones C, Wootten D, Sexton PM",10.1038/S41467-025-58680-Y,2025-04-16,C,0.32791327913279134,0.6683187951061423,3.307620928663738,../data/align_pdb//9btw_aligned.pdb,P30988,calcr_human
+β-CGRP (Mouse)",Peptide,No,No,"Cao J, Belousoff MJ, Johnson RM, Keov P, Mariam Z, Deganutti G, Christopoulos G, Hick CA, Reedtz-Runge S, Glendorf T, Ballarin-Gonzalez B, Raun K, Bayly-Jones C, Wootten D, Sexton PM",10.1038/S41467-025-58680-Y,2025-04-16,C,0.32791327913279134,0.6683187951061421,3.307620928663555,../data/align_pdb//9btw_aligned.pdb,P30988,calcr_human
 calcr_human,CALCR,CT,Calcitonin,B1,Human,Cryo-EM,9BUC,-,3.4,R,Active,100,76,Gs,αs,DNGs: dominant-negative Gs protein,58,cagrilintide,Peptide,Agonist,,Nanobody-35,,,,"α-CGRP (Human)
 β-CGRP (Human)
 adrenomedullin (Human)
@@ -358,7 +358,7 @@ amylin (Mouse)
 α-CGRP (Mouse)
 β-CGRP (Rat)
 calcitonin (Mouse)
-β-CGRP (Mouse)",Peptide,No,No,-,-,2025-04-23,B,0.33240997229916897,0.6670962217182831,2.788427765736376,../data/align_pdb//9buc_aligned.pdb,P30988,calcr_human
+β-CGRP (Mouse)",Peptide,No,No,-,-,2025-04-23,B,0.33240997229916897,0.6670962217182831,2.788427765736339,../data/align_pdb//9buc_aligned.pdb,P30988,calcr_human
 calcr_human,CALCR,CT,Calcitonin,B1,Human,Cryo-EM,9BUD,-,2.5,R,Active,100,77,Gs,αs,DNGs: dominant-negative Gs protein,58,cagrilintide,Peptide,Agonist,,Nanobody-35,,,,"α-CGRP (Human)
 β-CGRP (Human)
 adrenomedullin (Human)
@@ -369,7 +369,7 @@ amylin (Mouse)
 α-CGRP (Mouse)
 β-CGRP (Rat)
 calcitonin (Mouse)
-β-CGRP (Mouse)",Peptide,No,No,-,-,2025-04-23,B,0.32786885245901637,0.6561288560815315,3.04853065119646,../data/align_pdb//9bud_aligned.pdb,P30988,calcr_human
+β-CGRP (Mouse)",Peptide,No,No,-,-,2025-04-23,B,0.32786885245901637,0.6561288560815315,3.048530651196528,../data/align_pdb//9bud_aligned.pdb,P30988,calcr_human
 calcr_human,CALCR,CT,Calcitonin,B1,Human,Cryo-EM,9BUE,-,3.6,R,Active,100,77,Gs,αs,DNGs: dominant-negative Gs protein,58,cagrilintide,Peptide,Agonist,,Nanobody-35,,,,"α-CGRP (Human)
 β-CGRP (Human)
 adrenomedullin (Human)
@@ -380,19 +380,19 @@ amylin (Mouse)
 α-CGRP (Mouse)
 β-CGRP (Rat)
 calcitonin (Mouse)
-β-CGRP (Mouse)",Peptide,No,No,"Cao J, Belousoff MJ, Johnson RM, Keov P, Mariam Z, Deganutti G, Christopoulos G, Hick CA, Reedtz-Runge S, Glendorf T, Ballarin-Gonzalez B, Raun K, Bayly-Jones C, Wootten D, Sexton PM",10.1038/S41467-025-58680-Y,2025-04-16,F,0.3251366120218579,0.6625877754622743,3.2063021362747897,../data/align_pdb//9bue_aligned.pdb,P30988,calcr_human
+β-CGRP (Mouse)",Peptide,No,No,"Cao J, Belousoff MJ, Johnson RM, Keov P, Mariam Z, Deganutti G, Christopoulos G, Hick CA, Reedtz-Runge S, Glendorf T, Ballarin-Gonzalez B, Raun K, Bayly-Jones C, Wootten D, Sexton PM",10.1038/S41467-025-58680-Y,2025-04-16,F,0.3251366120218579,0.6625877754622741,3.2063021362749176,../data/align_pdb//9bue_aligned.pdb,P30988,calcr_human
 calrl_human,CALCRL,calcitonin -like,Calcitonin,B1,Human,Cryo-EM,6E3Y,/structure/refined/6E3Y,3.3,R,Active,100,75,Gs,αs,DNGs: DN Gs for signaling complex stability,48,calcitonin gene-related peptide 1,Peptide,Agonist,,"Nanobody-35
-RAMP1",,,,,,No,No,"Liang YL, Khoshouei M, Deganutti G, Glukhova A, Koole C, Peat TS, Radjainia M, Plitzko JM, Baumeister W, Miller LJ, Hay DL, Christopoulos A, Reynolds CA, Wootten D, Sexton PM",10.1038/S41586-018-0535-Y,2018-09-19,F,0.3251366120218579,0.6659232171151331,3.2891000651496873,../data/align_pdb//6e3y_aligned.pdb,Q16602,calrl_human
+RAMP1",,,,,,No,No,"Liang YL, Khoshouei M, Deganutti G, Glukhova A, Koole C, Peat TS, Radjainia M, Plitzko JM, Baumeister W, Miller LJ, Hay DL, Christopoulos A, Reynolds CA, Wootten D, Sexton PM",10.1038/S41586-018-0535-Y,2018-09-19,F,0.3251366120218579,0.665923217115133,3.289100065149963,../data/align_pdb//6e3y_aligned.pdb,Q16602,calrl_human
 calrl_human,CALCRL,calcitonin -like,Calcitonin,B1,Human,Cryo-EM,6UUN,/structure/refined/6UUN,3.0,R,Active,100,76,Gs,αs,DNGs: dominant-negative Gs protein,48,adrenomedullin,Peptide,Agonist,,"Nanobody-35
-RAMP2",,,,,,No,No,"Liang YL, Belousoff MJ, Fletcher MM, Zhang X, Khoshouei M, Deganutti G, Koole C, Furness SGB, Miller LJ, Hay DL, Christopoulos A, Reynolds CA, Danev R, Wootten D, Sexton PM",10.1021/ACSPTSCI.9B00080,2020-03-25,G,0.3251366120218579,0.6652187866073028,3.496787677443472,../data/align_pdb//6uun_aligned.pdb,Q16602,calrl_human
+RAMP2",,,,,,No,No,"Liang YL, Belousoff MJ, Fletcher MM, Zhang X, Khoshouei M, Deganutti G, Koole C, Furness SGB, Miller LJ, Hay DL, Christopoulos A, Reynolds CA, Danev R, Wootten D, Sexton PM",10.1021/ACSPTSCI.9B00080,2020-03-25,G,0.3251366120218579,0.665218786607303,3.496787677443671,../data/align_pdb//6uun_aligned.pdb,Q16602,calrl_human
 calrl_human,CALCRL,calcitonin -like,Calcitonin,B1,Human,Cryo-EM,6UUS,/structure/refined/6UUS,2.4,R,Active,100,73,Gs,αs,DN Gs (DNGs): A366S mutation,48,ADM,Peptide,Agonist,,"Nanobody-35
-RAMP3",,,,,,No,No,"Liang YL, Belousoff MJ, Fletcher MM, Zhang X, Khoshouei M, Deganutti G, Koole C, Furness SGB, Miller LJ, Hay DL, Christopoulos A, Reynolds CA, Danev R, Wootten D, Sexton PM",10.1021/ACSPTSCI.9B00080,2020-04-01,F,0.3251366120218579,0.666231953383465,3.3332563899295997,../data/align_pdb//6uus_aligned.pdb,Q16602,calrl_human
+RAMP3",,,,,,No,No,"Liang YL, Belousoff MJ, Fletcher MM, Zhang X, Khoshouei M, Deganutti G, Koole C, Furness SGB, Miller LJ, Hay DL, Christopoulos A, Reynolds CA, Danev R, Wootten D, Sexton PM",10.1021/ACSPTSCI.9B00080,2020-04-01,F,0.3251366120218579,0.6662319533834647,3.3332563899295997,../data/align_pdb//6uus_aligned.pdb,Q16602,calrl_human
 calrl_human,CALCRL,calcitonin -like,Calcitonin,B1,Human,Cryo-EM,6UVA,-,2.3,R,Active,100,74,Gs,αs,DNGs: mutations incl A366S,48,ADM2 (Adrenomedullin 2 / Intermedin),Peptide,Agonist,,"Nanobody-35
-RAMP3",,,,,,No,No,"Liang YL, Belousoff MJ, Fletcher MM, Zhang X, Khoshouei M, Deganutti G, Koole C, Furness SGB, Miller LJ, Hay DL, Christopoulos A, Reynolds CA, Danev R, Wootten D, Sexton PM",10.1021/ACSPTSCI.9B00080,2020-04-01,G,0.3251366120218579,0.6849632524067486,3.2352161022589625,../data/align_pdb//6uva_aligned.pdb,Q16602,calrl_human
-calrl_human,CALCRL,calcitonin -like,Calcitonin,B1,Human,Cryo-EM,7KNT,/structure/refined/7KNT,3.1,R,Inactive,8,73,-,-,-,-,Apo (no ligand),,,,RAMP1,,,,,,No,No,"Josephs TM, Belousoff MJ, Liang YL, Piper SJ, Cao J, Garama DJ, Leach K, Gregory KJ, Christopoulos A, Hay DL, Danev R, Wootten D, Sexton PM",10.1126/SCIENCE.ABF7258,2021-02-24,B,0.3225806451612903,0.6075651165437216,4.2495726023126945,../data/align_pdb//7knt_aligned.pdb,Q16602,calrl_human
-calrl_human,CALCRL,calcitonin -like,Calcitonin,B1,Human,Cryo-EM,9MNI,-,4.1,R,Inactive,8,73,-,-,-,-,dC2_050,Protein,Antagonist,,RAMP1,,,,,,No,No,"Muratspahic E, Feldman D, Kim DE, Qu X, Bratovianu AM, Rivera-Sanchez P, Dimitri F, Cao J, Cary BP, Belousoff MJ, Keov P, Chen Q, Ren Y, Fine J, Sappington I, Schlichthaerle T, Zhang JZ, Pillai A, Mihaljevic L, Bauer M, Torres SV, Motmaen A, Lee GR, Tran L, Wang X, Goreshnik I, Vafeados DK, Svendsen JE, Hosseinzadeh P, Lindegaard N, Brandt M, Waltenspuhl Y, Deibler K, Oostdyk L, Cao W, Anantharaman L, Stewart L, Halloran L, Spangler JB, Sexton PM, Roth BL, Krumm BE, Wootten D, Tate CG, Norn C, Baker D",10.1101/2025.03.23.644666,2025-10-22,B,0.32840236686390534,0.5940968938219241,4.2230980805716465,../data/align_pdb//9mni_aligned.pdb,Q16602,calrl_human
-calrl_human,CALCRL,calcitonin -like,Calcitonin,B1,Human,Cryo-EM,9MM5,-,3.3,R,Inactive,8,77,-,-,-,-,dC2_049,Protein,Unknown,,RAMP1,,,,,,No,No,"Muratspahic E, Feldman D, Kim DE, Qu X, Bratovianu AM, Rivera-Sanchez P, Voss JH, Hertz EPT, Jeppesen M, Dimitri F, Sakamoto K, Nallathambi A, Peceli P, Cao J, Cary BP, Belousoff MJ, Keov P, Trinh PNH, Chen Q, Ren Y, Fine J, Mishra S, Dalal A, Sinha S, Banerjee R, Ganguly M, Karuppusamy KV, Sappington I, Schlichthaerle T, Zhang JZ, Pillai A, Coventry B, Mihaljevic L, Bauer MS, Torres SV, Motmaen A, Lee GR, Tran L, Wang X, Goreshnik I, Vafeados DK, Svendsen JE, Hosseinzadeh P, Lindegaard N, Brandt M, Waltenspuhl Y, Deibler K, Deweid L, Bennett A, Schoppe J, Dong T, Yan X, Oostdyk L, Cao W, Anantharaman L, Weisser JJ, Bastlund JF, Bundgaard C, Asuni AA, English JG, Stewart LJ, Halloran L, Spangler JB, Lieber A, Shukla AK, Sexton PM, Roth BL, Krumm BE, Wootten D, Tate CG, Norn C, Baker D",10.1038/S41586-026-10656-8,2026-01-28,C,0.31843575418994413,0.6183298022558205,4.390200801982019,../data/align_pdb//9mm5_aligned.pdb,Q16602,calrl_human
-calrl_human,CALCRL,calcitonin -like,Calcitonin,B1,Human,Cryo-EM,7KNU,/structure/refined/7KNU,3.5,R,Inactive,8,73,-,-,-,-,CHEMBL407774,Protein,Agonist,,RAMP1,,,,,,No,No,"Josephs TM, Belousoff MJ, Liang YL, Piper SJ, Cao J, Garama DJ, Leach K, Gregory KJ, Christopoulos A, Hay DL, Danev R, Wootten D, Sexton PM",10.1126/SCIENCE.ABF7258,2021-02-24,C,0.31843575418994413,0.6108712610144693,4.2221768516283085,../data/align_pdb//7knu_aligned.pdb,Q16602,calrl_human
+RAMP3",,,,,,No,No,"Liang YL, Belousoff MJ, Fletcher MM, Zhang X, Khoshouei M, Deganutti G, Koole C, Furness SGB, Miller LJ, Hay DL, Christopoulos A, Reynolds CA, Danev R, Wootten D, Sexton PM",10.1021/ACSPTSCI.9B00080,2020-04-01,G,0.3251366120218579,0.6849632524067486,3.235216102259084,../data/align_pdb//6uva_aligned.pdb,Q16602,calrl_human
+calrl_human,CALCRL,calcitonin -like,Calcitonin,B1,Human,Cryo-EM,7KNT,/structure/refined/7KNT,3.1,R,Inactive,8,73,-,-,-,-,Apo (no ligand),,,,RAMP1,,,,,,No,No,"Josephs TM, Belousoff MJ, Liang YL, Piper SJ, Cao J, Garama DJ, Leach K, Gregory KJ, Christopoulos A, Hay DL, Danev R, Wootten D, Sexton PM",10.1126/SCIENCE.ABF7258,2021-02-24,B,0.3225806451612903,0.6075651165437215,4.2495726023127185,../data/align_pdb//7knt_aligned.pdb,Q16602,calrl_human
+calrl_human,CALCRL,calcitonin -like,Calcitonin,B1,Human,Cryo-EM,9MNI,-,4.1,R,Inactive,8,73,-,-,-,-,dC2_050,Protein,Antagonist,,RAMP1,,,,,,No,No,"Muratspahic E, Feldman D, Kim DE, Qu X, Bratovianu AM, Rivera-Sanchez P, Dimitri F, Cao J, Cary BP, Belousoff MJ, Keov P, Chen Q, Ren Y, Fine J, Sappington I, Schlichthaerle T, Zhang JZ, Pillai A, Mihaljevic L, Bauer M, Torres SV, Motmaen A, Lee GR, Tran L, Wang X, Goreshnik I, Vafeados DK, Svendsen JE, Hosseinzadeh P, Lindegaard N, Brandt M, Waltenspuhl Y, Deibler K, Oostdyk L, Cao W, Anantharaman L, Stewart L, Halloran L, Spangler JB, Sexton PM, Roth BL, Krumm BE, Wootten D, Tate CG, Norn C, Baker D",10.1101/2025.03.23.644666,2025-10-22,B,0.32840236686390534,0.5940968938219245,4.223098080571549,../data/align_pdb//9mni_aligned.pdb,Q16602,calrl_human
+calrl_human,CALCRL,calcitonin -like,Calcitonin,B1,Human,Cryo-EM,9MM5,-,3.3,R,Inactive,8,77,-,-,-,-,dC2_049,Protein,Unknown,,RAMP1,,,,,,No,No,"Muratspahic E, Feldman D, Kim DE, Qu X, Bratovianu AM, Rivera-Sanchez P, Voss JH, Hertz EPT, Jeppesen M, Dimitri F, Sakamoto K, Nallathambi A, Peceli P, Cao J, Cary BP, Belousoff MJ, Keov P, Trinh PNH, Chen Q, Ren Y, Fine J, Mishra S, Dalal A, Sinha S, Banerjee R, Ganguly M, Karuppusamy KV, Sappington I, Schlichthaerle T, Zhang JZ, Pillai A, Coventry B, Mihaljevic L, Bauer MS, Torres SV, Motmaen A, Lee GR, Tran L, Wang X, Goreshnik I, Vafeados DK, Svendsen JE, Hosseinzadeh P, Lindegaard N, Brandt M, Waltenspuhl Y, Deibler K, Deweid L, Bennett A, Schoppe J, Dong T, Yan X, Oostdyk L, Cao W, Anantharaman L, Weisser JJ, Bastlund JF, Bundgaard C, Asuni AA, English JG, Stewart LJ, Halloran L, Spangler JB, Lieber A, Shukla AK, Sexton PM, Roth BL, Krumm BE, Wootten D, Tate CG, Norn C, Baker D",10.1038/S41586-026-10656-8,2026-01-28,C,0.31843575418994413,0.6183298022558202,4.390200801982153,../data/align_pdb//9mm5_aligned.pdb,Q16602,calrl_human
+calrl_human,CALCRL,calcitonin -like,Calcitonin,B1,Human,Cryo-EM,7KNU,/structure/refined/7KNU,3.5,R,Inactive,8,73,-,-,-,-,CHEMBL407774,Protein,Agonist,,RAMP1,,,,,,No,No,"Josephs TM, Belousoff MJ, Liang YL, Piper SJ, Cao J, Garama DJ, Leach K, Gregory KJ, Christopoulos A, Hay DL, Danev R, Wootten D, Sexton PM",10.1126/SCIENCE.ABF7258,2021-02-24,C,0.31843575418994413,0.6108712610144694,4.2221768516283325,../data/align_pdb//7knu_aligned.pdb,Q16602,calrl_human
 crhr1_human,CRHR1,CRF1,Corticotropin-releasing factor,B1,Human,Cryo-EM,6PB0,-,3.0,R,Active,100,67,Gs,αs,DNGs: Gs/Gi1 chimera; Gs α5 tail retained,58,"CHEMBL427807
 Cholesterol","Protein
 Small molecule","Agonist
@@ -400,53 +400,53 @@ Cofactor",,Nanobody-35,Palmitic acid,Lipid,Cofactor,"corticotrophin-releasing ho
 urocortin 1 (Human)
 urocortin 1 (Mouse)
 urocortin 2 (Human)","Peptide
-Protein",No,No,"Ma S, Shen Q, Zhao LH, Mao C, Zhou XE, Shen DD, de Waal PW, Bi P, Li C, Jiang Y, Wang MW, Sexton PM, Wootten D, Melcher K, Zhang Y, Xu HE",10.1016/J.MOLCEL.2020.01.013,2020-02-12,A,0.3487544483985765,0.6562779478234612,2.0550197913230965,../data/align_pdb//6pb0_aligned.pdb,P34998,crhr1_human
+Protein",No,No,"Ma S, Shen Q, Zhao LH, Mao C, Zhou XE, Shen DD, de Waal PW, Bi P, Li C, Jiang Y, Wang MW, Sexton PM, Wootten D, Melcher K, Zhang Y, Xu HE",10.1016/J.MOLCEL.2020.01.013,2020-02-12,A,0.3487544483985765,0.6562779478234614,2.0550197913231756,../data/align_pdb//6pb0_aligned.pdb,P34998,crhr1_human
 crhr1_human,CRHR1,CRF1,Corticotropin-releasing factor,B1,Human,Cryo-EM,6P9X,-,2.9,R,Active,100,65,Gs,αs,DN Gαs: S54N/G226A/E268A +Gi2-like subs,49,corticorelin,Protein,Agonist,,Nanobody-35,,,,"corticotrophin-releasing hormone (Human)
 urocortin 1 (Human)
 urocortin 1 (Mouse)
 urocortin 2 (Human)","Peptide
-Protein",No,No,"Liang YL, Belousoff MJ, Zhao P, Koole C, Fletcher MM, Truong TT, Julita V, Christopoulos G, Xu HE, Zhang Y, Khoshouei M, Christopoulos A, Danev R, Sexton PM, Wootten D",10.1016/J.MOLCEL.2020.01.012,2020-02-05,E,0.35555555555555557,0.6431590668004109,1.96481952855194,../data/align_pdb//6p9x_aligned.pdb,P34998,crhr1_human
+Protein",No,No,"Liang YL, Belousoff MJ, Zhao P, Koole C, Fletcher MM, Truong TT, Julita V, Christopoulos G, Xu HE, Zhang Y, Khoshouei M, Christopoulos A, Danev R, Sexton PM, Wootten D",10.1016/J.MOLCEL.2020.01.012,2020-02-05,E,0.35555555555555557,0.6431590668004108,1.9648195285521943,../data/align_pdb//6p9x_aligned.pdb,P34998,crhr1_human
 crhr1_human,CRHR1,CRF1,Corticotropin-releasing factor,B1,Human,X-ray,8GTI,-,2.2,A,Inactive,15,63,-,-,-,-,BMK-C205,Small molecule,Antagonist,Endolysin,,Oleic acid,Lipid,Cofactor,"corticotrophin-releasing hormone (Human)
 urocortin 1 (Human)
 urocortin 1 (Mouse)
 urocortin 2 (Human)","Peptide
-Protein",No,No,"Kim H, Lim T, Ha GE, Lee JY, Kim JW, Chang N, Kim SH, Kim KH, Lee J, Cho Y, Kim BW, Abrahamsson A, Kim SH, Kim HJ, Park S, Lee SJ, Park J, Cheong E, Kim BM, Cho HS",10.1038/S12276-023-01082-1,2023-09-13,A,0.3269961977186312,0.5348763846140792,3.629061348141373,../data/align_pdb//8gti_aligned.pdb,P34998,crhr1_human
+Protein",No,No,"Kim H, Lim T, Ha GE, Lee JY, Kim JW, Chang N, Kim SH, Kim KH, Lee J, Cho Y, Kim BW, Abrahamsson A, Kim SH, Kim HJ, Park S, Lee SJ, Park J, Cheong E, Kim BM, Cho HS",10.1038/S12276-023-01082-1,2023-09-13,A,0.3269961977186312,0.5348763846140793,3.6290613481413567,../data/align_pdb//8gti_aligned.pdb,P34998,crhr1_human
 crhr1_human,CRHR1,CRF1,Corticotropin-releasing factor,B1,Human,X-ray,8GTG,-,2.8,A,Inactive,15,63,-,-,-,-,BMK-I-152,Small molecule,Antagonist,T4-Lysozyme,,,,,"corticotrophin-releasing hormone (Human)
 urocortin 1 (Human)
 urocortin 1 (Mouse)
 urocortin 2 (Human)","Peptide
-Protein",No,No,"Kim H, Lim T, Ha GE, Lee JY, Kim JW, Chang N, Kim SH, Kim KH, Lee J, Cho Y, Kim BW, Abrahamsson A, Kim SH, Kim HJ, Park S, Lee SJ, Park J, Cheong E, Kim BM, Cho HS",10.1038/S12276-023-01082-1,2023-09-13,A,0.3269961977186312,0.5356620677138464,3.616484780028084,../data/align_pdb//8gtg_aligned.pdb,P34998,crhr1_human
+Protein",No,No,"Kim H, Lim T, Ha GE, Lee JY, Kim JW, Chang N, Kim SH, Kim KH, Lee J, Cho Y, Kim BW, Abrahamsson A, Kim SH, Kim HJ, Park S, Lee SJ, Park J, Cheong E, Kim BM, Cho HS",10.1038/S12276-023-01082-1,2023-09-13,A,0.3269961977186312,0.5356620677138464,3.616484780027885,../data/align_pdb//8gtg_aligned.pdb,P34998,crhr1_human
 crhr1_human,CRHR1,CRF1,Corticotropin-releasing factor,B1,Human,X-ray,4Z9G,-,3.2,A,Inactive,15,62,-,-,-,-,"CP 376,395",Small molecule,Antagonist,T4-Lysozyme,,Oleic acid,Lipid,Cofactor,"corticotrophin-releasing hormone (Human)
 urocortin 1 (Human)
 urocortin 1 (Mouse)
 urocortin 2 (Human)","Peptide
-Protein",No,No,"Dore AS, Bortolato A, Hollenstein K, Cheng RKY, Read RJ, Marshall FH",10.2174/1874467210666170110114727,2016-06-29,A,0.25,0.5570960183451229,3.538124763347001,../data/align_pdb//4z9g_aligned.pdb,P34998,crhr1_human
+Protein",No,No,"Dore AS, Bortolato A, Hollenstein K, Cheng RKY, Read RJ, Marshall FH",10.2174/1874467210666170110114727,2016-06-29,A,0.25,0.5570960183451227,3.5381247633468376,../data/align_pdb//4z9g_aligned.pdb,P34998,crhr1_human
 crhr1_human,CRHR1,CRF1,Corticotropin-releasing factor,B1,Human,X-ray,8GTM,-,2.6,A,Inactive,15,63,-,-,-,-,BMK-C203,Small molecule,Allosteric antagonist,Endolysin,,,,,"corticotrophin-releasing hormone (Human)
 urocortin 1 (Human)
 urocortin 1 (Mouse)
 urocortin 2 (Human)","Peptide
-Protein",No,No,"Kim H, Lim T, Ha GE, Lee JY, Kim JW, Chang N, Kim SH, Kim KH, Lee J, Cho Y, Kim BW, Abrahamsson A, Kim SH, Kim HJ, Park S, Lee SJ, Park J, Cheong E, Kim BM, Cho HS",10.1038/S12276-023-01082-1,2023-09-13,A,0.3269961977186312,0.5325522730421499,3.6032408208768585,../data/align_pdb//8gtm_aligned.pdb,P34998,crhr1_human
+Protein",No,No,"Kim H, Lim T, Ha GE, Lee JY, Kim JW, Chang N, Kim SH, Kim KH, Lee J, Cho Y, Kim BW, Abrahamsson A, Kim SH, Kim HJ, Park S, Lee SJ, Park J, Cheong E, Kim BM, Cho HS",10.1038/S12276-023-01082-1,2023-09-13,A,0.3269961977186312,0.53255227304215,3.6032408208769424,../data/align_pdb//8gtm_aligned.pdb,P34998,crhr1_human
 crhr1_human,CRHR1,CRF1,Corticotropin-releasing factor,B1,Human,X-ray,4K5Y,-,3.0,B,Inactive,15,56,-,-,-,-,"CP 376,395",Small molecule,Inverse agonist,T4-Lysozyme,,"Phosphatidylglycerol
 1-oleoyl-r-glycerol","Lipid
 Other",Cofactor,"corticotrophin-releasing hormone (Human)
 urocortin 1 (Human)
 urocortin 1 (Mouse)
 urocortin 2 (Human)","Peptide
-Protein",No,No,"Hollenstein K, Kean J, Bortolato A, Cheng RK, Dore AS, Jazayeri A, Cooke RM, Weir M, Marshall FH",10.1038/NATURE12357,2013-07-17,A,0.2578125,0.5389574333474416,3.665287378199368,../data/align_pdb//4k5y_aligned.pdb,P34998,crhr1_human
+Protein",No,No,"Hollenstein K, Kean J, Bortolato A, Cheng RK, Dore AS, Jazayeri A, Cooke RM, Weir M, Marshall FH",10.1038/NATURE12357,2013-07-17,A,0.2578125,0.5389574333474415,3.6652873781993516,../data/align_pdb//4k5y_aligned.pdb,P34998,crhr1_human
 crhr2_human,CRHR2,CRF2,Corticotropin-releasing factor,B1,Human,Cryo-EM,7TRY,-,3.7,P,Active,100,79,Gq/11,α11,"Gα11/Gαi1 chimera: N-term swap, DN muts",62,CHEMBL427807,Protein,Agonist,,,,,,"corticotrophin-releasing hormone (Human)
 urocortin 1 (Human)
 urocortin 1 (Mouse)
 urocortin 2 (Human)
 urocortin 3 (Human)
 urocortin 2 (Rat)","Peptide
-Protein",No,No,"Zhao LH, Lin J, Ji SY, Zhou XE, Mao C, Shen DD, He X, Xiao P, Sun J, Melcher K, Zhang Y, Yu X, Xu HE",10.1038/S41467-022-33851-3,2022-11-09,A,0.3415384615384615,0.7314805698458048,2.7804381546842167,../data/align_pdb//7try_aligned.pdb,Q13324,crhr2_human
+Protein",No,No,"Zhao LH, Lin J, Ji SY, Zhou XE, Mao C, Shen DD, He X, Xiao P, Sun J, Melcher K, Zhang Y, Yu X, Xu HE",10.1038/S41467-022-33851-3,2022-11-09,A,0.3415384615384615,0.7314805698458046,2.780438154682917,../data/align_pdb//7try_aligned.pdb,Q13324,crhr2_human
 crhr2_human,CRHR2,CRF2,Corticotropin-releasing factor,B1,Human,Cryo-EM,7TS0,/structure/refined/7TS0,2.8,P,Active,100,72,Gi/o,αo,"DNGαo: Gαs template, N-term/AHD from Gαi1",63,CHEMBL427807,Protein,Agonist,,,,,,"corticotrophin-releasing hormone (Human)
 urocortin 1 (Human)
 urocortin 1 (Mouse)
 urocortin 2 (Human)
 urocortin 3 (Human)
 urocortin 2 (Rat)","Peptide
-Protein",No,No,"Zhao LH, Lin J, Ji SY, Zhou XE, Mao C, Shen DD, He X, Xiao P, Sun J, Melcher K, Zhang Y, Yu X, Xu HE",10.1038/S41467-022-33851-3,2022-11-09,A,0.3344594594594595,0.6769978428545236,2.362352804088197,../data/align_pdb//7ts0_aligned.pdb,Q13324,crhr2_human
+Protein",No,No,"Zhao LH, Lin J, Ji SY, Zhou XE, Mao C, Shen DD, He X, Xiao P, Sun J, Melcher K, Zhang Y, Yu X, Xu HE",10.1038/S41467-022-33851-3,2022-11-09,A,0.3344594594594595,0.6769978428545241,2.362352804088372,../data/align_pdb//7ts0_aligned.pdb,Q13324,crhr2_human
 crhr2_human,CRHR2,CRF2,Corticotropin-releasing factor,B1,Human,Cryo-EM,6PB1,/structure/refined/6PB1,2.8,P,Active,100,68,Gs,αs,GsDN: Gαs+Gαi1 chimera for Nb35 binding,58,"CHEMBL427807
 Cholesterol","Protein
 Small molecule","Agonist
@@ -456,347 +456,347 @@ urocortin 1 (Mouse)
 urocortin 2 (Human)
 urocortin 3 (Human)
 urocortin 2 (Rat)","Peptide
-Protein",No,No,"Ma S, Shen Q, Zhao LH, Mao C, Zhou XE, Shen DD, de Waal PW, Bi P, Li C, Jiang Y, Wang MW, Sexton PM, Wootten D, Melcher K, Zhang Y, Xu HE",10.1016/J.MOLCEL.2020.01.013,2020-02-12,A,0.3238434163701068,0.6474957146833958,2.137589749726235,../data/align_pdb//6pb1_aligned.pdb,Q13324,crhr2_human
-g1sgd4_rabit,GLP1R,GLP-1,Glucagon,B1,Rabbit,Cryo-EM,5VAI,-,4.1,R,Active,100,83,Gs,αs,"Gs: human Gαs-short, rat Gβ1, bovine Gγ2",59,glucagon-like peptide 1-(7-37) (Human),Peptide,Agonist,,Nanobody-35,,,,,,No,No,"Zhang Y, Sun B, Feng D, Hu H, Chu M, Qu Q, Tarrasch JT, Li S, Sun Kobilka T, Kobilka BK, Skiniotis G",10.1038/NATURE22394,2017-05-24,A,0.9322916666666666,0.9144525461325826,2.0891462561558933,../data/align_pdb//5vai_aligned.pdb,G1SGD4,g1sgd4_rabit
+Protein",No,No,"Ma S, Shen Q, Zhao LH, Mao C, Zhou XE, Shen DD, de Waal PW, Bi P, Li C, Jiang Y, Wang MW, Sexton PM, Wootten D, Melcher K, Zhang Y, Xu HE",10.1016/J.MOLCEL.2020.01.013,2020-02-12,A,0.3238434163701068,0.647495714683396,2.137589749726363,../data/align_pdb//6pb1_aligned.pdb,Q13324,crhr2_human
+g1sgd4_rabit,GLP1R,GLP-1,Glucagon,B1,Rabbit,Cryo-EM,5VAI,-,4.1,R,Active,100,83,Gs,αs,"Gs: human Gαs-short, rat Gβ1, bovine Gγ2",59,glucagon-like peptide 1-(7-37) (Human),Peptide,Agonist,,Nanobody-35,,,,,,No,No,"Zhang Y, Sun B, Feng D, Hu H, Chu M, Qu Q, Tarrasch JT, Li S, Sun Kobilka T, Kobilka BK, Skiniotis G",10.1038/NATURE22394,2017-05-24,A,0.9322916666666666,0.9144525461325842,2.0891462561558933,../data/align_pdb//5vai_aligned.pdb,G1SGD4,g1sgd4_rabit
 ghrhr_human,GHRHR,GHRH,Glucagon,B1,Human,Cryo-EM,7CZ5,/structure/refined/7CZ5,2.6,R,Active,100,63,Gs,αs,DNGs: DN Gs to stabilize complex,58,GHRH (Human),Peptide,Agonist,,Nanobody-35,"Palmitic acid
 Cholesterol",Lipid,Cofactor,"GHRH (Human)
 GHRH (Mouse)
-GHRH (Rat)",Peptide,No,No,"Zhou F, Zhang H, Cong Z, Zhao LH, Zhou Q, Mao C, Cheng X, Shen DD, Cai X, Ma C, Wang Y, Dai A, Zhou Y, Sun W, Zhao F, Zhao S, Jiang H, Jiang Y, Yang D, Eric Xu H, Zhang Y, Wang MW",10.1038/S41467-020-18945-0,2020-11-18,A,0.45724907063197023,0.6554872255262432,1.9302386002842367,../data/align_pdb//7cz5_aligned.pdb,Q02643,ghrhr_human
+GHRH (Rat)",Peptide,No,No,"Zhou F, Zhang H, Cong Z, Zhao LH, Zhou Q, Mao C, Cheng X, Shen DD, Cai X, Ma C, Wang Y, Dai A, Zhou Y, Sun W, Zhao F, Zhao S, Jiang H, Jiang Y, Yang D, Eric Xu H, Zhang Y, Wang MW",10.1038/S41467-020-18945-0,2020-11-18,A,0.45724907063197023,0.6554872255262433,1.9302386002843503,../data/align_pdb//7cz5_aligned.pdb,Q02643,ghrhr_human
 ghrhr_human,GHRHR,GHRH,Glucagon,B1,Human,Cryo-EM,24TB,-,3.0,R,Active,100,61,Gs,αs,Gs-short heterotrimer,57,Apo (no ligand),,,,,,,,"GHRH (Human)
 GHRH (Mouse)
-GHRH (Rat)",Peptide,No,No,"Wang MW, Hang K, Qiu Y, Chen X, Chen Y, Huang S, Cong Z, Zhou Q",10.1093/PROCEL/PWAG016,2026-07-08,D,0.4576923076923077,0.6328046393639298,2.1335936901436408,../data/align_pdb//24tb_aligned.pdb,Q02643,ghrhr_human
+GHRH (Rat)",Peptide,No,No,"Wang MW, Hang K, Qiu Y, Chen X, Chen Y, Huang S, Cong Z, Zhou Q",10.1093/PROCEL/PWAG016,2026-07-08,D,0.4576923076923077,0.6328046393639297,2.1335936901433774,../data/align_pdb//24tb_aligned.pdb,Q02643,ghrhr_human
 ghrhr_human,GHRHR,GHRH,Glucagon,B1,Human,Cryo-EM,24TI,-,2.9,R,Active,100,60,Gs,αs,Engineered Gs protein heterotrimer,58,PCO371,Small molecule,Allosteric agonist,,Nanobody-35,,,,"GHRH (Human)
 GHRH (Mouse)
-GHRH (Rat)",Peptide,No,No,"Wang MW, Hang K, Qiu Y, Chen X, Chen Y, Huang S, Cong Z, Zhou Q",10.1093/PROCEL/PWAG016,2026-07-08,A,0.4566929133858268,0.604019866551044,2.5504055327425648,../data/align_pdb//24ti_aligned.pdb,Q02643,ghrhr_human
+GHRH (Rat)",Peptide,No,No,"Wang MW, Hang K, Qiu Y, Chen X, Chen Y, Huang S, Cong Z, Zhou Q",10.1093/PROCEL/PWAG016,2026-07-08,A,0.4566929133858268,0.6040198665510438,2.5504055327426323,../data/align_pdb//24ti_aligned.pdb,Q02643,ghrhr_human
 ghrhr_human,GHRHR,GHRH,Glucagon,B1,Human,Cryo-EM,7V9L,-,2.6,R,Active,100,60,Gs,αs,G112: Gi1 N-term/AHD; G226A/L272D/A366S,60,Apo (no ligand),,,,Nanobody-35,,,,"GHRH (Human)
 GHRH (Mouse)
-GHRH (Rat)",Peptide,No,No,"Cong Z, Zhou F, Zhang C, Zou X, Zhang H, Wang Y, Zhou Q, Cai X, Liu Q, Li J, Shao L, Mao C, Wang X, Wu J, Xia T, Zhao LH, Jiang H, Zhang Y, Xu HE, Cheng X, Yang D, Wang MW",10.1073/PNAS.2106606118,2022-04-06,B,0.46303501945525294,0.6367528560147173,1.8459193522933897,../data/align_pdb//7v9l_aligned.pdb,Q9HB45,q9hb45_human
+GHRH (Rat)",Peptide,No,No,"Cong Z, Zhou F, Zhang C, Zou X, Zhang H, Wang Y, Zhou Q, Cai X, Liu Q, Li J, Shao L, Mao C, Wang X, Wu J, Xia T, Zhao LH, Jiang H, Zhang Y, Xu HE, Cheng X, Yang D, Wang MW",10.1073/PNAS.2106606118,2022-04-06,B,0.46303501945525294,0.636752856014717,1.8459193522932058,../data/align_pdb//7v9l_aligned.pdb,Q9HB45,q9hb45_human
 ghrhr_human,GHRHR,GHRH,Glucagon,B1,Human,Cryo-EM,7V9M,/structure/refined/7V9M,3.3,R,Active,100,62,Gs,αs,DNGαs: G226A/L272D/A366S; rat Gβ1/bo Gγ2,57,GHRH (Human),Peptide,Agonist,,Nanobody-35,,,,"GHRH (Human)
 GHRH (Mouse)
-GHRH (Rat)",Peptide,No,No,"Cong Z, Zhou F, Zhang C, Zou X, Zhang H, Wang Y, Zhou Q, Cai X, Liu Q, Li J, Shao L, Mao C, Wang X, Wu J, Xia T, Zhao LH, Jiang H, Zhang Y, Xu HE, Cheng X, Yang D, Wang MW",10.1073/PNAS.2106606118,2021-10-20,E,0.4641509433962264,0.6465705425701748,2.036161071824312,../data/align_pdb//7v9m_aligned.pdb,Q9HB45,q9hb45_human
+GHRH (Rat)",Peptide,No,No,"Cong Z, Zhou F, Zhang C, Zou X, Zhang H, Wang Y, Zhou Q, Cai X, Liu Q, Li J, Shao L, Mao C, Wang X, Wu J, Xia T, Zhao LH, Jiang H, Zhang Y, Xu HE, Cheng X, Yang D, Wang MW",10.1073/PNAS.2106606118,2021-10-20,E,0.4641509433962264,0.6465705425701748,2.036161071824448,../data/align_pdb//7v9m_aligned.pdb,Q9HB45,q9hb45_human
 gipr_human,GIPR,GIP,Glucagon,B1,Human,Cryo-EM,7DTY,-,3.0,R,Active,100,78,Gs,αs,DN bovine Gs: S54N/G226A +6 more mutations,59,Gastric inhibitory polypeptide,Peptide,Agonist,BRIL,Nanobody-35,Cholesterol,Lipid,Cofactor,"gastric inhibitory polypeptide (Human)
-gastric inhibitory polypeptide (Mouse)",Peptide,No,No,"Zhao F, Zhang C, Zhou Q, Hang K, Zou X, Chen Y, Wu F, Rao Q, Dai A, Yin W, Shen DD, Zhang Y, Xia T, Stevens RC, Xu HE, Yang D, Zhao L, Wang MW",10.7554/ELIFE.68719,2021-08-04,A,0.4877384196185286,0.8687593584379639,1.8283604200166612,../data/align_pdb//7dty_aligned.pdb,P48546,gipr_human
+gastric inhibitory polypeptide (Mouse)",Peptide,No,No,"Zhao F, Zhang C, Zhou Q, Hang K, Zou X, Chen Y, Wu F, Rao Q, Dai A, Yin W, Shen DD, Zhang Y, Xia T, Stevens RC, Xu HE, Yang D, Zhao L, Wang MW",10.7554/ELIFE.68719,2021-08-04,A,0.4877384196185286,0.868759358437964,1.8283604200171135,../data/align_pdb//7dty_aligned.pdb,P48546,gipr_human
 gipr_human,GIPR,GIP,Glucagon,B1,Human,Cryo-EM,7FIN,-,3.1,R,Active,100,81,Gs,αs,DNGs: 8 muts to stabilize complex,59,Peptide 20,Peptide,Agonist,BRIL,Nanobody-35,Cholesterol,Lipid,Cofactor,"gastric inhibitory polypeptide (Human)
-gastric inhibitory polypeptide (Mouse)",Peptide,No,No,"Zhao F, Zhou Q, Cong Z, Hang K, Zou X, Zhang C, Chen Y, Dai A, Liang A, Ming Q, Wang M, Chen LN, Xu P, Chang R, Feng W, Xia T, Zhang Y, Wu B, Yang D, Zhao L, Xu HE, Wang MW",10.1038/S41467-022-28683-0,2022-02-23,A,0.4789473684210526,0.8376328049877005,2.9005771776762455,../data/align_pdb//7fin_aligned.pdb,P48546,gipr_human
+gastric inhibitory polypeptide (Mouse)",Peptide,No,No,"Zhao F, Zhou Q, Cong Z, Hang K, Zou X, Zhang C, Chen Y, Dai A, Liang A, Ming Q, Wang M, Chen LN, Xu P, Chang R, Feng W, Xia T, Zhang Y, Wu B, Yang D, Zhao L, Xu HE, Wang MW",10.1038/S41467-022-28683-0,2022-02-23,A,0.4789473684210526,0.837632804987701,2.9005771776759697,../data/align_pdb//7fin_aligned.pdb,P48546,gipr_human
 gipr_human,GIPR,GIP,Glucagon,B1,Human,Cryo-EM,7FIY,-,3.4,R,Active,100,77,Gs,αs,DN bovine Gαs (DNGas): 9 stabilizing mutations,60,tirzepatide,Peptide,Agonist,BRIL,Nanobody-35,Cholesterol,Lipid,Cofactor,"gastric inhibitory polypeptide (Human)
-gastric inhibitory polypeptide (Mouse)",Peptide,No,No,"Zhao F, Zhou Q, Cong Z, Hang K, Zou X, Zhang C, Chen Y, Dai A, Liang A, Ming Q, Wang M, Chen LN, Xu P, Chang R, Feng W, Xia T, Zhang Y, Wu B, Yang D, Zhao L, Xu HE, Wang MW",10.1038/S41467-022-28683-0,2022-03-02,A,0.5013927576601671,0.8479206310246149,2.0317013643124726,../data/align_pdb//7fiy_aligned.pdb,P48546,gipr_human
+gastric inhibitory polypeptide (Mouse)",Peptide,No,No,"Zhao F, Zhou Q, Cong Z, Hang K, Zou X, Zhang C, Chen Y, Dai A, Liang A, Ming Q, Wang M, Chen LN, Xu P, Chang R, Feng W, Xia T, Zhang Y, Wu B, Yang D, Zhao L, Xu HE, Wang MW",10.1038/S41467-022-28683-0,2022-03-02,A,0.5013927576601671,0.847920631024615,2.0317013643124726,../data/align_pdb//7fiy_aligned.pdb,P48546,gipr_human
 gipr_human,GIPR,GIP,Glucagon,B1,Human,Cryo-EM,8ITL,-,3.2,R,Active,100,59,Gs,αs,DN Gs: 8 muts S54N/G226A/E268A...I285T,59,Apo (no ligand),,,,Nanobody-35,,,,"gastric inhibitory polypeptide (Human)
-gastric inhibitory polypeptide (Mouse)",Peptide,No,No,"Zhao F, Hang K, Zhou Q, Shao L, Li H, Li W, Lin S, Dai A, Cai X, Liu Y, Xu Y, Feng W, Yang D, Wang MW",10.1073/PNAS.2306145120,2023-10-18,A,0.5323741007194245,0.6093199938504292,2.8701878593002026,../data/align_pdb//8itl_aligned.pdb,P48546,gipr_human
+gastric inhibitory polypeptide (Mouse)",Peptide,No,No,"Zhao F, Hang K, Zhou Q, Shao L, Li H, Li W, Lin S, Dai A, Cai X, Liu Y, Xu Y, Feng W, Yang D, Wang MW",10.1073/PNAS.2306145120,2023-10-18,A,0.5323741007194245,0.6093199938504293,2.8701878593002608,../data/align_pdb//8itl_aligned.pdb,P48546,gipr_human
 gipr_human,GIPR,GIP,Glucagon,B1,Human,Cryo-EM,8ITM,-,3.1,R,Active,100,59,Gs,αs,DN bovine Gαs (8 muts); Gβ1 C-term SmBiT,59,Apo (no ligand),,,BRIL,Nanobody-35,,,,"gastric inhibitory polypeptide (Human)
-gastric inhibitory polypeptide (Mouse)",Peptide,No,No,"Zhao F, Hang K, Zhou Q, Shao L, Li H, Li W, Lin S, Dai A, Cai X, Liu Y, Xu Y, Feng W, Yang D, Wang MW",10.1073/PNAS.2306145120,2023-10-18,A,0.5323741007194245,0.6084459433028676,2.8530540751021705,../data/align_pdb//8itm_aligned.pdb,P48546,gipr_human
+gastric inhibitory polypeptide (Mouse)",Peptide,No,No,"Zhao F, Hang K, Zhou Q, Shao L, Li H, Li W, Lin S, Dai A, Cai X, Liu Y, Xu Y, Feng W, Yang D, Wang MW",10.1073/PNAS.2306145120,2023-10-18,A,0.5323741007194245,0.608445943302868,2.853054075102229,../data/align_pdb//8itm_aligned.pdb,P48546,gipr_human
 gipr_human,GIPR,GIP,Glucagon,B1,Human,Cryo-EM,8WA3,/structure/refined/8WA3,2.9,R,Active,100,58,Gs,αs,DNGs: 9 muts+A366S; Gβ C-term SmBiT,59,Apo (no ligand),,,BRIL,Nanobody-35,,,,"gastric inhibitory polypeptide (Human)
-gastric inhibitory polypeptide (Mouse)",Peptide,No,No,"Cong Z, Zhao F, Li Y, Luo G, Mai Y, Chen X, Chen Y, Lin S, Cai X, Zhou Q, Yang D, Wang MW",10.1038/S41421-024-00649-0,2024-03-06,A,0.5364963503649635,0.6106769146750373,2.824279359250751,../data/align_pdb//8wa3_aligned.pdb,P48546,gipr_human
+gastric inhibitory polypeptide (Mouse)",Peptide,No,No,"Cong Z, Zhao F, Li Y, Luo G, Mai Y, Chen X, Chen Y, Lin S, Cai X, Zhou Q, Yang D, Wang MW",10.1038/S41421-024-00649-0,2024-03-06,A,0.5364963503649635,0.6106769146750372,2.8242793592507707,../data/align_pdb//8wa3_aligned.pdb,P48546,gipr_human
 gipr_human,GIPR,GIP,Glucagon,B1,Human,Cryo-EM,7RA3,-,3.2,R,Active,100,79,Gs,αs,"GsαiN18: Gαs N-term→Gαi3, for scFv16",56,Gastric inhibitory polypeptide,Peptide,Agonist,,Nanobody-35,,,,"gastric inhibitory polypeptide (Human)
-gastric inhibitory polypeptide (Mouse)",Peptide,No,No,"Sun B, Willard FS, Feng D, Alsina-Fernandez J, Chen Q, Vieth M, Ho JD, Showalter AD, Stutsman C, Ding L, Suter TM, Dunbar JD, Carpenter JW, Mohammed FA, Aihara E, Brown RA, Bueno AB, Emmerson PJ, Moyers JS, Kobilka TS, Coghlan MP, Kobilka BK, Sloop KW",10.1073/PNAS.2116506119,2022-04-13,G,0.49326145552560646,0.8870270725754622,2.15340088529198,../data/align_pdb//7ra3_aligned.pdb,P48546,gipr_human
+gastric inhibitory polypeptide (Mouse)",Peptide,No,No,"Sun B, Willard FS, Feng D, Alsina-Fernandez J, Chen Q, Vieth M, Ho JD, Showalter AD, Stutsman C, Ding L, Suter TM, Dunbar JD, Carpenter JW, Mohammed FA, Aihara E, Brown RA, Bueno AB, Emmerson PJ, Moyers JS, Kobilka TS, Coghlan MP, Kobilka BK, Sloop KW",10.1073/PNAS.2116506119,2022-04-13,G,0.49326145552560646,0.8870270725754624,2.1534008852915383,../data/align_pdb//7ra3_aligned.pdb,P48546,gipr_human
 gipr_human,GIPR,GIP,Glucagon,B1,Human,Cryo-EM,7RBT,/structure/refined/7RBT,3.1,R,Active,100,81,Gs,αs,"GsαiN18: Gs N-term(1-25)→Gi1(1-18), scFv16",56,"tirzepatide
 LSN3556672","Peptide
 Small molecule","Agonist
 PAM",,Nanobody-35,,,,"gastric inhibitory polypeptide (Human)
-gastric inhibitory polypeptide (Mouse)",Peptide,No,No,"Sun B, Willard FS, Feng D, Alsina-Fernandez J, Chen Q, Vieth M, Ho JD, Showalter AD, Stutsman C, Ding L, Suter TM, Dunbar JD, Carpenter JW, Mohammed FA, Aihara E, Brown RA, Bueno AB, Emmerson PJ, Moyers JS, Kobilka TS, Coghlan MP, Kobilka BK, Sloop KW",10.1073/PNAS.2116506119,2022-04-13,G,0.4894179894179894,0.8844295829212451,2.4055106481536273,../data/align_pdb//7rbt_aligned.pdb,P48546,gipr_human
+gastric inhibitory polypeptide (Mouse)",Peptide,No,No,"Sun B, Willard FS, Feng D, Alsina-Fernandez J, Chen Q, Vieth M, Ho JD, Showalter AD, Stutsman C, Ding L, Suter TM, Dunbar JD, Carpenter JW, Mohammed FA, Aihara E, Brown RA, Bueno AB, Emmerson PJ, Moyers JS, Kobilka TS, Coghlan MP, Kobilka BK, Sloop KW",10.1073/PNAS.2116506119,2022-04-13,G,0.4894179894179894,0.8844295829212451,2.405510648154671,../data/align_pdb//7rbt_aligned.pdb,P48546,gipr_human
 gipr_human,GIPR,GIP,Glucagon,B1,Human,Cryo-EM,7VAB,/structure/refined/7VAB,3.2,R,Active,100,59,Gs,αs,"Mini-Gs: Gs/Gi1 chimera, Ras domain modeled",60,Non-acylated tirzepatide,Peptide,Agonist,BRIL,Nanobody-35,Cholesterol,Lipid,Cofactor,"gastric inhibitory polypeptide (Human)
-gastric inhibitory polypeptide (Mouse)",Peptide,No,No,"Zhao F, Zhou Q, Cong Z, Hang K, Zou X, Zhang C, Chen Y, Dai A, Liang A, Ming Q, Wang M, Chen LN, Xu P, Chang R, Feng W, Xia T, Zhang Y, Wu B, Yang D, Zhao L, Xu HE, Wang MW",10.1038/S41467-022-28683-0,2022-03-02,A,0.5069444444444444,0.7125548896879307,1.5998901293285246,../data/align_pdb//7vab_aligned.pdb,P48546,gipr_human
+gastric inhibitory polypeptide (Mouse)",Peptide,No,No,"Zhao F, Zhou Q, Cong Z, Hang K, Zou X, Zhang C, Chen Y, Dai A, Liang A, Ming Q, Wang M, Chen LN, Xu P, Chang R, Feng W, Xia T, Zhang Y, Wu B, Yang D, Zhao L, Xu HE, Wang MW",10.1038/S41467-022-28683-0,2022-03-02,A,0.5069444444444444,0.7125548896879307,1.5998901293283332,../data/align_pdb//7vab_aligned.pdb,P48546,gipr_human
 gipr_human,GIPR,GIP,Glucagon,B1,Human,Cryo-EM,8YW4,/structure/refined/8YW4,3.3,R,Active,100,62,Gs,αs,Engineered mini-Gs protein,60,retatrutide,Protein,Agonist,,Nanobody-35,,,,"gastric inhibitory polypeptide (Human)
-gastric inhibitory polypeptide (Mouse)",Peptide,No,No,"Li W, Zhou Q, Cong Z, Yuan Q, Li W, Zhao F, Xu HE, Zhao LH, Yang D, Wang MW",10.1038/S41421-024-00700-0,2024-09-18,E,0.5085324232081911,0.721207033654423,1.8351034272706568,../data/align_pdb//8yw4_aligned.pdb,P48546,gipr_human
+gastric inhibitory polypeptide (Mouse)",Peptide,No,No,"Li W, Zhou Q, Cong Z, Yuan Q, Li W, Zhao F, Xu HE, Zhao LH, Yang D, Wang MW",10.1038/S41421-024-00700-0,2024-09-18,E,0.5085324232081911,0.7212070336544226,1.8351034272704934,../data/align_pdb//8yw4_aligned.pdb,P48546,gipr_human
 glp1r_human,GLP1R,GLP-1,Glucagon,B1,Human,Cryo-EM,6XOX,-,3.1,R,Active,100,82,Gs,αs,"GsiN18: Gαs N-term→Gαi(1-18), scFv16",56,orforglipron,Small molecule,Agonist (partial),,Nanobody-35,,,,"glucagon-like peptide 1-(7-36) amide (Human)
 glucagon (Human)
 glucagon-like peptide 1-(7-37) (Human)","Peptide
-Protein",No,No,"Kawai T, Sun B, Yoshino H, Feng D, Suzuki Y, Fukazawa M, Nagao S, Wainscott DB, Showalter AD, Droz BA, Kobilka TS, Coghlan MP, Willard FS, Kawabe Y, Kobilka BK, Sloop KW",10.1073/PNAS.2014879117,2020-11-18,F,0.9947229551451188,0.8051571778948943,3.528376035119583,../data/align_pdb//6xox_aligned.pdb,P43220,glp1r_human
+Protein",No,No,"Kawai T, Sun B, Yoshino H, Feng D, Suzuki Y, Fukazawa M, Nagao S, Wainscott DB, Showalter AD, Droz BA, Kobilka TS, Coghlan MP, Willard FS, Kawabe Y, Kobilka BK, Sloop KW",10.1073/PNAS.2014879117,2020-11-18,F,0.9947229551451188,0.8051571778948946,3.528376035118938,../data/align_pdb//6xox_aligned.pdb,P43220,glp1r_human
 glp1r_human,GLP1R,GLP-1,Glucagon,B1,Human,Cryo-EM,7E14,-,2.9,R,Active,100,80,Gs,αs,mini-Gs: Gi1 N-term/AHD; 8 DN mutations,49,"orforglipron
 Compound 2",Small molecule,"Ago-PAM
 Agonist",,Nanobody-35,Cholesterol,Lipid,Cofactor,"glucagon-like peptide 1-(7-36) amide (Human)
 glucagon (Human)
 glucagon-like peptide 1-(7-37) (Human)","Peptide
-Protein",No,No,"Cong Z, Chen LN, Ma H, Zhou Q, Zou X, Ye C, Dai A, Liu Q, Huang W, Sun X, Wang X, Xu P, Zhao L, Xia T, Zhong W, Yang D, Eric Xu H, Zhang Y, Wang MW",10.1038/S41467-021-24058-Z,2021-07-07,E,0.9973333333333333,0.7963891501743596,3.6987271314851595,../data/align_pdb//7e14_aligned.pdb,P43220,glp1r_human
+Protein",No,No,"Cong Z, Chen LN, Ma H, Zhou Q, Zou X, Ye C, Dai A, Liu Q, Huang W, Sun X, Wang X, Xu P, Zhao L, Xia T, Zhong W, Yang D, Eric Xu H, Zhang Y, Wang MW",10.1038/S41467-021-24058-Z,2021-07-07,E,0.9973333333333333,0.7963891501743601,3.698727131485691,../data/align_pdb//7e14_aligned.pdb,P43220,glp1r_human
 glp1r_human,GLP1R,GLP-1,Glucagon,B1,Human,Cryo-EM,7FIM,-,3.4,R,Active,100,82,Gs,αs,DN bovine Gαs (DNGas): 9 stabilizing mutations,57,tirzepatide,Peptide,Agonist,BRIL,Nanobody-35,,,,"glucagon-like peptide 1-(7-36) amide (Human)
 glucagon (Human)
 glucagon-like peptide 1-(7-37) (Human)","Peptide
-Protein",No,No,"Zhao F, Zhou Q, Cong Z, Hang K, Zou X, Zhang C, Chen Y, Dai A, Liang A, Ming Q, Wang M, Chen LN, Xu P, Chang R, Feng W, Xia T, Zhang Y, Wu B, Yang D, Zhao L, Xu HE, Wang MW",10.1038/S41467-022-28683-0,2022-03-02,D,0.9947643979057592,0.9668487727789868,1.2058461220739989,../data/align_pdb//7fim_aligned.pdb,P43220,glp1r_human
+Protein",No,No,"Zhao F, Zhou Q, Cong Z, Hang K, Zou X, Zhang C, Chen Y, Dai A, Liang A, Ming Q, Wang M, Chen LN, Xu P, Chang R, Feng W, Xia T, Zhang Y, Wu B, Yang D, Zhao L, Xu HE, Wang MW",10.1038/S41467-022-28683-0,2022-03-02,D,0.9947643979057592,0.9668487727789873,1.2058461220766594,../data/align_pdb//7fim_aligned.pdb,P43220,glp1r_human
 glp1r_human,GLP1R,GLP-1,Glucagon,B1,Human,Cryo-EM,7KI0,-,2.5,R,Active,100,82,Gs,αs,DNGas: S54N/G226A/E268A +6 more mutations,53,semaglutide,Protein,Agonist,,Nanobody-35,,,,"glucagon-like peptide 1-(7-36) amide (Human)
 glucagon (Human)
 glucagon-like peptide 1-(7-37) (Human)","Peptide
-Protein",No,No,"Zhang X, Belousoff MJ, Liang YL, Danev R, Sexton PM, Wootten D",10.1016/J.CELREP.2021.109374,2021-08-04,F,0.9973958333333334,0.986159601701191,0.7834649314623836,../data/align_pdb//7ki0_aligned.pdb,P43220,glp1r_human
+Protein",No,No,"Zhang X, Belousoff MJ, Liang YL, Danev R, Sexton PM, Wootten D",10.1016/J.CELREP.2021.109374,2021-08-04,F,0.9973958333333334,0.9861596017011905,0.7834649314631594,../data/align_pdb//7ki0_aligned.pdb,P43220,glp1r_human
 glp1r_human,GLP1R,GLP-1,Glucagon,B1,Human,Cryo-EM,7S3I,-,2.5,R,Active,100,57,Gs,αs,DNGs: dominant-negative Gs protein,59,Apo (no ligand),,,,Nanobody-35,,,,"glucagon-like peptide 1-(7-36) amide (Human)
 glucagon (Human)
 glucagon-like peptide 1-(7-37) (Human)","Peptide
-Protein",No,No,"Cary BP, Deganutti G, Zhao P, Truong TT, Piper SJ, Liu X, Belousoff MJ, Danev R, Sexton PM, Wootten D, Gellman SH",10.1038/S41589-021-00945-W,2022-01-05,E,0.9962121212121212,0.6428515166771067,1.9142504416180217,../data/align_pdb//7s3i_aligned.pdb,P43220,glp1r_human
+Protein",No,No,"Cary BP, Deganutti G, Zhao P, Truong TT, Piper SJ, Liu X, Belousoff MJ, Danev R, Sexton PM, Wootten D, Gellman SH",10.1038/S41589-021-00945-W,2022-01-05,E,0.9962121212121212,0.6428515166771068,1.9142504416179047,../data/align_pdb//7s3i_aligned.pdb,P43220,glp1r_human
 glp1r_human,GLP1R,GLP-1,Glucagon,B1,Human,Cryo-EM,7X8R,-,2.6,R,Active,100,64,Gs,αs,DNGs: DN Gs based on mini-Gs G112,59,CHEMBL2158411,Small molecule,Agonist,,Nanobody-35,,,,"glucagon-like peptide 1-(7-36) amide (Human)
 glucagon (Human)
 glucagon-like peptide 1-(7-37) (Human)","Peptide
-Protein",No,No,"Cong Z, Zhou Q, Li Y, Chen LN, Zhang ZC, Liang A, Liu Q, Wu X, Dai A, Xia T, Wu W, Zhang Y, Yang D, Wang MW",10.1073/PNAS.2200155119,2022-06-29,E,1.0,0.7085374144807409,2.1858836551486123,../data/align_pdb//7x8r_aligned.pdb,P43220,glp1r_human
+Protein",No,No,"Cong Z, Zhou Q, Li Y, Chen LN, Zhang ZC, Liang A, Liu Q, Wu X, Dai A, Xia T, Wu W, Zhang Y, Yang D, Wang MW",10.1073/PNAS.2200155119,2022-06-29,E,1.0,0.7085374144807409,2.1858836551483827,../data/align_pdb//7x8r_aligned.pdb,P43220,glp1r_human
 glp1r_human,GLP1R,GLP-1,Glucagon,B1,Human,Cryo-EM,7X8S,/structure/refined/7X8S,3.1,R,Active,100,64,Gs,αs,"G112 (DNGαs, mini-Gs); Gβ-HiBiT fusion",60,CHEMBL2158488,Small molecule,Agonist,,Nanobody-35,,,,"glucagon-like peptide 1-(7-36) amide (Human)
 glucagon (Human)
 glucagon-like peptide 1-(7-37) (Human)","Peptide
-Protein",No,No,"Cong Z, Zhou Q, Li Y, Chen LN, Zhang ZC, Liang A, Liu Q, Wu X, Dai A, Xia T, Wu W, Zhang Y, Yang D, Wang MW",10.1073/PNAS.2200155119,2022-06-29,E,1.0,0.7122702296677285,2.20748494312511,../data/align_pdb//7x8s_aligned.pdb,P43220,glp1r_human
+Protein",No,No,"Cong Z, Zhou Q, Li Y, Chen LN, Zhang ZC, Liang A, Liu Q, Wu X, Dai A, Xia T, Wu W, Zhang Y, Yang D, Wang MW",10.1073/PNAS.2200155119,2022-06-29,E,1.0,0.7122702296677282,2.2074849431250647,../data/align_pdb//7x8s_aligned.pdb,P43220,glp1r_human
 glp1r_human,GLP1R,GLP-1,Glucagon,B1,Human,Cryo-EM,8JIP,/structure/refined/8JIP,2.9,R,Active,100,83,Gs,αs,Mini-Gs/Gi1 chimera (dual UniProt IDs),62,"N-hexadecanoyl-L-glutamic acid
 COTADUTIDE","Protein
 Small molecule",Agonist,,Nanobody-35,,,,"glucagon-like peptide 1-(7-36) amide (Human)
 glucagon (Human)
 glucagon-like peptide 1-(7-37) (Human)","Peptide
-Protein",No,No,"Li Y, Zhou Q, Dai A, Zhao F, Chang R, Ying T, Wu B, Yang D, Wang MW, Cong Z",10.1073/PNAS.2303696120,2023-09-06,A,0.9895833333333334,0.9352345705173816,1.9968477760313263,../data/align_pdb//8jip_aligned.pdb,P43220,glp1r_human
+Protein",No,No,"Li Y, Zhou Q, Dai A, Zhao F, Chang R, Ying T, Wu B, Yang D, Wang MW, Cong Z",10.1073/PNAS.2303696120,2023-09-06,A,0.9895833333333334,0.9352345705173818,1.9968477760307908,../data/align_pdb//8jip_aligned.pdb,P43220,glp1r_human
 glp1r_human,GLP1R,GLP-1,Glucagon,B1,Human,Cryo-EM,8JIR,/structure/refined/8JIR,2.6,R,Active,100,82,Gs,αs,"mini-Gs: Gs/Gi1 chimera, Gs-family α5 tail",58,"N-hexadecanoyl-L-glutamic acid
 SAR425899","Peptide
 Small molecule",Agonist,,Nanobody-35,,,,"glucagon-like peptide 1-(7-36) amide (Human)
 glucagon (Human)
 glucagon-like peptide 1-(7-37) (Human)","Peptide
-Protein",No,No,"Li Y, Zhou Q, Dai A, Zhao F, Chang R, Ying T, Wu B, Yang D, Wang MW, Cong Z",10.1073/PNAS.2303696120,2023-09-06,F,0.9843342036553525,0.9568399142863623,1.225516838148622,../data/align_pdb//8jir_aligned.pdb,P43220,glp1r_human
+Protein",No,No,"Li Y, Zhou Q, Dai A, Zhao F, Chang R, Ying T, Wu B, Yang D, Wang MW, Cong Z",10.1073/PNAS.2303696120,2023-09-06,F,0.9843342036553525,0.9568399142863622,1.2255168381487478,../data/align_pdb//8jir_aligned.pdb,P43220,glp1r_human
 glp1r_human,GLP1R,GLP-1,Glucagon,B1,Human,Cryo-EM,9EBQ,-,3.2,R,Active,100,54,Gs,αs,DN Gs protein,59,Peptide 2 (GLP-1 (ACPC18)),Peptide,Agonist,,Nanobody-35,,,,"glucagon-like peptide 1-(7-36) amide (Human)
 glucagon (Human)
 glucagon-like peptide 1-(7-37) (Human)","Peptide
-Protein",No,No,"Cary BP, Hager MV, Mariam Z, Morris RK, Belousoff MJ, Deganutti G, Sexton PM, Wootten D, Gellman SH",10.1073/PNAS.2407574122,2025-03-26,E,1.0,0.6440904055043352,1.1348459873357575,../data/align_pdb//9ebq_aligned.pdb,P43220,glp1r_human
+Protein",No,No,"Cary BP, Hager MV, Mariam Z, Morris RK, Belousoff MJ, Deganutti G, Sexton PM, Wootten D, Gellman SH",10.1073/PNAS.2407574122,2025-03-26,E,1.0,0.6440904055043352,1.1348459873355548,../data/align_pdb//9ebq_aligned.pdb,P43220,glp1r_human
 glp1r_human,GLP1R,GLP-1,Glucagon,B1,Human,Cryo-EM,9MXU,-,2.5,R,Active,100,82,Gs,αs,Gs heterotrimer,59,Glucagon,Small molecule,Agonist,,,,,,"glucagon-like peptide 1-(7-36) amide (Human)
 glucagon (Human)
 glucagon-like peptide 1-(7-37) (Human)","Peptide
-Protein",No,No,-,-,2026-04-22,A,1.0,0.9339764311711319,2.0903476479530543,../data/align_pdb//9mxu_aligned.pdb,P43220,glp1r_human
+Protein",No,No,-,-,2026-04-22,A,1.0,0.9339764311711338,2.0903476479526892,../data/align_pdb//9mxu_aligned.pdb,P43220,glp1r_human
 glp1r_human,GLP1R,GLP-1,Glucagon,B1,Human,Cryo-EM,9X22,-,2.9,R,Active,100,82,Gq/11,αq,Gi2-mini-Gq chimera for Gq-specific coupling,59,[125I]GLP-1-(7-36)-amide,Protein,Agonist,,,,,,"glucagon-like peptide 1-(7-36) amide (Human)
 glucagon (Human)
 glucagon-like peptide 1-(7-37) (Human)","Peptide
-Protein",No,No,"Zhou Q, Li J, Zhang Y, Cai X, Han W, Yang D, Wang MW",10.1016/J.APSB.2026.01.023,2026-03-25,B,0.9973958333333334,0.9887092672599441,0.7908430200329769,../data/align_pdb//9x22_aligned.pdb,P43220,glp1r_human
+Protein",No,No,"Zhou Q, Li J, Zhang Y, Cai X, Han W, Yang D, Wang MW",10.1016/J.APSB.2026.01.023,2026-03-25,B,0.9973958333333334,0.9887092672599441,0.7908430200299101,../data/align_pdb//9x22_aligned.pdb,P43220,glp1r_human
 glp1r_human,GLP1R,GLP-1,Glucagon,B1,Human,Cryo-EM,27XK,-,2.6,R,Active,100,84,Gs,αs,"Gs α5 tail sequence (QRMHLRQYELL), GNAS",60,Glucagon-like peptide 1(7-36),Peptide,Agonist,,Nanobody-35,,,,"glucagon-like peptide 1-(7-36) amide (Human)
 glucagon (Human)
 glucagon-like peptide 1-(7-37) (Human)","Peptide
-Protein",No,No,-,-,2026-07-01,F,0.9973958333333334,0.9741083397793638,1.1552168307814301,../data/align_pdb//27xk_aligned.pdb,P43220,glp1r_human
+Protein",No,No,-,-,2026-07-01,F,0.9973958333333334,0.9741083397793647,1.1552168307819561,../data/align_pdb//27xk_aligned.pdb,P43220,glp1r_human
 glp1r_human,GLP1R,GLP-1,Glucagon,B1,Human,Cryo-EM,6B3J,-,3.3,R,Active,100,82,Gs,αs,DN Gs: S54N/G226A/E268A + Gi2 substitutions,49,Exendin-P5,Peptide,Agonist,,Nanobody-35,,,,"glucagon-like peptide 1-(7-36) amide (Human)
 glucagon (Human)
 glucagon-like peptide 1-(7-37) (Human)","Peptide
-Protein",No,No,"Liang YL, Khoshouei M, Glukhova A, Furness SGB, Zhao P, Clydesdale L, Koole C, Truong TT, Thal DM, Lei S, Radjainia M, Danev R, Baumeister W, Wang MW, Miller LJ, Christopoulos A, Sexton PM, Wootten D",10.1038/NATURE25773,2018-02-21,A,1.0,0.8957942639939191,2.551241897143535,../data/align_pdb//6b3j_aligned.pdb,P43220,glp1r_human
+Protein",No,No,"Liang YL, Khoshouei M, Glukhova A, Furness SGB, Zhao P, Clydesdale L, Koole C, Truong TT, Thal DM, Lei S, Radjainia M, Danev R, Baumeister W, Wang MW, Miller LJ, Christopoulos A, Sexton PM, Wootten D",10.1038/NATURE25773,2018-02-21,A,1.0,0.8957942639939199,2.551241897143233,../data/align_pdb//6b3j_aligned.pdb,P43220,glp1r_human
 glp1r_human,GLP1R,GLP-1,Glucagon,B1,Human,Cryo-EM,6ORV,/structure/refined/6ORV,3.0,E,Active,100,60,Gs,αs,DN Gs: muts alter nucleotide handling,49,CHEMBL3950796,Small molecule,Allosteric agonist,,Nanobody-35,,,,"glucagon-like peptide 1-(7-36) amide (Human)
 glucagon (Human)
 glucagon-like peptide 1-(7-37) (Human)","Peptide
-Protein",No,No,"Zhao P, Liang YL, Belousoff MJ, Deganutti G, Fletcher MM, Willard FS, Bell MG, Christe ME, Sloop KW, Inoue A, Truong TT, Clydesdale L, Furness SGB, Christopoulos A, Wang MW, Miller LJ, Reynolds CA, Danev R, Sexton PM, Wootten D",10.1038/s41586-019-1902-z,2020-01-08,E,1.0,0.6627842072861229,2.5508897906322985,../data/align_pdb//6orv_aligned.pdb,P43220,glp1r_human
+Protein",No,No,"Zhao P, Liang YL, Belousoff MJ, Deganutti G, Fletcher MM, Willard FS, Bell MG, Christe ME, Sloop KW, Inoue A, Truong TT, Clydesdale L, Furness SGB, Christopoulos A, Wang MW, Miller LJ, Reynolds CA, Danev R, Sexton PM, Wootten D",10.1038/s41586-019-1902-z,2020-01-08,E,1.0,0.6627842072861228,2.550889790632133,../data/align_pdb//6orv_aligned.pdb,P43220,glp1r_human
 glp1r_human,GLP1R,GLP-1,Glucagon,B1,Human,Cryo-EM,6VCB,-,3.3,R,Active,100,81,Gs,αs,Gs heterotrimer,57,"glucagon-like peptide 1-(7-37) (Human)
 CHEMBL5197819","Peptide
 Small molecule","Agonist
 PAM",,Nanobody-35,,,,"glucagon-like peptide 1-(7-36) amide (Human)
 glucagon (Human)
 glucagon-like peptide 1-(7-37) (Human)","Peptide
-Protein",No,No,"Bueno AB, Sun B, Willard FS, Feng D, Ho JD, Wainscott DB, Showalter AD, Vieth M, Chen Q, Stutsman C, Chau B, Ficorilli J, Agejas FJ, Cumming GR, Jimenez A, Rojo I, Kobilka TS, Kobilka BK, Sloop KW",10.1038/S41589-020-0589-7,2020-07-22,A,0.9973544973544973,0.9379378778351791,1.627830203874287,../data/align_pdb//6vcb_aligned.pdb,P43220,glp1r_human
+Protein",No,No,"Bueno AB, Sun B, Willard FS, Feng D, Ho JD, Wainscott DB, Showalter AD, Vieth M, Chen Q, Stutsman C, Chau B, Ficorilli J, Agejas FJ, Cumming GR, Jimenez A, Rojo I, Kobilka TS, Kobilka BK, Sloop KW",10.1038/S41589-020-0589-7,2020-07-22,A,0.9973544973544973,0.9379378778351787,1.6278302038743824,../data/align_pdb//6vcb_aligned.pdb,P43220,glp1r_human
 glp1r_human,GLP1R,GLP-1,Glucagon,B1,Human,Cryo-EM,6X18,-,2.1,R,Active,100,82,Gs,αs,DNGas: DN Gs stabilizing complex,90,GLP-1(7-36)NH2,Small molecule,Agonist,,Nanobody-35,,,,"glucagon-like peptide 1-(7-36) amide (Human)
 glucagon (Human)
 glucagon-like peptide 1-(7-37) (Human)","Peptide
-Protein",No,No,"Zhang X, Belousoff MJ, Zhao P, Kooistra AJ, Truong TT, Ang SY, Underwood CR, Egebjerg T, Senel P, Stewart GD, Liang YL, Glukhova A, Venugopal H, Christopoulos A, Furness SGB, Miller LJ, Reedtz-Runge S, Langmead CJ, Gloriam DE, Danev R, Sexton PM, Wootten D",10.1016/J.MOLCEL.2020.09.020,2020-09-09,F,1.0,0.9999999948489381,0.0005091385447449602,../data/align_pdb//6x18_aligned.pdb,P43220,glp1r_human
+Protein",No,No,"Zhang X, Belousoff MJ, Zhao P, Kooistra AJ, Truong TT, Ang SY, Underwood CR, Egebjerg T, Senel P, Stewart GD, Liang YL, Glukhova A, Venugopal H, Christopoulos A, Furness SGB, Miller LJ, Reedtz-Runge S, Langmead CJ, Gloriam DE, Danev R, Sexton PM, Wootten D",10.1016/J.MOLCEL.2020.09.020,2020-09-09,F,1.0,0.9999999948489381,0.0005091462854940918,../data/align_pdb//6x18_aligned.pdb,P43220,glp1r_human
 glp1r_human,GLP1R,GLP-1,Glucagon,B1,Human,Cryo-EM,6X19,-,2.1,R,Active,100,83,Gs,αs,DN Gαs (DNGαs) with stabilizing mutations,89,CHU-128,Small molecule,Agonist,,Nanobody-35,,,,"glucagon-like peptide 1-(7-36) amide (Human)
 glucagon (Human)
 glucagon-like peptide 1-(7-37) (Human)","Peptide
-Protein",No,No,"Zhang X, Belousoff MJ, Zhao P, Kooistra AJ, Truong TT, Ang SY, Underwood CR, Egebjerg T, Senel P, Stewart GD, Liang YL, Glukhova A, Venugopal H, Christopoulos A, Furness SGB, Miller LJ, Reedtz-Runge S, Langmead CJ, Gloriam DE, Danev R, Sexton PM, Wootten D",10.1016/J.MOLCEL.2020.09.020,2020-09-09,E,0.9921875,0.8175036992781193,3.9198939990514057,../data/align_pdb//6x19_aligned.pdb,P43220,glp1r_human
+Protein",No,No,"Zhang X, Belousoff MJ, Zhao P, Kooistra AJ, Truong TT, Ang SY, Underwood CR, Egebjerg T, Senel P, Stewart GD, Liang YL, Glukhova A, Venugopal H, Christopoulos A, Furness SGB, Miller LJ, Reedtz-Runge S, Langmead CJ, Gloriam DE, Danev R, Sexton PM, Wootten D",10.1016/J.MOLCEL.2020.09.020,2020-09-09,E,0.9921875,0.8175036992781194,3.9198939990512462,../data/align_pdb//6x19_aligned.pdb,P43220,glp1r_human
 glp1r_human,GLP1R,GLP-1,Glucagon,B1,Human,Cryo-EM,6X1A,-,2.5,R,Active,100,84,Gs,αs,DNGas: DN Gs muts for stability,89,danuglipron,Small molecule,Agonist,,Nanobody-35,,,,"glucagon-like peptide 1-(7-36) amide (Human)
 glucagon (Human)
 glucagon-like peptide 1-(7-37) (Human)","Peptide
-Protein",No,No,"Zhang X, Belousoff MJ, Zhao P, Kooistra AJ, Truong TT, Ang SY, Underwood CR, Egebjerg T, Senel P, Stewart GD, Liang YL, Glukhova A, Venugopal H, Christopoulos A, Furness SGB, Miller LJ, Reedtz-Runge S, Langmead CJ, Gloriam DE, Danev R, Sexton PM, Wootten D",10.1016/J.MOLCEL.2020.09.020,2020-09-09,E,1.0,0.8167682932025797,3.8319887042560024,../data/align_pdb//6x1a_aligned.pdb,P43220,glp1r_human
+Protein",No,No,"Zhang X, Belousoff MJ, Zhao P, Kooistra AJ, Truong TT, Ang SY, Underwood CR, Egebjerg T, Senel P, Stewart GD, Liang YL, Glukhova A, Venugopal H, Christopoulos A, Furness SGB, Miller LJ, Reedtz-Runge S, Langmead CJ, Gloriam DE, Danev R, Sexton PM, Wootten D",10.1016/J.MOLCEL.2020.09.020,2020-09-09,E,1.0,0.8167682932025798,3.83198870425563,../data/align_pdb//6x1a_aligned.pdb,P43220,glp1r_human
 glp1r_human,GLP1R,GLP-1,Glucagon,B1,Human,Cryo-EM,7C2E,-,4.2,R,Active,100,82,Gs,αs,Gα alpha-helical domain (AHD) not modeled,49,RGT1383,Small molecule,Agonist,,Nanobody-35,,,,"glucagon-like peptide 1-(7-36) amide (Human)
 glucagon (Human)
 glucagon-like peptide 1-(7-37) (Human)","Peptide
-Protein",No,No,"Ma H, Huang W, Wang X, Zhao L, Jiang Y, Liu F, Guo W, Sun X, Zhong W, Yuan D, Xu HE",10.1038/S41422-020-0384-8,2020-08-26,E,1.0,0.7909331348747276,3.978031732586061,../data/align_pdb//7c2e_aligned.pdb,P43220,glp1r_human
+Protein",No,No,"Ma H, Huang W, Wang X, Zhao L, Jiang Y, Liu F, Guo W, Sun X, Zhong W, Yuan D, Xu HE",10.1038/S41422-020-0384-8,2020-08-26,E,1.0,0.7909331348747273,3.9780317325855745,../data/align_pdb//7c2e_aligned.pdb,P43220,glp1r_human
 glp1r_human,GLP1R,GLP-1,Glucagon,B1,Human,Cryo-EM,7DUQ,-,2.5,R,Active,100,82,Gs,αs,DNGs: 8 mutations,61,"glucagon-like peptide 1-(7-37) (Human)
 Compound 2","Peptide
 Small molecule","Ago-PAM
 Agonist",,Nanobody-35,Cholesterol,Lipid,Cofactor,"glucagon-like peptide 1-(7-36) amide (Human)
 glucagon (Human)
 glucagon-like peptide 1-(7-37) (Human)","Peptide
-Protein",No,No,"Cong Z, Chen LN, Ma H, Zhou Q, Zou X, Ye C, Dai A, Liu Q, Huang W, Sun X, Wang X, Xu P, Zhao L, Xia T, Zhong W, Yang D, Eric Xu H, Zhang Y, Wang MW",10.1038/S41467-021-24058-Z,2021-07-14,B,0.9973958333333334,0.9852749522080481,0.8792172717132049,../data/align_pdb//7duq_aligned.pdb,P43220,glp1r_human
+Protein",No,No,"Cong Z, Chen LN, Ma H, Zhou Q, Zou X, Ye C, Dai A, Liu Q, Huang W, Sun X, Wang X, Xu P, Zhao L, Xia T, Zhong W, Yang D, Eric Xu H, Zhang Y, Wang MW",10.1038/S41467-021-24058-Z,2021-07-14,B,0.9973958333333334,0.9852749522080478,0.8792172717126877,../data/align_pdb//7duq_aligned.pdb,P43220,glp1r_human
 glp1r_human,GLP1R,GLP-1,Glucagon,B1,Human,Cryo-EM,7DUR,-,3.3,R,Active,100,80,Gs,αs,DN human Gs: 8 stabilizing mutations,60,Compound 2,Small molecule,Ago-PAM,,Nanobody-35,Cholesterol,Lipid,Cofactor,"glucagon-like peptide 1-(7-36) amide (Human)
 glucagon (Human)
 glucagon-like peptide 1-(7-37) (Human)","Peptide
-Protein",No,No,"Cong Z, Chen LN, Ma H, Zhou Q, Zou X, Ye C, Dai A, Liu Q, Huang W, Sun X, Wang X, Xu P, Zhao L, Xia T, Zhong W, Yang D, Eric Xu H, Zhang Y, Wang MW",10.1038/S41467-021-24058-Z,2021-08-11,E,0.9892183288409704,0.7422973171224481,3.2878350361444753,../data/align_pdb//7dur_aligned.pdb,P43220,glp1r_human
+Protein",No,No,"Cong Z, Chen LN, Ma H, Zhou Q, Zou X, Ye C, Dai A, Liu Q, Huang W, Sun X, Wang X, Xu P, Zhao L, Xia T, Zhong W, Yang D, Eric Xu H, Zhang Y, Wang MW",10.1038/S41467-021-24058-Z,2021-08-11,E,0.9892183288409704,0.7422973171224481,3.287835036143982,../data/align_pdb//7dur_aligned.pdb,P43220,glp1r_human
 glp1r_human,GLP1R,GLP-1,Glucagon,B1,Human,Cryo-EM,7EVM,-,2.5,R,Active,100,60,Gs,αs,DN human Gs: S54N/G226A +6 more mutations,60,Compound 2,Small molecule,Ago-PAM,,Nanobody-35,Cholesterol,Lipid,Cofactor,"glucagon-like peptide 1-(7-36) amide (Human)
 glucagon (Human)
 glucagon-like peptide 1-(7-37) (Human)","Peptide
-Protein",No,No,"Cong Z, Chen LN, Ma H, Zhou Q, Zou X, Ye C, Dai A, Liu Q, Huang W, Sun X, Wang X, Xu P, Zhao L, Xia T, Zhong W, Yang D, Eric Xu H, Zhang Y, Wang MW",10.1038/S41467-021-24058-Z,2021-08-11,E,0.9858156028368794,0.6902088792438047,1.8069936478376687,../data/align_pdb//7evm_aligned.pdb,P43220,glp1r_human
+Protein",No,No,"Cong Z, Chen LN, Ma H, Zhou Q, Zou X, Ye C, Dai A, Liu Q, Huang W, Sun X, Wang X, Xu P, Zhao L, Xia T, Zhong W, Yang D, Eric Xu H, Zhang Y, Wang MW",10.1038/S41467-021-24058-Z,2021-08-11,E,0.9858156028368794,0.6902088792438047,1.8069936478375528,../data/align_pdb//7evm_aligned.pdb,P43220,glp1r_human
 glp1r_human,GLP1R,GLP-1,Glucagon,B1,Human,Cryo-EM,7KI1,-,2.5,R,Active,100,83,Gs,αs,DNGs: 9 muts incl S54N/G226A/A366S,89,taspoglutide,Peptide,Agonist,,Nanobody-35,,,,"glucagon-like peptide 1-(7-36) amide (Human)
 glucagon (Human)
 glucagon-like peptide 1-(7-37) (Human)","Peptide
-Protein",No,No,"Zhang X, Belousoff MJ, Liang YL, Danev R, Sexton PM, Wootten D",10.1016/J.CELREP.2021.109374,2021-08-04,E,0.9973958333333334,0.9689900869993148,1.4546017847463537,../data/align_pdb//7ki1_aligned.pdb,P43220,glp1r_human
+Protein",No,No,"Zhang X, Belousoff MJ, Liang YL, Danev R, Sexton PM, Wootten D",10.1016/J.CELREP.2021.109374,2021-08-04,E,0.9973958333333334,0.9689900869993155,1.4546017847467716,../data/align_pdb//7ki1_aligned.pdb,P43220,glp1r_human
 glp1r_human,GLP1R,GLP-1,Glucagon,B1,Human,Cryo-EM,7LCI,/structure/refined/7LCI,2.9,R,Active,100,84,Gs,αs,DNGas: DN Gs for stabilization,62,danuglipron,Small molecule,Agonist,,,,,,"glucagon-like peptide 1-(7-36) amide (Human)
 glucagon (Human)
 glucagon-like peptide 1-(7-37) (Human)","Peptide
-Protein",No,No,"Zhang X, Johnson RM, Drulyte I, Yu L, Kotecha A, Danev R, Wootten D, Sexton PM, Belousoff MJ",10.1016/J.STR.2021.04.008,2021-01-20,A,0.9921875,0.8144068447245661,3.905532639915478,../data/align_pdb//7lci_aligned.pdb,P43220,glp1r_human
+Protein",No,No,"Zhang X, Johnson RM, Drulyte I, Yu L, Kotecha A, Danev R, Wootten D, Sexton PM, Belousoff MJ",10.1016/J.STR.2021.04.008,2021-01-20,A,0.9921875,0.8144068447245661,3.9055326399159247,../data/align_pdb//7lci_aligned.pdb,P43220,glp1r_human
 glp1r_human,GLP1R,GLP-1,Glucagon,B1,Human,Cryo-EM,7LLL,-,3.7,R,Active,100,79,Gs,αs,DNGs: DN Gs protein for stabilization,59,Exendin-4,Small molecule,Agonist,,Nanobody-35,,,,"glucagon-like peptide 1-(7-36) amide (Human)
 glucagon (Human)
 glucagon-like peptide 1-(7-37) (Human)","Peptide
-Protein",No,No,"Deganutti G, Liang YL, Zhang X, Khoshouei M, Clydesdale L, Belousoff MJ, Venugopal H, Truong TT, Glukhova A, Keller AN, Gregory KJ, Leach K, Christopoulos A, Danev R, Reynolds CA, Zhao P, Sexton PM, Wootten D",10.1038/S41467-021-27760-0,2022-01-12,F,1.0,0.8988577782942223,1.8627198662666622,../data/align_pdb//7lll_aligned.pdb,P43220,glp1r_human
+Protein",No,No,"Deganutti G, Liang YL, Zhang X, Khoshouei M, Clydesdale L, Belousoff MJ, Venugopal H, Truong TT, Glukhova A, Keller AN, Gregory KJ, Leach K, Christopoulos A, Danev R, Reynolds CA, Zhao P, Sexton PM, Wootten D",10.1038/S41467-021-27760-0,2022-01-12,F,1.0,0.8988577782942205,1.8627198662674307,../data/align_pdb//7lll_aligned.pdb,P43220,glp1r_human
 glp1r_human,GLP1R,GLP-1,Glucagon,B1,Human,Cryo-EM,7LLY,/structure/refined/7LLY,3.3,R,Active,100,76,Gs,αs,DNGαs: muts stabilize nucleotide-free state,50,Oxyntomodulin,Small molecule,Agonist,,Nanobody-35,,,,"glucagon-like peptide 1-(7-36) amide (Human)
 glucagon (Human)
 glucagon-like peptide 1-(7-37) (Human)","Peptide
-Protein",No,No,"Deganutti G, Liang YL, Zhang X, Khoshouei M, Clydesdale L, Belousoff MJ, Venugopal H, Truong TT, Glukhova A, Keller AN, Gregory KJ, Leach K, Christopoulos A, Danev R, Reynolds CA, Zhao P, Sexton PM, Wootten D",10.1038/S41467-021-27760-0,2022-01-12,F,1.0,0.8754030999169865,1.860625627850488,../data/align_pdb//7lly_aligned.pdb,P43220,glp1r_human
+Protein",No,No,"Deganutti G, Liang YL, Zhang X, Khoshouei M, Clydesdale L, Belousoff MJ, Venugopal H, Truong TT, Glukhova A, Keller AN, Gregory KJ, Leach K, Christopoulos A, Danev R, Reynolds CA, Zhao P, Sexton PM, Wootten D",10.1038/S41467-021-27760-0,2022-01-12,F,1.0,0.875403099916989,1.8606256278504,../data/align_pdb//7lly_aligned.pdb,P43220,glp1r_human
 glp1r_human,GLP1R,GLP-1,Glucagon,B1,Human,Cryo-EM,7RG9,/structure/refined/7RG9,3.2,R,Active,100,57,Gs,αs,"GsαiN18: Gαs N-term→Gαi1(1-18), scFv16",56,Apo (no ligand),,,,Nanobody-35,,,,"glucagon-like peptide 1-(7-36) amide (Human)
 glucagon (Human)
 glucagon-like peptide 1-(7-37) (Human)","Peptide
-Protein",No,No,"Sun B, Willard FS, Feng D, Alsina-Fernandez J, Chen Q, Vieth M, Ho JD, Showalter AD, Stutsman C, Ding L, Suter TM, Dunbar JD, Carpenter JW, Mohammed FA, Aihara E, Brown RA, Bueno AB, Emmerson PJ, Moyers JS, Kobilka TS, Coghlan MP, Kobilka BK, Sloop KW",10.1073/PNAS.2116506119,2022-04-13,F,0.996268656716418,0.6519282821086392,1.9554324036298028,../data/align_pdb//7rg9_aligned.pdb,P43220,glp1r_human
+Protein",No,No,"Sun B, Willard FS, Feng D, Alsina-Fernandez J, Chen Q, Vieth M, Ho JD, Showalter AD, Stutsman C, Ding L, Suter TM, Dunbar JD, Carpenter JW, Mohammed FA, Aihara E, Brown RA, Bueno AB, Emmerson PJ, Moyers JS, Kobilka TS, Coghlan MP, Kobilka BK, Sloop KW",10.1073/PNAS.2116506119,2022-04-13,F,0.996268656716418,0.6519282821086393,1.9554324036298307,../data/align_pdb//7rg9_aligned.pdb,P43220,glp1r_human
 glp1r_human,GLP1R,GLP-1,Glucagon,B1,Human,Cryo-EM,7RGP,-,2.9,R,Active,100,81,Gs,αs,"GsαiN18: Gαs N-term→Gαi3(1-18), scFv16",55,tirzepatide,Peptide,Agonist,,Nanobody-35,,,,"glucagon-like peptide 1-(7-36) amide (Human)
 glucagon (Human)
 glucagon-like peptide 1-(7-37) (Human)","Peptide
-Protein",No,No,"Sun B, Willard FS, Feng D, Alsina-Fernandez J, Chen Q, Vieth M, Ho JD, Showalter AD, Stutsman C, Ding L, Suter TM, Dunbar JD, Carpenter JW, Mohammed FA, Aihara E, Brown RA, Bueno AB, Emmerson PJ, Moyers JS, Kobilka TS, Coghlan MP, Kobilka BK, Sloop KW",10.1073/PNAS.2116506119,2022-04-13,G,0.9973474801061007,0.9307105000083111,1.8275017063152732,../data/align_pdb//7rgp_aligned.pdb,P43220,glp1r_human
+Protein",No,No,"Sun B, Willard FS, Feng D, Alsina-Fernandez J, Chen Q, Vieth M, Ho JD, Showalter AD, Stutsman C, Ding L, Suter TM, Dunbar JD, Carpenter JW, Mohammed FA, Aihara E, Brown RA, Bueno AB, Emmerson PJ, Moyers JS, Kobilka TS, Coghlan MP, Kobilka BK, Sloop KW",10.1073/PNAS.2116506119,2022-04-13,G,0.9973474801061007,0.9307105000083107,1.8275017063161203,../data/align_pdb//7rgp_aligned.pdb,P43220,glp1r_human
 glp1r_human,GLP1R,GLP-1,Glucagon,B1,Human,Cryo-EM,7RTB,/structure/refined/7RTB,2.1,R,Active,100,82,Gs,αs,DNGs: DN Gs for stabilization,60,Peptide-19,Peptide,Agonist,,Nanobody-35,,,,"glucagon-like peptide 1-(7-36) amide (Human)
 glucagon (Human)
 glucagon-like peptide 1-(7-37) (Human)","Peptide
-Protein",No,No,"Johnson RM, Zhang X, Piper SJ, Nettleton TJ, Vandekolk TH, Langmead CJ, Danev R, Sexton PM, Wootten D",10.1016/J.BBRC.2021.09.016,2021-10-06,E,0.984375,0.9000159916392794,2.497525722169414,../data/align_pdb//7rtb_aligned.pdb,P43220,glp1r_human
+Protein",No,No,"Johnson RM, Zhang X, Piper SJ, Nettleton TJ, Vandekolk TH, Langmead CJ, Danev R, Sexton PM, Wootten D",10.1016/J.BBRC.2021.09.016,2021-10-06,E,0.984375,0.900015991639279,2.4975257221687377,../data/align_pdb//7rtb_aligned.pdb,P43220,glp1r_human
 glp1r_human,GLP1R,GLP-1,Glucagon,B1,Human,Cryo-EM,7S1M,/structure/refined/7S1M,2.4,R,Active,100,82,Gs,αs,DNGαs: dominant-negative Gs protein,59,Ex4-D-Ala,Peptide,Agonist,,Nanobody-35,,,,"glucagon-like peptide 1-(7-36) amide (Human)
 glucagon (Human)
 glucagon-like peptide 1-(7-37) (Human)","Peptide
-Protein",No,No,"Cary BP, Deganutti G, Zhao P, Truong TT, Piper SJ, Liu X, Belousoff MJ, Danev R, Sexton PM, Wootten D, Gellman SH",10.1038/S41589-021-00945-W,2022-01-05,F,0.9921259842519685,0.9659464502484538,1.0661781290517822,../data/align_pdb//7s1m_aligned.pdb,P43220,glp1r_human
+Protein",No,No,"Cary BP, Deganutti G, Zhao P, Truong TT, Piper SJ, Liu X, Belousoff MJ, Danev R, Sexton PM, Wootten D, Gellman SH",10.1038/S41589-021-00945-W,2022-01-05,F,0.9921259842519685,0.9659464502484537,1.066178129051638,../data/align_pdb//7s1m_aligned.pdb,P43220,glp1r_human
 glp1r_human,GLP1R,GLP-1,Glucagon,B1,Human,Cryo-EM,7VBH,/structure/refined/7VBH,3.0,R,Active,100,82,Gs,αs,DNGs: 8 muts to stabilize receptor complex,53,Peptide 20,Peptide,Agonist,,Nanobody-35,,,,"glucagon-like peptide 1-(7-36) amide (Human)
 glucagon (Human)
 glucagon-like peptide 1-(7-37) (Human)","Peptide
-Protein",No,No,"Zhao F, Zhou Q, Cong Z, Hang K, Zou X, Zhang C, Chen Y, Dai A, Liang A, Ming Q, Wang M, Chen LN, Xu P, Chang R, Feng W, Xia T, Zhang Y, Wu B, Yang D, Zhao L, Xu HE, Wang MW",10.1038/S41467-022-28683-0,2022-04-06,D,0.9947643979057592,0.9642324915235183,1.2719208945893425,../data/align_pdb//7vbh_aligned.pdb,P43220,glp1r_human
+Protein",No,No,"Zhao F, Zhou Q, Cong Z, Hang K, Zou X, Zhang C, Chen Y, Dai A, Liang A, Ming Q, Wang M, Chen LN, Xu P, Chang R, Feng W, Xia T, Zhang Y, Wu B, Yang D, Zhao L, Xu HE, Wang MW",10.1038/S41467-022-28683-0,2022-04-06,D,0.9947643979057592,0.9642324915235205,1.271920894591625,../data/align_pdb//7vbh_aligned.pdb,P43220,glp1r_human
 glp1r_human,GLP1R,GLP-1,Glucagon,B1,Human,Cryo-EM,7VBI,-,3.0,R,Active,100,82,Gs,αs,"DN human Gs: 8 muts, limits G-protein dissociation",58,Non-acylated tirzepatide,Peptide,Agonist,,Nanobody-35,,,,"glucagon-like peptide 1-(7-36) amide (Human)
 glucagon (Human)
 glucagon-like peptide 1-(7-37) (Human)","Peptide
-Protein",No,No,"Zhao F, Zhou Q, Cong Z, Hang K, Zou X, Zhang C, Chen Y, Dai A, Liang A, Ming Q, Wang M, Chen LN, Xu P, Chang R, Feng W, Xia T, Zhang Y, Wu B, Yang D, Zhao L, Xu HE, Wang MW",10.1038/S41467-022-28683-0,2022-03-02,D,0.9947643979057592,0.9734118287001544,1.0513057508651467,../data/align_pdb//7vbi_aligned.pdb,P43220,glp1r_human
+Protein",No,No,"Zhao F, Zhou Q, Cong Z, Hang K, Zou X, Zhang C, Chen Y, Dai A, Liang A, Ming Q, Wang M, Chen LN, Xu P, Chang R, Feng W, Xia T, Zhang Y, Wu B, Yang D, Zhao L, Xu HE, Wang MW",10.1038/S41467-022-28683-0,2022-03-02,D,0.9947643979057592,0.9734118287001555,1.051305750861223,../data/align_pdb//7vbi_aligned.pdb,P43220,glp1r_human
 glp1r_human,GLP1R,GLP-1,Glucagon,B1,Human,Cryo-EM,8JIS,/structure/refined/8JIS,2.5,R,Active,100,83,Gs,αs,"Mini-Gs/Gi chimera, α5 helix from Gs",60,Peptide 15 (P15),Peptide,Agonist,,Nanobody-35,,,,"glucagon-like peptide 1-(7-36) amide (Human)
 glucagon (Human)
 glucagon-like peptide 1-(7-37) (Human)","Peptide
-Protein",No,No,"Li Y, Zhou Q, Dai A, Zhao F, Chang R, Ying T, Wu B, Yang D, Wang MW, Cong Z",10.1073/PNAS.2303696120,2023-11-08,F,0.9895833333333334,0.9441540294647388,1.838190516710708,../data/align_pdb//8jis_aligned.pdb,P43220,glp1r_human
+Protein",No,No,"Li Y, Zhou Q, Dai A, Zhao F, Chang R, Ying T, Wu B, Yang D, Wang MW, Cong Z",10.1073/PNAS.2303696120,2023-11-08,F,0.9895833333333334,0.9441540294647388,1.8381905167125365,../data/align_pdb//8jis_aligned.pdb,P43220,glp1r_human
 glp1r_human,GLP1R,GLP-1,Glucagon,B1,Human,Cryo-EM,8WG7,/structure/refined/8WG7,2.5,R,Active,100,60,Gs,αs,DNGs: 9 muts incl S54N/G226A/A366S,59,Apo (no ligand),,,,Nanobody-35,,,,"glucagon-like peptide 1-(7-36) amide (Human)
 glucagon (Human)
 glucagon-like peptide 1-(7-37) (Human)","Peptide
-Protein",No,No,"Cong Z, Zhao F, Li Y, Luo G, Mai Y, Chen X, Chen Y, Lin S, Cai X, Zhou Q, Yang D, Wang MW",10.1038/S41421-024-00649-0,2024-03-06,E,0.9748201438848921,0.6661668572086158,1.8546568228805334,../data/align_pdb//8wg7_aligned.pdb,P43220,glp1r_human
+Protein",No,No,"Cong Z, Zhao F, Li Y, Luo G, Mai Y, Chen X, Chen Y, Lin S, Cai X, Zhou Q, Yang D, Wang MW",10.1038/S41421-024-00649-0,2024-03-06,E,0.9748201438848921,0.6661668572086158,1.8546568228805624,../data/align_pdb//8wg7_aligned.pdb,P43220,glp1r_human
 glp1r_human,GLP1R,GLP-1,Glucagon,B1,Human,Cryo-EM,8YW3,/structure/refined/8YW3,2.7,R,Active,100,82,Gs,αs,Gαs (short isoform) subunit,57,retatrutide,Protein,Agonist,,Nanobody-35,,,,"glucagon-like peptide 1-(7-36) amide (Human)
 glucagon (Human)
 glucagon-like peptide 1-(7-37) (Human)","Peptide
-Protein",No,No,"Li W, Zhou Q, Cong Z, Yuan Q, Li W, Zhao F, Xu HE, Zhao LH, Yang D, Wang MW",10.1038/S41421-024-00700-0,2024-09-18,D,0.9947916666666666,0.9815264889794738,0.970265411121997,../data/align_pdb//8yw3_aligned.pdb,P43220,glp1r_human
+Protein",No,No,"Li W, Zhou Q, Cong Z, Yuan Q, Li W, Zhao F, Xu HE, Zhao LH, Yang D, Wang MW",10.1038/S41421-024-00700-0,2024-09-18,D,0.9947916666666666,0.9815264889794731,0.9702654111216837,../data/align_pdb//8yw3_aligned.pdb,P43220,glp1r_human
 glp1r_human,GLP1R,GLP-1,Glucagon,B1,Human,Cryo-EM,8YWF,-,2.7,R,Active,100,84,Gs,αs,Gα chimera: Gi1 UniProt but Gs α5 tail,60,retatrutide,Protein,Agonist,,Nanobody-35,"20-[[(2~{s})-1-oxidanyl-1,5-bis(oxidanylidene)-5-[2-[2-(2-oxidanylideneethoxy)ethoxy]ethylamino]pentan-2-yl]amino]-20-oxidanylidene-icosanoic acid",Other,Cofactor,"glucagon-like peptide 1-(7-36) amide (Human)
 glucagon (Human)
 glucagon-like peptide 1-(7-37) (Human)","Peptide
-Protein",No,No,-,-,2025-04-16,F,0.9973958333333334,0.9741223107361181,1.154882077802165,../data/align_pdb//8ywf_aligned.pdb,P43220,glp1r_human
+Protein",No,No,-,-,2025-04-16,F,0.9973958333333334,0.9741223107361182,1.1548820777997961,../data/align_pdb//8ywf_aligned.pdb,P43220,glp1r_human
 glp1r_human,GLP1R,GLP-1,Glucagon,B1,Human,Cryo-EM,9BYO,-,2.3,R,Active,100,82,Gs,αs,Gs heterotrimer,60,Exendin-asp3,Peptide,Agonist,,Nanobody-35,,,,"glucagon-like peptide 1-(7-36) amide (Human)
 glucagon (Human)
 glucagon-like peptide 1-(7-37) (Human)","Peptide
-Protein",No,No,-,-,2025-06-11,A,1.0,0.9905164176590828,0.714299916095249,../data/align_pdb//9byo_aligned.pdb,P43220,glp1r_human
+Protein",No,No,-,-,2025-06-11,A,1.0,0.9905164176590833,0.7142999160937636,../data/align_pdb//9byo_aligned.pdb,P43220,glp1r_human
 glp1r_human,GLP1R,GLP-1,Glucagon,B1,Human,Cryo-EM,9C0K,-,2.7,R,Active,100,80,Gs,αs,-,51,Exendin-phe1,Peptide,Agonist,,Nanobody-35,,,,"glucagon-like peptide 1-(7-36) amide (Human)
 glucagon (Human)
 glucagon-like peptide 1-(7-37) (Human)","Peptide
-Protein",No,No,-,-,2025-06-11,A,0.9973262032085561,0.8948106808832607,2.260984686949484,../data/align_pdb//9c0k_aligned.pdb,P43220,glp1r_human
+Protein",No,No,-,-,2025-06-11,A,0.9973262032085561,0.8948106808832623,2.2609846869496923,../data/align_pdb//9c0k_aligned.pdb,P43220,glp1r_human
 glp1r_human,GLP1R,GLP-1,Glucagon,B1,Human,Cryo-EM,9E2A,-,3.3,R,Active,100,82,Gs,αs,Dominant-negative Gs heterotrimer,60,GLP-1(7-36)NH2,Small molecule,Agonist,,Nanobody-35,,,,"glucagon-like peptide 1-(7-36) amide (Human)
 glucagon (Human)
 glucagon-like peptide 1-(7-37) (Human)","Peptide
-Protein",No,No,"El Eid L, Manchanda Y, Austin G, Deane-Alder K, Rujan RM, Mariam Z, Oqua AI, Belousoff MJ, de la Serna JB, Sloop KW, Rutter GA, Montoya A, Withers DJ, Millership SJ, Bouzakri K, Jones B, Reynolds CA, Sexton PM, Wootten D, Deganutti G, Tomas A",10.1126/SCIADV.ADW0899,2025-10-29,F,0.9973958333333334,0.9762492813108499,1.1636185280506752,../data/align_pdb//9e2a_aligned.pdb,P43220,glp1r_human
+Protein",No,No,"El Eid L, Manchanda Y, Austin G, Deane-Alder K, Rujan RM, Mariam Z, Oqua AI, Belousoff MJ, de la Serna JB, Sloop KW, Rutter GA, Montoya A, Withers DJ, Millership SJ, Bouzakri K, Jones B, Reynolds CA, Sexton PM, Wootten D, Deganutti G, Tomas A",10.1126/SCIADV.ADW0899,2025-10-29,F,0.9973958333333334,0.9762492813108495,1.1636185280474185,../data/align_pdb//9e2a_aligned.pdb,P43220,glp1r_human
 glp1r_human,GLP1R,GLP-1,Glucagon,B1,Human,Cryo-EM,9EBN,-,3.4,R,Active,100,55,Gs,αs,DNGs: dominant-negative Gs protein,59,Apo (no ligand),,,,Nanobody-35,,,,"glucagon-like peptide 1-(7-36) amide (Human)
 glucagon (Human)
 glucagon-like peptide 1-(7-37) (Human)","Peptide
-Protein",No,No,"Cary BP, Hager MV, Mariam Z, Morris RK, Belousoff MJ, Deganutti G, Sexton PM, Wootten D, Gellman SH",10.1073/PNAS.2407574122,2025-03-26,E,1.0,0.6350746365824494,1.7048378352960483,../data/align_pdb//9ebn_aligned.pdb,P43220,glp1r_human
+Protein",No,No,"Cary BP, Hager MV, Mariam Z, Morris RK, Belousoff MJ, Deganutti G, Sexton PM, Wootten D, Gellman SH",10.1073/PNAS.2407574122,2025-03-26,E,1.0,0.6350746365824492,1.704837835295747,../data/align_pdb//9ebn_aligned.pdb,P43220,glp1r_human
 glp1r_human,GLP1R,GLP-1,Glucagon,B1,Human,Cryo-EM,9EBO,-,3.1,R,Active,100,81,Gs,αs,DN Gs protein,58,GLP-1 (ACPC18),Peptide,Agonist,,Nanobody-35,,,,"glucagon-like peptide 1-(7-36) amide (Human)
 glucagon (Human)
 glucagon-like peptide 1-(7-37) (Human)","Peptide
-Protein",No,No,"Cary BP, Hager MV, Mariam Z, Morris RK, Belousoff MJ, Deganutti G, Sexton PM, Wootten D, Gellman SH",10.1073/PNAS.2407574122,2025-03-26,F,1.0,0.9635421810886005,1.0590724584929543,../data/align_pdb//9ebo_aligned.pdb,P43220,glp1r_human
+Protein",No,No,"Cary BP, Hager MV, Mariam Z, Morris RK, Belousoff MJ, Deganutti G, Sexton PM, Wootten D, Gellman SH",10.1073/PNAS.2407574122,2025-03-26,F,1.0,0.9635421810886003,1.0590724584935358,../data/align_pdb//9ebo_aligned.pdb,P43220,glp1r_human
 glp1r_human,GLP1R,GLP-1,Glucagon,B1,Human,Cryo-EM,9IVG,/structure/refined/9IVG,3.0,R,Active,100,82,Gs,αs,Gs/Gi1 chimera; α5 tail is Gs-type,62,glucagon-like peptide 1-(9-36),Small molecule,Agonist (partial),,Nanobody-35,,,,"glucagon-like peptide 1-(7-36) amide (Human)
 glucagon (Human)
 glucagon-like peptide 1-(7-37) (Human)","Peptide
-Protein",No,No,"Li J, Li G, Mai Y, Liu X, Yang D, Zhou Q, Wang MW",10.1016/J.APSB.2024.09.002,2024-11-27,B,0.9791666666666666,0.8151466265204403,3.511540135997488,../data/align_pdb//9ivg_aligned.pdb,P43220,glp1r_human
+Protein",No,No,"Li J, Li G, Mai Y, Liu X, Yang D, Zhou Q, Wang MW",10.1016/J.APSB.2024.09.002,2024-11-27,B,0.9791666666666666,0.8151466265204403,3.511540135998262,../data/align_pdb//9ivg_aligned.pdb,P43220,glp1r_human
 glp1r_human,GLP1R,GLP-1,Glucagon,B1,Human,Cryo-EM,9IVM,-,3.2,R,Active,100,82,Gs,αs,Gαs/Gαi1 chimera (per UniProt metadata),62,"LSN3318839
 glucagon-like peptide 1-(9-36)",Small molecule,"Agonist (partial)
 PAM",,Nanobody-35,,,,"glucagon-like peptide 1-(7-36) amide (Human)
 glucagon (Human)
 glucagon-like peptide 1-(7-37) (Human)","Peptide
-Protein",No,No,-,-,2024-11-13,F,0.9973958333333334,0.9886434833333125,0.7876410880740775,../data/align_pdb//9ivm_aligned.pdb,P43220,glp1r_human
+Protein",No,No,-,-,2024-11-13,F,0.9973958333333334,0.9886434833333123,0.7876410880808133,../data/align_pdb//9ivm_aligned.pdb,P43220,glp1r_human
 glp1r_human,GLP1R,GLP-1,Glucagon,B1,Human,Cryo-EM,9J1P,/structure/refined/9J1P,3.0,R,Active,100,84,Gs,αs,Gs/Gi1 chimera for nanobody stabilization,60,g1:Ox,Peptide,Agonist,,Nanobody-35,,,,"glucagon-like peptide 1-(7-36) amide (Human)
 glucagon (Human)
 glucagon-like peptide 1-(7-37) (Human)","Peptide
-Protein",No,No,"Fan S, Li J, Zhuang J, Zhou Q, Mai Y, Lin B, Wang MW, Wu C",10.1021/JACS.4C12808,2025-02-26,F,0.9973958333333334,0.9840037876121507,0.857080384719098,../data/align_pdb//9j1p_aligned.pdb,P43220,glp1r_human
+Protein",No,No,"Fan S, Li J, Zhuang J, Zhou Q, Mai Y, Lin B, Wang MW, Wu C",10.1021/JACS.4C12808,2025-02-26,F,0.9973958333333334,0.9840037876121507,0.8570803847222898,../data/align_pdb//9j1p_aligned.pdb,P43220,glp1r_human
 glp1r_human,GLP1R,GLP-1,Glucagon,B1,Human,Cryo-EM,9MZE,-,2.2,R,Active,100,82,Gs,αs,Gαs (short isoform) subunit,58,Oxyntomodulin,Small molecule,Agonist,,Nanobody-35,,,,"glucagon-like peptide 1-(7-36) amide (Human)
 glucagon (Human)
 glucagon-like peptide 1-(7-37) (Human)","Peptide
-Protein",No,No,-,-,2026-04-22,E,0.9947916666666666,0.9486428036502584,1.8067122635888262,../data/align_pdb//9mze_aligned.pdb,P43220,glp1r_human
+Protein",No,No,-,-,2026-04-22,E,0.9947916666666666,0.9486428036502575,1.8067122635874768,../data/align_pdb//9mze_aligned.pdb,P43220,glp1r_human
 glp1r_human,GLP1R,GLP-1,Glucagon,B1,Human,Cryo-EM,9MZF,-,2.5,R,Active,100,80,Gs,αs,-,59,Peptide 15,Peptide,Agonist,,Nanobody-35,,,,"glucagon-like peptide 1-(7-36) amide (Human)
 glucagon (Human)
 glucagon-like peptide 1-(7-37) (Human)","Peptide
-Protein",No,No,-,-,2026-04-22,E,1.0,0.9380657847988213,1.5055702120085865,../data/align_pdb//9mzf_aligned.pdb,P43220,glp1r_human
+Protein",No,No,-,-,2026-04-22,E,1.0,0.9380657847988209,1.5055702120084833,../data/align_pdb//9mzf_aligned.pdb,P43220,glp1r_human
 glp1r_human,GLP1R,GLP-1,Glucagon,B1,Human,Cryo-EM,9N05,-,2.2,R,Active,100,80,Gs,αs,Human Gs heterotrimer: Gαs-short/Gβ1/Gγ2,58,SRB103Q,Peptide,Agonist,,Nanobody-35,,,,"glucagon-like peptide 1-(7-36) amide (Human)
 glucagon (Human)
 glucagon-like peptide 1-(7-37) (Human)","Peptide
-Protein",No,No,-,-,2026-04-22,E,1.0,0.9470516688813979,1.2181517439975051,../data/align_pdb//9n05_aligned.pdb,P43220,glp1r_human
+Protein",No,No,-,-,2026-04-22,E,1.0,0.947051668881398,1.2181517439976333,../data/align_pdb//9n05_aligned.pdb,P43220,glp1r_human
 glp1r_human,GLP1R,GLP-1,Glucagon,B1,Human,Cryo-EM,9N1P,-,2.9,R,Active,100,80,Gs,αs,-,58,SRB103H,Peptide,Agonist,,Nanobody-35,,,,"glucagon-like peptide 1-(7-36) amide (Human)
 glucagon (Human)
 glucagon-like peptide 1-(7-37) (Human)","Peptide
-Protein",No,No,-,-,2026-04-22,F,1.0,0.9429873698499169,1.3468765046823394,../data/align_pdb//9n1p_aligned.pdb,P43220,glp1r_human
+Protein",No,No,-,-,2026-04-22,F,1.0,0.9429873698499168,1.3468765046837259,../data/align_pdb//9n1p_aligned.pdb,P43220,glp1r_human
 glp1r_human,GLP1R,GLP-1,Glucagon,B1,Human,Cryo-EM,9X20,-,3.2,R,Active,100,82,Gi/o,αi1,Human Gi1 heterotrimer,64,Glucagon-like peptide 1(7-36),Peptide,Agonist,,,,,,"glucagon-like peptide 1-(7-36) amide (Human)
 glucagon (Human)
 glucagon-like peptide 1-(7-37) (Human)","Peptide
-Protein",No,No,"Zhou Q, Li J, Zhang Y, Cai X, Han W, Yang D, Wang MW",10.1016/J.APSB.2026.01.023,2026-05-06,B,0.9973958333333334,0.9847278742151251,0.9051213088194803,../data/align_pdb//9x20_aligned.pdb,P43220,glp1r_human
+Protein",No,No,"Zhou Q, Li J, Zhang Y, Cai X, Han W, Yang D, Wang MW",10.1016/J.APSB.2026.01.023,2026-05-06,B,0.9973958333333334,0.9847278742151255,0.9051213088234996,../data/align_pdb//9x20_aligned.pdb,P43220,glp1r_human
 glp1r_human,GLP1R,GLP-1,Glucagon,B1,Human,Cryo-EM,7S15,/structure/refined/7S15,3.8,R,Active,91,82,-,-,-,-,CHEMBL5191519,Small molecule,Agonist,,,,,,"glucagon-like peptide 1-(7-36) amide (Human)
 glucagon (Human)
 glucagon-like peptide 1-(7-37) (Human)","Peptide
-Protein",No,No,"Griffith DA, Edmonds DJ, Fortin JP, Kalgutkar AS, Kuzmiski JB, Loria PM, Saxena AR, Bagley SW, Buckeridge C, Curto JM, Derksen DR, Dias JM, Griffor MC, Han S, Jackson VM, Landis MS, Lettiere D, Limberakis C, Liu Y, Mathiowetz AM, Patel JC, Piotrowski DW, Price DA, Ruggeri RB, Tess DA.",10.1021/acs.jmedchem.1c01856,2022-06-08,A,0.9790575916230366,0.8006921382381839,3.7693512564278846,../data/align_pdb//7s15_aligned.pdb,P43220,glp1r_human
+Protein",No,No,"Griffith DA, Edmonds DJ, Fortin JP, Kalgutkar AS, Kuzmiski JB, Loria PM, Saxena AR, Bagley SW, Buckeridge C, Curto JM, Derksen DR, Dias JM, Griffor MC, Han S, Jackson VM, Landis MS, Lettiere D, Limberakis C, Liu Y, Mathiowetz AM, Patel JC, Piotrowski DW, Price DA, Ruggeri RB, Tess DA.",10.1021/acs.jmedchem.1c01856,2022-06-08,A,0.9790575916230366,0.8006921382381834,3.7693512564278,../data/align_pdb//7s15_aligned.pdb,P43220,glp1r_human
 glp1r_human,GLP1R,GLP-1,Glucagon,B1,Human,Cryo-EM,7LCK,/structure/refined/7LCK,3.2,R,Active,99,84,-,-,-,-,danuglipron,Small molecule,Agonist,,,,,,"glucagon-like peptide 1-(7-36) amide (Human)
 glucagon (Human)
 glucagon-like peptide 1-(7-37) (Human)","Peptide
-Protein",No,No,"Zhang X, Johnson RM, Drulyte I, Yu L, Kotecha A, Danev R, Wootten D, Sexton PM, Belousoff MJ",10.1016/J.STR.2021.04.008,2021-01-20,A,1.0,0.8174942972926166,3.823738168969601,../data/align_pdb//7lck_aligned.pdb,P43220,glp1r_human
+Protein",No,No,"Zhang X, Johnson RM, Drulyte I, Yu L, Kotecha A, Danev R, Wootten D, Sexton PM, Belousoff MJ",10.1016/J.STR.2021.04.008,2021-01-20,A,1.0,0.817494297292615,3.8237381689698906,../data/align_pdb//7lck_aligned.pdb,P43220,glp1r_human
 glp1r_human,GLP1R,GLP-1,Glucagon,B1,Human,Cryo-EM,7LCJ,/structure/refined/7LCJ,2.8,R,Active,99,84,-,-,-,-,danuglipron,Small molecule,Agonist,,,,,,"glucagon-like peptide 1-(7-36) amide (Human)
 glucagon (Human)
 glucagon-like peptide 1-(7-37) (Human)","Peptide
-Protein",No,No,"Zhang X, Johnson RM, Drulyte I, Yu L, Kotecha A, Danev R, Wootten D, Sexton PM, Belousoff MJ",10.1016/J.STR.2021.04.008,2021-01-20,A,1.0,0.8171420371513484,3.8821633926000243,../data/align_pdb//7lcj_aligned.pdb,P43220,glp1r_human
+Protein",No,No,"Zhang X, Johnson RM, Drulyte I, Yu L, Kotecha A, Danev R, Wootten D, Sexton PM, Belousoff MJ",10.1016/J.STR.2021.04.008,2021-01-20,A,1.0,0.8171420371513486,3.88216339260047,../data/align_pdb//7lcj_aligned.pdb,P43220,glp1r_human
 glp1r_human,GLP1R,GLP-1,Glucagon,B1,Human,X-ray,6KK7,/structure/refined/6KK7,3.1,A,Inactive,0,56,-,-,-,-,PF-06372222,Small molecule,NAM,"T4-Lysozyme
 BRIL",,,,,"glucagon-like peptide 1-(7-36) amide (Human)
 glucagon (Human)
 glucagon-like peptide 1-(7-37) (Human)","Peptide
-Protein",No,No,"Xu Y, Wang Y, Wang Y, Liu K, Peng Y, Yao D, Tao H, Liu H, Song G",10.1107/S2052252519013496,2019-11-13,A,0.6666666666666666,0.60279240052944,2.9298935579324263,../data/align_pdb//6kk7_aligned.pdb,P43220,glp1r_human
+Protein",No,No,"Xu Y, Wang Y, Wang Y, Liu K, Peng Y, Yao D, Tao H, Liu H, Song G",10.1107/S2052252519013496,2019-11-13,A,0.6666666666666666,0.60279240052944,2.92989355793235,../data/align_pdb//6kk7_aligned.pdb,P43220,glp1r_human
 glp1r_human,GLP1R,GLP-1,Glucagon,B1,Human,X-ray,6KK1,/structure/refined/6KK1,2.8,A,Inactive,0,56,-,-,-,-,PF-06372222,Small molecule,NAM,T4-Lysozyme,,,,,"glucagon-like peptide 1-(7-36) amide (Human)
 glucagon (Human)
 glucagon-like peptide 1-(7-37) (Human)","Peptide
-Protein",No,No,"Xu Y, Wang Y, Wang Y, Liu K, Peng Y, Yao D, Tao H, Liu H, Song G",10.1107/S2052252519013496,2019-11-13,A,0.6588541666666666,0.6054500002554709,2.9137333785245256,../data/align_pdb//6kk1_aligned.pdb,P43220,glp1r_human
+Protein",No,No,"Xu Y, Wang Y, Wang Y, Liu K, Peng Y, Yao D, Tao H, Liu H, Song G",10.1107/S2052252519013496,2019-11-13,A,0.6588541666666666,0.605450000255471,2.913733378524449,../data/align_pdb//6kk1_aligned.pdb,P43220,glp1r_human
 glp1r_human,GLP1R,GLP-1,Glucagon,B1,Human,X-ray,6KJV,/structure/refined/6KJV,2.8,A,Inactive,0,56,-,-,-,-,PF-06372222,Small molecule,NAM,Endolysin,,1-oleoyl-r-glycerol,Lipid,,"glucagon-like peptide 1-(7-36) amide (Human)
 glucagon (Human)
 glucagon-like peptide 1-(7-37) (Human)","Peptide
-Protein",No,No,"Xu Y, Wang Y, Wang Y, Liu K, Peng Y, Yao D, Tao H, Liu H, Song G",10.1107/S2052252519013496,2019-11-13,A,0.65625,0.6052440644636121,3.122845849368724,../data/align_pdb//6kjv_aligned.pdb,P43220,glp1r_human
+Protein",No,No,"Xu Y, Wang Y, Wang Y, Liu K, Peng Y, Yao D, Tao H, Liu H, Song G",10.1107/S2052252519013496,2019-11-13,A,0.65625,0.605244064463612,3.122845849368742,../data/align_pdb//6kjv_aligned.pdb,P43220,glp1r_human
 glp1r_human,GLP1R,GLP-1,Glucagon,B1,Human,X-ray,5VEX,/structure/refined/5VEX,3.0,A,Inactive,0,56,-,-,-,-,NNC0640,Small molecule,NAM,T4-Lysozyme,,,,,"glucagon-like peptide 1-(7-36) amide (Human)
 glucagon (Human)
 glucagon-like peptide 1-(7-37) (Human)","Peptide
-Protein",No,No,"Song G, Yang D, Wang Y, de Graaf C, Zhou Q, Jiang S, Liu K, Cai X, Dai A, Lin G, Liu D, Wu F, Wu Y, Zhao S, Ye L, Han GW, Lau J, Wu B, Hanson MA, Liu ZJ, Wang MW, Stevens RC",10.1038/NATURE22378,2017-05-17,A,0.6536458333333334,0.5989514889477389,3.204825869665783,../data/align_pdb//5vex_aligned.pdb,P43220,glp1r_human
+Protein",No,No,"Song G, Yang D, Wang Y, de Graaf C, Zhou Q, Jiang S, Liu K, Cai X, Dai A, Lin G, Liu D, Wu F, Wu Y, Zhao S, Ye L, Han GW, Lau J, Wu B, Hanson MA, Liu ZJ, Wang MW, Stevens RC",10.1038/NATURE22378,2017-05-17,A,0.6536458333333334,0.5989514889477391,3.204825869665696,../data/align_pdb//5vex_aligned.pdb,P43220,glp1r_human
 glp1r_human,GLP1R,GLP-1,Glucagon,B1,Human,X-ray,5NX2,-,3.7,A,Intermediate,27,84,-,-,-,-,Peptide 5,Small molecule,Agonist,,,"D-glcnac
 Octyl 1-thio-glucoside","Detergent
 Other",,"glucagon-like peptide 1-(7-36) amide (Human)
 glucagon (Human)
 glucagon-like peptide 1-(7-37) (Human)","Peptide
-Protein",No,No,"Jazayeri A, Rappas M, Brown AJH, Kean J, Errey JC, Robertson NJ, Fiez-Vandal C, Andrews SP, Congreve M, Bortolato A, Mason JS, Baig AH, Teobald I, Dore AS, Weir M, Cooke RM, Marshall FH",10.1038/NATURE22800,2017-06-14,A,0.9479166666666666,0.741000305218163,4.275765313898696,../data/align_pdb//5nx2_aligned.pdb,P43220,glp1r_human
+Protein",No,No,"Jazayeri A, Rappas M, Brown AJH, Kean J, Errey JC, Robertson NJ, Fiez-Vandal C, Andrews SP, Congreve M, Bortolato A, Mason JS, Baig AH, Teobald I, Dore AS, Weir M, Cooke RM, Marshall FH",10.1038/NATURE22800,2017-06-14,A,0.9479166666666666,0.7410003052181628,4.275765313898494,../data/align_pdb//5nx2_aligned.pdb,P43220,glp1r_human
 glp1r_human,GLP1R,GLP-1,Glucagon,B1,Human,X-ray,6LN2,/structure/refined/6LN2,3.2,A,Inactive,0,82,-,-,-,-,PF-06372222,Small molecule,NAM,Rubredoxin,,"Zinc ion
 D-glcnac","Ion
 Other",Cofactor,"glucagon-like peptide 1-(7-36) amide (Human)
 glucagon (Human)
 glucagon-like peptide 1-(7-37) (Human)","Peptide
-Protein",No,No,"Wu F, Yang L, Hang K, Laursen M, Wu L, Han GW, Ren Q, Roed NK, Lin G, Hanson MA, Jiang H, Wang MW, Reedtz-Runge S, Song G, Stevens RC",10.1038/S41467-020-14934-5,2020-03-18,A,0.9635416666666666,0.6377369920782117,4.1403027160457055,../data/align_pdb//6ln2_aligned.pdb,P43220,glp1r_human
+Protein",No,No,"Wu F, Yang L, Hang K, Laursen M, Wu L, Han GW, Ren Q, Roed NK, Lin G, Hanson MA, Jiang H, Wang MW, Reedtz-Runge S, Song G, Stevens RC",10.1038/S41467-020-14934-5,2020-03-18,A,0.9635416666666666,0.6377369920782116,4.140302716045587,../data/align_pdb//6ln2_aligned.pdb,P43220,glp1r_human
 glp1r_human,GLP1R,GLP-1,Glucagon,B1,Human,X-ray,5VEW,/structure/refined/5VEW,2.7,A,Inactive,0,56,-,-,-,-,PF-06372222,Small molecule,NAM,T4-Lysozyme,,"Oleic acid
 1-oleoyl-r-glycerol",Lipid,Cofactor,"glucagon-like peptide 1-(7-36) amide (Human)
 glucagon (Human)
 glucagon-like peptide 1-(7-37) (Human)","Peptide
-Protein",No,No,"Song G, Yang D, Wang Y, de Graaf C, Zhou Q, Jiang S, Liu K, Cai X, Dai A, Lin G, Liu D, Wu F, Wu Y, Zhao S, Ye L, Han GW, Lau J, Wu B, Hanson MA, Liu ZJ, Wang MW, Stevens RC",10.1038/NATURE22378,2017-05-24,A,0.6536458333333334,0.6034468540741794,3.0977506812696234,../data/align_pdb//5vew_aligned.pdb,P43220,glp1r_human
+Protein",No,No,"Song G, Yang D, Wang Y, de Graaf C, Zhou Q, Jiang S, Liu K, Cai X, Dai A, Lin G, Liu D, Wu F, Wu Y, Zhao S, Ye L, Han GW, Lau J, Wu B, Hanson MA, Liu ZJ, Wang MW, Stevens RC",10.1038/NATURE22378,2017-05-24,A,0.6536458333333334,0.6034468540741795,3.0977506812695155,../data/align_pdb//5vew_aligned.pdb,P43220,glp1r_human
 glp2r_human,GLP2R,GLP-2,Glucagon,B1,Human,Cryo-EM,7D68,-,3.0,R,Active,100,52,Gs,αs,Gαs/Gαi1 chimera: G226A/A366S DN muts,57,glucagon-like peptide 2 (Human),Protein,Agonist,,Nanobody-35,,,,"glucagon-like peptide 2 (Human)
 glucagon-like peptide 2-(3-33) (Human)
 glucagon-like peptide 2 (Mouse)
 glucagon-like peptide 2-(3-33) (Mouse)","Peptide
-Protein",No,No,"Sun W, Chen LN, Zhou Q, Zhao LH, Yang D, Zhang H, Cong Z, Shen DD, Zhao F, Zhou F, Cai X, Chen Y, Zhou Y, Gadgaard S, van der Velden WJC, Zhao S, Jiang Y, Rosenkilde MM, Xu HE, Zhang Y, Wang MW",10.1038/S41422-020-00442-0,2020-12-16,F,0.4897260273972603,0.6945555176494529,2.13597325499783,../data/align_pdb//7d68_aligned.pdb,O95838,glp2r_human
-glr_human,GCGR,glucagon,Glucagon,B1,Human,Cryo-EM,7V35,/structure/refined/7V35,3.4,R,Active,100,82,Gs,αs,DNGs: 8 muts incl S54N/G226A/E268A/I285T,53,Peptide 20,Peptide,Agonist,,Nanobody-35,,,,glucagon (Human),Protein,No,No,"Zhao F, Zhou Q, Cong Z, Hang K, Zou X, Zhang C, Chen Y, Dai A, Liang A, Ming Q, Wang M, Chen LN, Xu P, Chang R, Feng W, Xia T, Zhang Y, Wu B, Yang D, Zhao L, Xu HE, Wang MW",10.1038/S41467-022-28683-0,2022-03-02,F,0.5104166666666666,0.9036242840021352,2.338403397924295,../data/align_pdb//7v35_aligned.pdb,P47871,glr_human
+Protein",No,No,"Sun W, Chen LN, Zhou Q, Zhao LH, Yang D, Zhang H, Cong Z, Shen DD, Zhao F, Zhou F, Cai X, Chen Y, Zhou Y, Gadgaard S, van der Velden WJC, Zhao S, Jiang Y, Rosenkilde MM, Xu HE, Zhang Y, Wang MW",10.1038/S41422-020-00442-0,2020-12-16,F,0.4897260273972603,0.6945555176494529,2.135973254997782,../data/align_pdb//7d68_aligned.pdb,O95838,glp2r_human
+glr_human,GCGR,glucagon,Glucagon,B1,Human,Cryo-EM,7V35,/structure/refined/7V35,3.4,R,Active,100,82,Gs,αs,DNGs: 8 muts incl S54N/G226A/E268A/I285T,53,Peptide 20,Peptide,Agonist,,Nanobody-35,,,,glucagon (Human),Protein,No,No,"Zhao F, Zhou Q, Cong Z, Hang K, Zou X, Zhang C, Chen Y, Dai A, Liang A, Ming Q, Wang M, Chen LN, Xu P, Chang R, Feng W, Xia T, Zhang Y, Wu B, Yang D, Zhao L, Xu HE, Wang MW",10.1038/S41467-022-28683-0,2022-03-02,F,0.5104166666666666,0.9036242840021346,2.3384033979229084,../data/align_pdb//7v35_aligned.pdb,P47871,glr_human
 glr_human,GCGR,glucagon,Glucagon,B1,Human,Cryo-EM,8JIT,-,2.9,R,Active,100,82,Gs,αs,DNGs: dominant-negative Gs protein,58,"N-hexadecanoyl-L-glutamic acid
 COTADUTIDE","Protein
-Small molecule",Agonist,,Nanobody-35,,,,glucagon (Human),Protein,No,No,"Li Y, Zhou Q, Dai A, Zhao F, Chang R, Ying T, Wu B, Yang D, Wang MW, Cong Z",10.1073/PNAS.2303696120,2023-09-06,F,0.5104166666666666,0.9253251420280358,2.0417189434528384,../data/align_pdb//8jit_aligned.pdb,P47871,glr_human
-glr_human,GCGR,glucagon,Glucagon,B1,Human,Cryo-EM,8WG8,/structure/refined/8WG8,2.7,R,Active,100,55,Gs,αs,G112: Gi1 N-term chimera; 9 DN mutations,59,Unknown peptide (Chain X),Peptide,Unknown,,,,,,glucagon (Human),Protein,No,No,"Cong Z, Zhao F, Li Y, Luo G, Mai Y, Chen X, Chen Y, Lin S, Cai X, Zhou Q, Yang D, Wang MW",10.1038/S41421-024-00649-0,2024-03-06,E,0.5437262357414449,0.6119550753611646,2.2501329626684727,../data/align_pdb//8wg8_aligned.pdb,P47871,glr_human
-glr_human,GCGR,glucagon,Glucagon,B1,Human,Cryo-EM,6LMK,/structure/refined/6LMK,3.7,R,Active,100,82,Gs,αs,Native human Gs heterotrimer,59,Glucagon,Small molecule,Agonist,,Nanobody-35,,,,glucagon (Human),Protein,No,No,"Qiao A, Han S, Li X, Li Z, Zhao P, Dai A, Chang R, Tai L, Tan Q, Chu X, Ma L, Thorsen TS, Reedtz-Runge S, Yang D, Wang MW, Sexton PM, Wootten D, Sun F, Zhao Q, Wu B",10.1126/SCIENCE.AAZ5346,2020-04-01,E,0.5104166666666666,0.9244701273154491,2.0555099073259564,../data/align_pdb//6lmk_aligned.pdb,P47871,glr_human
-glr_human,GCGR,glucagon,Glucagon,B1,Human,Cryo-EM,6LML,/structure/refined/6LML,3.9,R,Active,100,82,Gi/o,αi1,Human Gi1 heterotrimer,63,Glucagon,Small molecule,Agonist,,,,,,glucagon (Human),Protein,No,No,"Qiao A, Han S, Li X, Li Z, Zhao P, Dai A, Chang R, Tai L, Tan Q, Chu X, Ma L, Thorsen TS, Reedtz-Runge S, Yang D, Wang MW, Sexton PM, Wootten D, Sun F, Zhao Q, Wu B",10.1126/SCIENCE.AAZ5346,2020-04-01,F,0.5182291666666666,0.9141309210155798,2.2358175645804073,../data/align_pdb//6lml_aligned.pdb,P47871,glr_human
-glr_human,GCGR,glucagon,Glucagon,B1,Human,Cryo-EM,6WHC,/structure/refined/6WHC,3.4,R,Active,100,77,Gs,αs,DN Gs: 8 mutations for stabilization,56,Peptide 15 (P15),Peptide,Agonist,,Nanobody-35,,,,glucagon (Human),Protein,No,No,"Chang R, Zhang X, Qiao A, Dai A, Belousoff MJ, Tan Q, Shao L, Zhong L, Lin G, Liang YL, Ma L, Han S, Yang D, Danev R, Wang MW, Wootten D, Wu B, Sexton PM",10.1074/JBC.RA120.013793,2020-05-27,F,0.5067385444743935,0.8573214360280924,2.4218408825649345,../data/align_pdb//6whc_aligned.pdb,P47871,glr_human
-glr_human,GCGR,glucagon,Glucagon,B1,Human,Cryo-EM,6WPW,/structure/refined/6WPW,3.1,R,Active,100,83,Gs,αs,Human Gαs short splice variant,56,Glucagon derivative ZP3780,Peptide,Agonist,,Nanobody-35,,,,glucagon (Human),Protein,No,No,"Hilger D, Kumar KK, Hu H, Pedersen MF, O'Brien ES, Giehm L, Jennings C, Eskici G, Inoue A, Lerch M, Mathiesen JM, Skiniotis G, Kobilka BK",10.1126/SCIENCE.ABA3373,2020-08-12,F,0.5104166666666666,0.9254922934310102,2.0921157912408774,../data/align_pdb//6wpw_aligned.pdb,P47871,glr_human
-glr_human,GCGR,glucagon,Glucagon,B1,Human,Cryo-EM,8FU6,/structure/refined/8FU6,2.9,R,Active,100,72,Gs,αs,Gs heterotrimer w/ ZP3780; unproductive(RAMP2),54,Glucagon derivative ZP3780,Peptide,Agonist,,Nanobody-35,,,,glucagon (Human),Protein,No,No,"Krishna Kumar K, O'Brien ES, Habrian CH, Latorraca NR, Wang H, Tuneew I, Montabana E, Marqusee S, Hilger D, Isacoff EY, Mathiesen JM, Kobilka BK",10.1016/J.CELL.2023.02.028,2023-04-12,F,0.5,0.8098137232350248,2.177186668644946,../data/align_pdb//8fu6_aligned.pdb,P47871,glr_human
-glr_human,GCGR,glucagon,Glucagon,B1,Human,Cryo-EM,8JIQ,/structure/refined/8JIQ,3.4,R,Active,100,79,Gs,αs,DNGαs: dominant-negative Gs protein,56,Peptide 15 (P15),Peptide,Agonist,,Nanobody-35,,,,glucagon (Human),Protein,No,No,"Li Y, Zhou Q, Dai A, Zhao F, Chang R, Ying T, Wu B, Yang D, Wang MW, Cong Z",10.1073/PNAS.2303696120,2023-09-13,F,0.503957783641161,0.8705438736931578,2.612807549515648,../data/align_pdb//8jiq_aligned.pdb,P47871,glr_human
-glr_human,GCGR,glucagon,Glucagon,B1,Human,Cryo-EM,8JIU,/structure/refined/8JIU,2.8,R,Active,100,82,Gs,αs,DNGs: dominant-negative Gs protein,59,SAR425899,Peptide,Agonist,,Nanobody-35,,,,glucagon (Human),Protein,No,No,"Li Y, Zhou Q, Dai A, Zhao F, Chang R, Ying T, Wu B, Yang D, Wang MW, Cong Z",10.1073/PNAS.2303696120,2023-09-13,F,0.5104166666666666,0.9193052861705512,2.1251177927482416,../data/align_pdb//8jiu_aligned.pdb,P47871,glr_human
-glr_human,GCGR,glucagon,Glucagon,B1,Human,Cryo-EM,8YW5,/structure/refined/8YW5,2.8,R,Active,100,79,Gs,αs,"Gs α subunit, short isoform, native human",57,retatrutide,Protein,Agonist,,Nanobody-35,,,,glucagon (Human),Protein,No,No,"Li W, Zhou Q, Cong Z, Yuan Q, Li W, Zhao F, Xu HE, Zhao LH, Yang D, Wang MW",10.1038/S41421-024-00700-0,2024-08-07,B,0.5065963060686016,0.885584481673053,2.1171134343740214,../data/align_pdb//8yw5_aligned.pdb,P47871,glr_human
-glr_human,GCGR,glucagon,Glucagon,B1,Human,Cryo-EM,9MZG,-,3.0,R,Active,100,81,Gs,αs,Gs heterotrimer,59,Glucagon,Small molecule,Agonist,,Nanobody-35,,,,glucagon (Human),Protein,No,No,-,-,2026-04-22,B,0.5078125,0.9308060228167353,2.050369153387263,../data/align_pdb//9mzg_aligned.pdb,P47871,glr_human
-glr_human,GCGR,glucagon,Glucagon,B1,Human,Cryo-EM,9N04,-,2.3,R,Active,100,82,Gs,αs,Gs heterotrimer stabilized by Nb35,59,Peptide 15,Peptide,Agonist,,Nanobody-35,,,,glucagon (Human),Protein,No,No,-,-,2026-04-22,E,0.5026041666666666,0.933884196993985,1.9311943184001408,../data/align_pdb//9n04_aligned.pdb,P47871,glr_human
-glr_human,GCGR,glucagon,Glucagon,B1,Human,Cryo-EM,9N0E,-,2.3,R,Active,100,81,Gs,αs,Wild-type Gs heterotrimer,58,Oxyntomodulin,Small molecule,Agonist,,Nanobody-35,,,,glucagon (Human),Protein,No,No,-,-,2026-04-22,E,0.515625,0.9376197695348378,1.9189050702987465,../data/align_pdb//9n0e_aligned.pdb,P47871,glr_human
-glr_human,GCGR,glucagon,Glucagon,B1,Human,Cryo-EM,9N1Q,-,3.0,R,Active,100,82,Gs,αs,-,58,SRB103H,Peptide,Agonist,,Nanobody-35,,,,glucagon (Human),Protein,No,No,-,-,2026-04-22,F,0.515625,0.934614156434678,1.9637137494438022,../data/align_pdb//9n1q_aligned.pdb,P47871,glr_human
-glr_human,GCGR,glucagon,Glucagon,B1,Human,Cryo-EM,9N2I,-,3.0,R,Active,100,82,Gs,αs,Gs heterotrimer,58,SRB103Q,Peptide,Agonist,,Nanobody-35,,,,glucagon (Human),Protein,No,No,-,-,2026-04-22,A,0.5130208333333334,0.9334480291281056,1.9980345599527898,../data/align_pdb//9n2i_aligned.pdb,P47871,glr_human
-glr_human,GCGR,glucagon,Glucagon,B1,Human,Cryo-EM,8JRV,-,3.3,R,Active,4,64,Beta,Beta-arrestin-1,"Cys-free β-arr1 (7 Cys muts), R169E, scFv30",85,Glucagon,Small molecule,Agonist,,Nanobody 32,,,,glucagon (Human),Protein,No,No,"Chen K, Zhang C, Lin S, Yan X, Cai H, Yi C, Ma L, Chu X, Liu Y, Zhu Y, Han S, Zhao Q, Wu B",10.1038/S41586-023-06420-X,2023-08-16,A,0.4872611464968153,0.642945372526725,3.367918006351665,../data/align_pdb//8jrv_aligned.pdb,P47871,glr_human
-glr_human,GCGR,glucagon,Glucagon,B1,Human,Cryo-EM,8JRU,-,3.5,R,Active,0,53,Beta,Beta-arrestin-1,"Cys-free bo β-arr1, R169E, scFv30 C-term swap",83,Apo (no ligand),,,,Nanobody 32,,,,glucagon (Human),Protein,No,No,"Chen K, Zhang C, Lin S, Yan X, Cai H, Yi C, Ma L, Chu X, Liu Y, Zhu Y, Han S, Zhao Q, Wu B",10.1038/S41586-023-06420-X,2023-08-16,A,0.5381679389312977,0.5574886666426984,2.7823009614826444,../data/align_pdb//8jru_aligned.pdb,P47871,glr_human
+Small molecule",Agonist,,Nanobody-35,,,,glucagon (Human),Protein,No,No,"Li Y, Zhou Q, Dai A, Zhao F, Chang R, Ying T, Wu B, Yang D, Wang MW, Cong Z",10.1073/PNAS.2303696120,2023-09-06,F,0.5104166666666666,0.9253251420280361,2.041718943451783,../data/align_pdb//8jit_aligned.pdb,P47871,glr_human
+glr_human,GCGR,glucagon,Glucagon,B1,Human,Cryo-EM,8WG8,/structure/refined/8WG8,2.7,R,Active,100,55,Gs,αs,G112: Gi1 N-term chimera; 9 DN mutations,59,Unknown peptide (Chain X),Peptide,Unknown,,,,,,glucagon (Human),Protein,No,No,"Cong Z, Zhao F, Li Y, Luo G, Mai Y, Chen X, Chen Y, Lin S, Cai X, Zhou Q, Yang D, Wang MW",10.1038/S41421-024-00649-0,2024-03-06,E,0.5437262357414449,0.6119550753611648,2.250132962668549,../data/align_pdb//8wg8_aligned.pdb,P47871,glr_human
+glr_human,GCGR,glucagon,Glucagon,B1,Human,Cryo-EM,6LMK,/structure/refined/6LMK,3.7,R,Active,100,82,Gs,αs,Native human Gs heterotrimer,59,Glucagon,Small molecule,Agonist,,Nanobody-35,,,,glucagon (Human),Protein,No,No,"Qiao A, Han S, Li X, Li Z, Zhao P, Dai A, Chang R, Tai L, Tan Q, Chu X, Ma L, Thorsen TS, Reedtz-Runge S, Yang D, Wang MW, Sexton PM, Wootten D, Sun F, Zhao Q, Wu B",10.1126/SCIENCE.AAZ5346,2020-04-01,E,0.5104166666666666,0.9244701273154486,2.055509907325132,../data/align_pdb//6lmk_aligned.pdb,P47871,glr_human
+glr_human,GCGR,glucagon,Glucagon,B1,Human,Cryo-EM,6LML,/structure/refined/6LML,3.9,R,Active,100,82,Gi/o,αi1,Human Gi1 heterotrimer,63,Glucagon,Small molecule,Agonist,,,,,,glucagon (Human),Protein,No,No,"Qiao A, Han S, Li X, Li Z, Zhao P, Dai A, Chang R, Tai L, Tan Q, Chu X, Ma L, Thorsen TS, Reedtz-Runge S, Yang D, Wang MW, Sexton PM, Wootten D, Sun F, Zhao Q, Wu B",10.1126/SCIENCE.AAZ5346,2020-04-01,F,0.5182291666666666,0.9141309210155799,2.2358175645797855,../data/align_pdb//6lml_aligned.pdb,P47871,glr_human
+glr_human,GCGR,glucagon,Glucagon,B1,Human,Cryo-EM,6WHC,/structure/refined/6WHC,3.4,R,Active,100,77,Gs,αs,DN Gs: 8 mutations for stabilization,56,Peptide 15 (P15),Peptide,Agonist,,Nanobody-35,,,,glucagon (Human),Protein,No,No,"Chang R, Zhang X, Qiao A, Dai A, Belousoff MJ, Tan Q, Shao L, Zhong L, Lin G, Liang YL, Ma L, Han S, Yang D, Danev R, Wang MW, Wootten D, Wu B, Sexton PM",10.1074/JBC.RA120.013793,2020-05-27,F,0.5067385444743935,0.8573214360280925,2.4218408825647333,../data/align_pdb//6whc_aligned.pdb,P47871,glr_human
+glr_human,GCGR,glucagon,Glucagon,B1,Human,Cryo-EM,6WPW,/structure/refined/6WPW,3.1,R,Active,100,83,Gs,αs,Human Gαs short splice variant,56,Glucagon derivative ZP3780,Peptide,Agonist,,Nanobody-35,,,,glucagon (Human),Protein,No,No,"Hilger D, Kumar KK, Hu H, Pedersen MF, O'Brien ES, Giehm L, Jennings C, Eskici G, Inoue A, Lerch M, Mathiesen JM, Skiniotis G, Kobilka BK",10.1126/SCIENCE.ABA3373,2020-08-12,F,0.5104166666666666,0.9254922934310102,2.092115791240437,../data/align_pdb//6wpw_aligned.pdb,P47871,glr_human
+glr_human,GCGR,glucagon,Glucagon,B1,Human,Cryo-EM,8FU6,/structure/refined/8FU6,2.9,R,Active,100,72,Gs,αs,Gs heterotrimer w/ ZP3780; unproductive(RAMP2),54,Glucagon derivative ZP3780,Peptide,Agonist,,Nanobody-35,,,,glucagon (Human),Protein,No,No,"Krishna Kumar K, O'Brien ES, Habrian CH, Latorraca NR, Wang H, Tuneew I, Montabana E, Marqusee S, Hilger D, Isacoff EY, Mathiesen JM, Kobilka BK",10.1016/J.CELL.2023.02.028,2023-04-12,F,0.5,0.8098137232350245,2.177186668645228,../data/align_pdb//8fu6_aligned.pdb,P47871,glr_human
+glr_human,GCGR,glucagon,Glucagon,B1,Human,Cryo-EM,8JIQ,/structure/refined/8JIQ,3.4,R,Active,100,79,Gs,αs,DNGαs: dominant-negative Gs protein,56,Peptide 15 (P15),Peptide,Agonist,,Nanobody-35,,,,glucagon (Human),Protein,No,No,"Li Y, Zhou Q, Dai A, Zhao F, Chang R, Ying T, Wu B, Yang D, Wang MW, Cong Z",10.1073/PNAS.2303696120,2023-09-13,F,0.503957783641161,0.8705438736931582,2.612807549516255,../data/align_pdb//8jiq_aligned.pdb,P47871,glr_human
+glr_human,GCGR,glucagon,Glucagon,B1,Human,Cryo-EM,8JIU,/structure/refined/8JIU,2.8,R,Active,100,82,Gs,αs,DNGs: dominant-negative Gs protein,59,SAR425899,Peptide,Agonist,,Nanobody-35,,,,glucagon (Human),Protein,No,No,"Li Y, Zhou Q, Dai A, Zhao F, Chang R, Ying T, Wu B, Yang D, Wang MW, Cong Z",10.1073/PNAS.2303696120,2023-09-13,F,0.5104166666666666,0.9193052861705523,2.125117792747155,../data/align_pdb//8jiu_aligned.pdb,P47871,glr_human
+glr_human,GCGR,glucagon,Glucagon,B1,Human,Cryo-EM,8YW5,/structure/refined/8YW5,2.8,R,Active,100,79,Gs,αs,"Gs α subunit, short isoform, native human",57,retatrutide,Protein,Agonist,,Nanobody-35,,,,glucagon (Human),Protein,No,No,"Li W, Zhou Q, Cong Z, Yuan Q, Li W, Zhao F, Xu HE, Zhao LH, Yang D, Wang MW",10.1038/S41421-024-00700-0,2024-08-07,B,0.5065963060686016,0.885584481673054,2.117113434373794,../data/align_pdb//8yw5_aligned.pdb,P47871,glr_human
+glr_human,GCGR,glucagon,Glucagon,B1,Human,Cryo-EM,9MZG,-,3.0,R,Active,100,81,Gs,αs,Gs heterotrimer,59,Glucagon,Small molecule,Agonist,,Nanobody-35,,,,glucagon (Human),Protein,No,No,-,-,2026-04-22,B,0.5078125,0.9308060228167357,2.050369153387562,../data/align_pdb//9mzg_aligned.pdb,P47871,glr_human
+glr_human,GCGR,glucagon,Glucagon,B1,Human,Cryo-EM,9N04,-,2.3,R,Active,100,82,Gs,αs,Gs heterotrimer stabilized by Nb35,59,Peptide 15,Peptide,Agonist,,Nanobody-35,,,,glucagon (Human),Protein,No,No,-,-,2026-04-22,E,0.5026041666666666,0.9338841969939851,1.931194318399902,../data/align_pdb//9n04_aligned.pdb,P47871,glr_human
+glr_human,GCGR,glucagon,Glucagon,B1,Human,Cryo-EM,9N0E,-,2.3,R,Active,100,81,Gs,αs,Wild-type Gs heterotrimer,58,Oxyntomodulin,Small molecule,Agonist,,Nanobody-35,,,,glucagon (Human),Protein,No,No,-,-,2026-04-22,E,0.515625,0.9376197695348374,1.9189050703007422,../data/align_pdb//9n0e_aligned.pdb,P47871,glr_human
+glr_human,GCGR,glucagon,Glucagon,B1,Human,Cryo-EM,9N1Q,-,3.0,R,Active,100,82,Gs,αs,-,58,SRB103H,Peptide,Agonist,,Nanobody-35,,,,glucagon (Human),Protein,No,No,-,-,2026-04-22,F,0.515625,0.9346141564346785,1.9637137494428685,../data/align_pdb//9n1q_aligned.pdb,P47871,glr_human
+glr_human,GCGR,glucagon,Glucagon,B1,Human,Cryo-EM,9N2I,-,3.0,R,Active,100,82,Gs,αs,Gs heterotrimer,58,SRB103Q,Peptide,Agonist,,Nanobody-35,,,,glucagon (Human),Protein,No,No,-,-,2026-04-22,A,0.5130208333333334,0.9334480291281056,1.9980345599531721,../data/align_pdb//9n2i_aligned.pdb,P47871,glr_human
+glr_human,GCGR,glucagon,Glucagon,B1,Human,Cryo-EM,8JRV,-,3.3,R,Active,4,64,Beta,Beta-arrestin-1,"Cys-free β-arr1 (7 Cys muts), R169E, scFv30",85,Glucagon,Small molecule,Agonist,,Nanobody 32,,,,glucagon (Human),Protein,No,No,"Chen K, Zhang C, Lin S, Yan X, Cai H, Yi C, Ma L, Chu X, Liu Y, Zhu Y, Han S, Zhao Q, Wu B",10.1038/S41586-023-06420-X,2023-08-16,A,0.4872611464968153,0.6429453725267249,3.3679180063515757,../data/align_pdb//8jrv_aligned.pdb,P47871,glr_human
+glr_human,GCGR,glucagon,Glucagon,B1,Human,Cryo-EM,8JRU,-,3.5,R,Active,0,53,Beta,Beta-arrestin-1,"Cys-free bo β-arr1, R169E, scFv30 C-term swap",83,Apo (no ligand),,,,Nanobody 32,,,,glucagon (Human),Protein,No,No,"Chen K, Zhang C, Lin S, Yan X, Cai H, Yi C, Ma L, Chu X, Liu Y, Zhu Y, Han S, Zhao Q, Wu B",10.1038/S41586-023-06420-X,2023-08-16,A,0.5381679389312977,0.5574886666426985,2.782300961482601,../data/align_pdb//8jru_aligned.pdb,P47871,glr_human
 glr_human,GCGR,glucagon,Glucagon,B1,Human,X-ray,5XEZ,/structure/refined/5XEZ,3.0,A,Inactive,0,81,-,-,-,-,"Antibody mAb1 (chain C)
 Antibody mAb1 (chain D)
 NNC0640","Protein
 Small molecule","Antagonist
-NAM",T4-Lysozyme,,D-glcnac,Other,,glucagon (Human),Protein,No,No,"Zhang H, Qiao A, Yang D, Yang L, Dai A, de Graaf C, Reedtz-Runge S, Dharmarajan V, Zhang H, Han GW, Grant TD, Sierra RG, Weierstall U, Nelson G, Liu W, Wu Y, Ma L, Cai X, Lin G, Wu X, Geng Z, Dong Y, Song G, Griffin PR, Lau J, Cherezov V, Yang H, Hanson MA, Stevens RC, Zhao Q, Jiang H, Wang MW, Wu B",10.1038/NATURE22363,2017-05-24,A,0.4791666666666667,0.6105979222135013,4.312909888322475,../data/align_pdb//5xez_aligned.pdb,P47871,glr_human
-glr_human,GCGR,glucagon,Glucagon,B1,Human,X-ray,5YQZ,/structure/refined/5YQZ,3.0,R,Inactive,2,83,-,-,-,-,NNC1702,Peptide,Agonist (partial),T4-Lysozyme,,1-oleoyl-r-glycerol,Lipid,,glucagon (Human),Protein,No,No,"Zhang H, Qiao A, Yang L, Van Eps N, Frederiksen KS, Yang D, Dai A, Cai X, Zhang H, Yi C, Cao C, He L, Yang H, Lau J, Ernst OP, Hanson MA, Stevens RC, Wang MW, Reedtz-Runge S, Jiang H, Zhao Q, Wu B",10.1038/NATURE25153,2018-01-17,A,0.5052083333333334,0.8250892116712151,3.579080448500259,../data/align_pdb//5yqz_aligned.pdb,P47871,glr_human
-glr_human,GCGR,glucagon,Glucagon,B1,Human,X-ray,4L6R,/structure/refined/4L6R,3.3,A,Inactive,6,61,-,-,-,-,Apo (no ligand),,,BRIL,,,,,glucagon (Human),Protein,No,No,"Siu FY, He M, de Graaf C, Han GW, Yang D, Zhang Z, Zhou C, Xu Q, Wacker D, Joseph JS, Liu W, Lau J, Cherezov V, Katritch V, Wang MW, Stevens RC",10.1038/nature12393,2013-07-24,A,0.4296875,0.6178552205949807,4.373810600618191,../data/align_pdb//4l6r_aligned.pdb,P47871,glr_human
+NAM",T4-Lysozyme,,D-glcnac,Other,,glucagon (Human),Protein,No,No,"Zhang H, Qiao A, Yang D, Yang L, Dai A, de Graaf C, Reedtz-Runge S, Dharmarajan V, Zhang H, Han GW, Grant TD, Sierra RG, Weierstall U, Nelson G, Liu W, Wu Y, Ma L, Cai X, Lin G, Wu X, Geng Z, Dong Y, Song G, Griffin PR, Lau J, Cherezov V, Yang H, Hanson MA, Stevens RC, Zhao Q, Jiang H, Wang MW, Wu B",10.1038/NATURE22363,2017-05-24,A,0.4791666666666667,0.6105979222135011,4.312909888322522,../data/align_pdb//5xez_aligned.pdb,P47871,glr_human
+glr_human,GCGR,glucagon,Glucagon,B1,Human,X-ray,5YQZ,/structure/refined/5YQZ,3.0,R,Inactive,2,83,-,-,-,-,NNC1702,Peptide,Agonist (partial),T4-Lysozyme,,1-oleoyl-r-glycerol,Lipid,,glucagon (Human),Protein,No,No,"Zhang H, Qiao A, Yang L, Van Eps N, Frederiksen KS, Yang D, Dai A, Cai X, Zhang H, Yi C, Cao C, He L, Yang H, Lau J, Ernst OP, Hanson MA, Stevens RC, Wang MW, Reedtz-Runge S, Jiang H, Zhao Q, Wu B",10.1038/NATURE25153,2018-01-17,A,0.5052083333333334,0.8250892116712158,3.5790804485010854,../data/align_pdb//5yqz_aligned.pdb,P47871,glr_human
+glr_human,GCGR,glucagon,Glucagon,B1,Human,X-ray,4L6R,/structure/refined/4L6R,3.3,A,Inactive,6,61,-,-,-,-,Apo (no ligand),,,BRIL,,,,,glucagon (Human),Protein,No,No,"Siu FY, He M, de Graaf C, Han GW, Yang D, Zhang Z, Zhou C, Xu Q, Wacker D, Joseph JS, Liu W, Lau J, Cherezov V, Katritch V, Wang MW, Stevens RC",10.1038/nature12393,2013-07-24,A,0.4296875,0.6178552205949805,4.373810600617965,../data/align_pdb//4l6r_aligned.pdb,P47871,glr_human
 glr_human,GCGR,glucagon,Glucagon,B1,Human,X-ray,5XF1,/structure/refined/5XF1,3.2,A,Inactive,0,81,-,-,-,-,"NNC0640
 Antibody mAb1 (chain C)
 Antibody mAb1 (chain D)","Protein
 Small molecule","Antagonist
-NAM",T4-Lysozyme,,,,,glucagon (Human),Protein,No,No,"Zhang H, Qiao A, Yang D, Yang L, Dai A, de Graaf C, Reedtz-Runge S, Dharmarajan V, Zhang H, Han GW, Grant TD, Sierra RG, Weierstall U, Nelson G, Liu W, Wu Y, Ma L, Cai X, Lin G, Wu X, Geng Z, Dong Y, Song G, Griffin PR, Lau J, Cherezov V, Yang H, Hanson MA, Stevens RC, Zhao Q, Jiang H, Wang MW, Wu B",10.1038/NATURE22363,2017-05-24,A,0.4791666666666667,0.6188175323837439,4.272281959088568,../data/align_pdb//5xf1_aligned.pdb,P47871,glr_human
+NAM",T4-Lysozyme,,,,,glucagon (Human),Protein,No,No,"Zhang H, Qiao A, Yang D, Yang L, Dai A, de Graaf C, Reedtz-Runge S, Dharmarajan V, Zhang H, Han GW, Grant TD, Sierra RG, Weierstall U, Nelson G, Liu W, Wu Y, Ma L, Cai X, Lin G, Wu X, Geng Z, Dong Y, Song G, Griffin PR, Lau J, Cherezov V, Yang H, Hanson MA, Stevens RC, Zhao Q, Jiang H, Wang MW, Wu B",10.1038/NATURE22363,2017-05-24,A,0.4791666666666667,0.6188175323837438,4.272281959088637,../data/align_pdb//5xf1_aligned.pdb,P47871,glr_human
 glr_human,GCGR,glucagon,Glucagon,B1,Human,X-ray,5EE7,/structure/refined/5EE7,2.5,A,Inactive,0,53,-,-,-,-,MK-0893,Small molecule,Allosteric antagonist,T4-Lysozyme,,"Oleic acid
 Polyethylene glycol peg400","Lipid
-Other",Cofactor,glucagon (Human),Protein,No,No,"Jazayeri A, Dore AS, Lamb D, Krishnamurthy H, Southall SM, Baig AH, Bortolato A, Koglin M, Robertson NJ, Errey JC, Andrews SP, Teobald I, Brown AJ, Cooke RM, Weir M, Marshall FH",10.1038/NATURE17414,2016-04-20,A,0.3671875,0.5806453352682003,3.3645668136707285,../data/align_pdb//5ee7_aligned.pdb,P47871,glr_human
+Other",Cofactor,glucagon (Human),Protein,No,No,"Jazayeri A, Dore AS, Lamb D, Krishnamurthy H, Southall SM, Baig AH, Bortolato A, Koglin M, Robertson NJ, Errey JC, Andrews SP, Teobald I, Brown AJ, Cooke RM, Weir M, Marshall FH",10.1038/NATURE17414,2016-04-20,A,0.3671875,0.5806453352682005,3.3645668136705598,../data/align_pdb//5ee7_aligned.pdb,P47871,glr_human
 pacr_human,ADCYAP1R1,PAC1,VIP and PACAP,B1,Human,Cryo-EM,6LPB,/structure/refined/6LPB,3.9,R,Active,100,70,Gs,αs,Mini-Gs protein,57,PACAP-38,Peptide,Agonist,,Nanobody-35,,,,"VIP (Human)
 PACAP-27 (Human)
 PACAP-38 (Human)
@@ -804,7 +804,7 @@ PHM (Human)
 PHV (Rat)
 PHV (Human)
 PHI (Mouse)","Peptide
-Protein",No,No,"Kobayashi K, Shihoya W, Nishizawa T, Kadji FMN, Aoki J, Inoue A, Nureki O",10.1038/S41594-020-0386-8,2020-03-11,B,0.4229607250755287,0.7007763372717429,3.560645000654761,../data/align_pdb//6lpb_aligned.pdb,P41586,pacr_human
+Protein",No,No,"Kobayashi K, Shihoya W, Nishizawa T, Kadji FMN, Aoki J, Inoue A, Nureki O",10.1038/S41594-020-0386-8,2020-03-11,B,0.4229607250755287,0.7007763372717429,3.5606450006548123,../data/align_pdb//6lpb_aligned.pdb,P41586,pacr_human
 pacr_human,ADCYAP1R1,PAC1,VIP and PACAP,B1,Human,Cryo-EM,6M1H,-,3.6,A,Active,100,72,Gs,αs,DN Gs: 8 muts S54N/G226A/E268A...I285T,55,maxadilan,Peptide,Agonist,,Nanobody-35,,,,"VIP (Human)
 PACAP-27 (Human)
 PACAP-38 (Human)
@@ -812,7 +812,7 @@ PHM (Human)
 PHV (Rat)
 PHV (Human)
 PHI (Mouse)","Peptide
-Protein",No,No,"Wang J, Song X, Zhang D, Chen X, Li X, Sun Y, Li C, Song Y, Ding Y, Ren R, Harrington EH, Hu LA, Zhong W, Xu C, Huang X, Wang HW, Ma Y",10.1038/S41422-020-0280-2,2020-03-11,A,0.4340175953079179,0.8107782365142536,2.31664547717772,../data/align_pdb//6m1h_aligned.pdb,P41586,pacr_human
+Protein",No,No,"Wang J, Song X, Zhang D, Chen X, Li X, Sun Y, Li C, Song Y, Ding Y, Ren R, Harrington EH, Hu LA, Zhong W, Xu C, Huang X, Wang HW, Ma Y",10.1038/S41422-020-0280-2,2020-03-11,A,0.4340175953079179,0.810778236514253,2.3166454771778686,../data/align_pdb//6m1h_aligned.pdb,P41586,pacr_human
 pacr_human,ADCYAP1R1,PAC1,VIP and PACAP,B1,Human,Cryo-EM,6M1I,-,3.5,A,Active,100,75,Gs,αs,DNGs: 8 muts S54N/G226A/E268A...I285T,57,PACAP-38,Peptide,Agonist,,Nanobody-35,,,,"VIP (Human)
 PACAP-27 (Human)
 PACAP-38 (Human)
@@ -820,7 +820,7 @@ PHM (Human)
 PHV (Rat)
 PHV (Human)
 PHI (Mouse)","Peptide
-Protein",No,No,"Wang J, Song X, Zhang D, Chen X, Li X, Sun Y, Li C, Song Y, Ding Y, Ren R, Harrington EH, Hu LA, Zhong W, Xu C, Huang X, Wang HW, Ma Y",10.1038/S41422-020-0280-2,2020-03-11,A,0.4192634560906516,0.74543189040849,3.6330721734882796,../data/align_pdb//6m1i_aligned.pdb,P41586,pacr_human
+Protein",No,No,"Wang J, Song X, Zhang D, Chen X, Li X, Sun Y, Li C, Song Y, Ding Y, Ren R, Harrington EH, Hu LA, Zhong W, Xu C, Huang X, Wang HW, Ma Y",10.1038/S41422-020-0280-2,2020-03-11,A,0.4192634560906516,0.7454318904084901,3.6330721734878195,../data/align_pdb//6m1i_aligned.pdb,P41586,pacr_human
 pacr_human,ADCYAP1R1,PAC1,VIP and PACAP,B1,Human,Cryo-EM,6P9Y,-,3.0,R,Active,100,55,Gs,αs,DN Gs: S54N/G226A/E268A +5 Gi2 substitutions,49,PACAP-38,Peptide,Agonist,,Nanobody-35,,,,"VIP (Human)
 PACAP-27 (Human)
 PACAP-38 (Human)
@@ -828,7 +828,7 @@ PHM (Human)
 PHV (Rat)
 PHV (Human)
 PHI (Mouse)","Peptide
-Protein",No,No,"Liang YL, Belousoff MJ, Zhao P, Koole C, Fletcher MM, Truong TT, Julita V, Christopoulos G, Xu HE, Zhang Y, Khoshouei M, Christopoulos A, Danev R, Sexton PM, Wootten D",10.1016/J.MOLCEL.2020.01.012,2020-02-05,F,0.47674418604651164,0.6509706348647023,1.1810265463953917,../data/align_pdb//6p9y_aligned.pdb,P41586,pacr_human
+Protein",No,No,"Liang YL, Belousoff MJ, Zhao P, Koole C, Fletcher MM, Truong TT, Julita V, Christopoulos G, Xu HE, Zhang Y, Khoshouei M, Christopoulos A, Danev R, Sexton PM, Wootten D",10.1016/J.MOLCEL.2020.01.012,2020-02-05,F,0.47674418604651164,0.6509706348647023,1.1810265463952474,../data/align_pdb//6p9y_aligned.pdb,P41586,pacr_human
 pacr_human,ADCYAP1R1,PAC1,VIP and PACAP,B1,Human,Cryo-EM,8E3X,/structure/refined/8E3X,2.3,R,Active,100,77,Gs,αs,DNGsV1: DN Gs mutant,59,PACAP-27 (Human),Protein,Agonist,,Nanobody-35,,,,"VIP (Human)
 PACAP-27 (Human)
 PACAP-38 (Human)
@@ -836,7 +836,7 @@ PHM (Human)
 PHV (Rat)
 PHV (Human)
 PHI (Mouse)","Peptide
-Protein",No,No,"Piper SJ, Deganutti G, Lu J, Zhao P, Liang YL, Lu Y, Fletcher MM, Hossain MA, Christopoulos A, Reynolds CA, Danev R, Sexton PM, Wootten D",10.1038/S41467-022-34629-3,2022-11-23,F,0.4088397790055249,0.740189298110148,3.681545746921681,../data/align_pdb//8e3x_aligned.pdb,P41586,pacr_human
+Protein",No,No,"Piper SJ, Deganutti G, Lu J, Zhao P, Liang YL, Lu Y, Fletcher MM, Hossain MA, Christopoulos A, Reynolds CA, Danev R, Sexton PM, Wootten D",10.1038/S41467-022-34629-3,2022-11-23,F,0.4088397790055249,0.7401892981101478,3.6815457469216324,../data/align_pdb//8e3x_aligned.pdb,P41586,pacr_human
 pacr_human,ADCYAP1R1,PAC1,VIP and PACAP,B1,Human,Cryo-EM,9P92,-,3.8,R,Active,100,76,Gs,αs,DNGs: dominant-negative Gs protein,57,Vasoactive intestinal polypeptide,Small molecule,Agonist,,Nanobody-35,,,,"VIP (Human)
 PACAP-27 (Human)
 PACAP-38 (Human)
@@ -844,7 +844,7 @@ PHM (Human)
 PHV (Rat)
 PHV (Human)
 PHI (Mouse)","Peptide
-Protein",No,No,"Lu JJ, Deganutti G, Li M, Humphrys LJ, Li Y, Nettleton TJ, Venugopal H, Julita V, Christopoulos G, Reynolds CA, Sexton PM, Wootten D, Zhao P, Piper SJ",10.1073/PNAS.2521157122,2025-11-19,E,0.39664804469273746,0.7372036512465261,3.497093689504309,../data/align_pdb//9p92_aligned.pdb,P41586,pacr_human
+Protein",No,No,"Lu JJ, Deganutti G, Li M, Humphrys LJ, Li Y, Nettleton TJ, Venugopal H, Julita V, Christopoulos G, Reynolds CA, Sexton PM, Wootten D, Zhao P, Piper SJ",10.1073/PNAS.2521157122,2025-11-19,E,0.39664804469273746,0.737203651246526,3.4970936895046423,../data/align_pdb//9p92_aligned.pdb,P41586,pacr_human
 pacr_human,ADCYAP1R1,PAC1,VIP and PACAP,B1,Human,Cryo-EM,9P93,-,3.2,R,Active,100,72,Gs,αs,DNGs: dominant-negative Gs protein,57,Vasoactive intestinal polypeptide,Small molecule,Agonist,,Nanobody-35,,,,"VIP (Human)
 PACAP-27 (Human)
 PACAP-38 (Human)
@@ -852,7 +852,7 @@ PHM (Human)
 PHV (Rat)
 PHV (Human)
 PHI (Mouse)","Peptide
-Protein",No,No,"Lu JJ, Deganutti G, Li M, Humphrys LJ, Li Y, Nettleton TJ, Venugopal H, Julita V, Christopoulos G, Reynolds CA, Sexton PM, Wootten D, Zhao P, Piper SJ",10.1073/PNAS.2521157122,2025-11-19,E,0.42011834319526625,0.7271152508696508,3.3992010237832146,../data/align_pdb//9p93_aligned.pdb,P41586,pacr_human
+Protein",No,No,"Lu JJ, Deganutti G, Li M, Humphrys LJ, Li Y, Nettleton TJ, Venugopal H, Julita V, Christopoulos G, Reynolds CA, Sexton PM, Wootten D, Zhao P, Piper SJ",10.1073/PNAS.2521157122,2025-11-19,E,0.42011834319526625,0.72711525086965,3.3992010237837817,../data/align_pdb//9p93_aligned.pdb,P41586,pacr_human
 pacr_human,ADCYAP1R1,PAC1,VIP and PACAP,B1,Human,Cryo-EM,9P94,-,3.0,R,Active,100,73,Gs,αs,DNGs: G226A/S285E mutations,58,PACAP-27 (Human),Protein,Agonist,,Nanobody-35,,,,"VIP (Human)
 PACAP-27 (Human)
 PACAP-38 (Human)
@@ -860,221 +860,221 @@ PHM (Human)
 PHV (Rat)
 PHV (Human)
 PHI (Mouse)","Peptide
-Protein",No,No,"Lu JJ, Deganutti G, Li M, Humphrys LJ, Li Y, Nettleton TJ, Venugopal H, Julita V, Christopoulos G, Reynolds CA, Sexton PM, Wootten D, Zhao P, Piper SJ",10.1073/PNAS.2521157122,2025-11-19,E,0.4318840579710145,0.7380317543568587,3.4738318143655404,../data/align_pdb//9p94_aligned.pdb,P41586,pacr_human
+Protein",No,No,"Lu JJ, Deganutti G, Li M, Humphrys LJ, Li Y, Nettleton TJ, Venugopal H, Julita V, Christopoulos G, Reynolds CA, Sexton PM, Wootten D, Zhao P, Piper SJ",10.1073/PNAS.2521157122,2025-11-19,E,0.4318840579710145,0.7380317543568586,3.473831814365928,../data/align_pdb//9p94_aligned.pdb,P41586,pacr_human
 pth1r_human,PTH1R,PTH1,Parathyroid hormone,B1,Human,Cryo-EM,6NBF,-,3.0,R,Active,100,62,Gs,αs,DNGs: G226A/A366S; α5→Gi1 for Nb35 binding,58,Long-acting parathyroid hormone analog,Peptide,Agonist,,Nanobody-35,"Cholesterol
 Palmitic acid",Lipid,Cofactor,"PTH (Human)
 PTH (Rat)
 PTHrP-(1-36) (Human)
 TIP39 (Human)
 PTH (Mouse)
-PTHrP (Human)",Peptide,No,No,"Zhao LH, Ma S, Sutkeviciute I, Shen DD, Zhou XE, de Waal PW, Li CY, Kang Y, Clark LJ, Jean-Alphonse FG, White AD, Yang D, Dai A, Cai X, Chen J, Li C, Jiang Y, Watanabe T, Gardella TJ, Melcher K, Wang MW, Vilardaga JP, Xu HE, Zhang Y",10.1126/SCIENCE.AAV7942,2019-04-17,A,0.42934782608695654,0.7896910547594941,3.364966362107102,../data/align_pdb//6nbf_aligned.pdb,Q03431,pth1r_human
+PTHrP (Human)",Peptide,No,No,"Zhao LH, Ma S, Sutkeviciute I, Shen DD, Zhou XE, de Waal PW, Li CY, Kang Y, Clark LJ, Jean-Alphonse FG, White AD, Yang D, Dai A, Cai X, Chen J, Li C, Jiang Y, Watanabe T, Gardella TJ, Melcher K, Wang MW, Vilardaga JP, Xu HE, Zhang Y",10.1126/SCIENCE.AAV7942,2019-04-17,A,0.42934782608695654,0.7896910547594939,3.3649663621069084,../data/align_pdb//6nbf_aligned.pdb,Q03431,pth1r_human
 pth1r_human,PTH1R,PTH1,Parathyroid hormone,B1,Human,Cryo-EM,6NBH,-,3.5,R,Active,100,63,Gs,αs,DN bovine Gs/Gi1 chimera: G226A/A366S,57,Long-acting parathyroid hormone analog,Peptide,Agonist,,Nanobody-35,"Cholesterol
 Palmitic acid",Lipid,Cofactor,"PTH (Human)
 PTH (Rat)
 PTHrP-(1-36) (Human)
 TIP39 (Human)
 PTH (Mouse)
-PTHrP (Human)",Peptide,No,No,"Zhao LH, Ma S, Sutkeviciute I, Shen DD, Zhou XE, de Waal PW, Li CY, Kang Y, Clark LJ, Jean-Alphonse FG, White AD, Yang D, Dai A, Cai X, Chen J, Li C, Jiang Y, Watanabe T, Gardella TJ, Melcher K, Wang MW, Vilardaga JP, Xu HE, Zhang Y",10.1126/SCIENCE.AAV7942,2019-04-17,A,0.41952506596306066,0.8456520538810334,2.82945832982213,../data/align_pdb//6nbh_aligned.pdb,Q03431,pth1r_human
+PTHrP (Human)",Peptide,No,No,"Zhao LH, Ma S, Sutkeviciute I, Shen DD, Zhou XE, de Waal PW, Li CY, Kang Y, Clark LJ, Jean-Alphonse FG, White AD, Yang D, Dai A, Cai X, Chen J, Li C, Jiang Y, Watanabe T, Gardella TJ, Melcher K, Wang MW, Vilardaga JP, Xu HE, Zhang Y",10.1126/SCIENCE.AAV7942,2019-04-17,A,0.41952506596306066,0.8456520538810331,2.8294583298214575,../data/align_pdb//6nbh_aligned.pdb,Q03431,pth1r_human
 pth1r_human,PTH1R,PTH1,Parathyroid hormone,B1,Human,Cryo-EM,6NBI,-,4.0,R,Active,100,62,Gs,αs,"DN Gαs (G226A) + bovine Gi1 C-term, Nb35",56,Long-acting parathyroid hormone analog,Peptide,Agonist,,Nanobody-35,Cholesterol,Lipid,Cofactor,"PTH (Human)
 PTH (Rat)
 PTHrP-(1-36) (Human)
 TIP39 (Human)
 PTH (Mouse)
-PTHrP (Human)",Peptide,No,No,"Zhao LH, Ma S, Sutkeviciute I, Shen DD, Zhou XE, de Waal PW, Li CY, Kang Y, Clark LJ, Jean-Alphonse FG, White AD, Yang D, Dai A, Cai X, Chen J, Li C, Jiang Y, Watanabe T, Gardella TJ, Melcher K, Wang MW, Vilardaga JP, Xu HE, Zhang Y",10.1126/SCIENCE.AAV7942,2019-04-17,A,0.42005420054200543,0.8068198831767801,3.1601519298574994,../data/align_pdb//6nbi_aligned.pdb,Q03431,pth1r_human
+PTHrP (Human)",Peptide,No,No,"Zhao LH, Ma S, Sutkeviciute I, Shen DD, Zhou XE, de Waal PW, Li CY, Kang Y, Clark LJ, Jean-Alphonse FG, White AD, Yang D, Dai A, Cai X, Chen J, Li C, Jiang Y, Watanabe T, Gardella TJ, Melcher K, Wang MW, Vilardaga JP, Xu HE, Zhang Y",10.1126/SCIENCE.AAV7942,2019-04-17,A,0.42005420054200543,0.80681988317678,3.1601519298572924,../data/align_pdb//6nbi_aligned.pdb,Q03431,pth1r_human
 pth1r_human,PTH1R,PTH1,Parathyroid hormone,B1,Human,Cryo-EM,8HAF,-,3.3,R,Active,100,62,Gs,αs,"mDNGs: Gs/Gi chimera, G226A/A366S mutations",60,PTHrP-(1-36) (Human),Peptide,Agonist,,Nanobody-35,"Cholesterol
 Palmitic acid",Lipid,Cofactor,"PTH (Human)
 PTH (Rat)
 PTHrP-(1-36) (Human)
 TIP39 (Human)
 PTH (Mouse)
-PTHrP (Human)",Peptide,No,No,"Zhao LH, Yuan QN, Dai AT, He XH, Chen CW, Zhang C, Xu YW, Zhou Y, Wang MW, Yang DH, Xu HE",10.1038/S41401-022-01032-Z,2022-12-21,F,0.42005420054200543,0.7937853410925134,3.4263688666458374,../data/align_pdb//8haf_aligned.pdb,Q03431,pth1r_human
+PTHrP (Human)",Peptide,No,No,"Zhao LH, Yuan QN, Dai AT, He XH, Chen CW, Zhang C, Xu YW, Zhou Y, Wang MW, Yang DH, Xu HE",10.1038/S41401-022-01032-Z,2022-12-21,F,0.42005420054200543,0.7937853410925139,3.4263688666465018,../data/align_pdb//8haf_aligned.pdb,Q03431,pth1r_human
 pth1r_human,PTH1R,PTH1,Parathyroid hormone,B1,Human,Cryo-EM,8HAO,-,3.8,I,Active,100,61,Gs,αs,"DNGαs (bovine): G226A/A366S, Δ254-263, Gi AHD",60,teriparatide,Peptide,Agonist,,Nanobody-35,,,,"PTH (Human)
 PTH (Rat)
 PTHrP-(1-36) (Human)
 TIP39 (Human)
 PTH (Mouse)
-PTHrP (Human)",Peptide,No,No,"Zhao LH, Yuan QN, Dai AT, He XH, Chen CW, Zhang C, Xu YW, Zhou Y, Wang MW, Yang DH, Xu HE",10.1038/S41401-022-01032-Z,2022-12-21,I,0.425414364640884,0.8173379542132072,2.925004405883022,../data/align_pdb//8hao_aligned.pdb,Q03431,pth1r_human
+PTHrP (Human)",Peptide,No,No,"Zhao LH, Yuan QN, Dai AT, He XH, Chen CW, Zhang C, Xu YW, Zhou Y, Wang MW, Yang DH, Xu HE",10.1038/S41401-022-01032-Z,2022-12-21,I,0.425414364640884,0.8173379542132069,2.925004405883526,../data/align_pdb//8hao_aligned.pdb,Q03431,pth1r_human
 pth1r_human,PTH1R,PTH1,Parathyroid hormone,B1,Human,Cryo-EM,9B5Y,-,3.5,R,Active,100,41,Gq/11,αq,GαqiN: Gαq w/ Gi N-term (35aa) for scFv16,62,Long-acting parathyroid hormone analog,Peptide,Agonist,,,,,,"PTH (Human)
 PTH (Rat)
 PTHrP-(1-36) (Human)
 TIP39 (Human)
 PTH (Mouse)
-PTHrP (Human)",Peptide,No,No,"Zhang X, Lee JY, Pacheco J, Sutkeviciute I, Anitha AK, Liu H, Singh S, Ventura C, Savransky S, Khatri A, Zhang C, Bahar I, Vilardaga JP",10.1073/PNAS.2426178122,2025-03-19,A,0.4738955823293173,0.6204151952150271,1.6969733398108449,../data/align_pdb//9b5y_aligned.pdb,Q03431,pth1r_human
+PTHrP (Human)",Peptide,No,No,"Zhang X, Lee JY, Pacheco J, Sutkeviciute I, Anitha AK, Liu H, Singh S, Ventura C, Savransky S, Khatri A, Zhang C, Bahar I, Vilardaga JP",10.1073/PNAS.2426178122,2025-03-19,A,0.4738955823293173,0.6204151952150271,1.696973339810672,../data/align_pdb//9b5y_aligned.pdb,Q03431,pth1r_human
 pth1r_human,PTH1R,PTH1,Parathyroid hormone,B1,Human,Cryo-EM,9JR2,-,2.8,R,Active,100,59,Gq/11,αq,"MiniGq(s/q71): Gs backbone, Gq α5, Gi1 N-term",57,Parathyroid hormone,Peptide,Agonist,,,,,,"PTH (Human)
 PTH (Rat)
 PTHrP-(1-36) (Human)
 TIP39 (Human)
 PTH (Mouse)
-PTHrP (Human)",Peptide,No,No,-,-,2024-10-16,F,0.4289772727272727,0.8016411301738984,2.6255750764720966,../data/align_pdb//9jr2_aligned.pdb,Q03431,pth1r_human
+PTHrP (Human)",Peptide,No,No,-,-,2024-10-16,F,0.4289772727272727,0.8016411301738987,2.6255750764721615,../data/align_pdb//9jr2_aligned.pdb,Q03431,pth1r_human
 pth1r_human,PTH1R,PTH1,Parathyroid hormone,B1,Human,Cryo-EM,9JR3,-,2.8,R,Active,100,59,Gq/11,αq,miniGq: miniGs+Gi1 N-term+Gq contact residues,57,Parathyroid hormone,Peptide,Agonist,,,,,,"PTH (Human)
 PTH (Rat)
 PTHrP-(1-36) (Human)
 TIP39 (Human)
 PTH (Mouse)
-PTHrP (Human)",Peptide,No,No,-,-,2024-10-16,A,0.4309859154929577,0.7092828381133908,3.406167790196144,../data/align_pdb//9jr3_aligned.pdb,Q03431,pth1r_human
+PTHrP (Human)",Peptide,No,No,-,-,2024-10-16,A,0.4309859154929577,0.7092828381133905,3.4061677901959246,../data/align_pdb//9jr3_aligned.pdb,Q03431,pth1r_human
 pth1r_human,PTH1R,PTH1,Parathyroid hormone,B1,Human,Cryo-EM,25NV,-,3.2,R,Active,100,61,Gs,αs,DNGs: dominant-negative Gs protein,58,SPT,Peptide,Agonist,,Nanobody-35,,,,"PTH (Human)
 PTH (Rat)
 PTHrP-(1-36) (Human)
 TIP39 (Human)
 PTH (Mouse)
-PTHrP (Human)",Peptide,No,No,-,-,2026-06-03,F,0.43526170798898073,0.809504574623307,3.0038536941867244,../data/align_pdb//25nv_aligned.pdb,Q03431,pth1r_human
+PTHrP (Human)",Peptide,No,No,-,-,2026-06-03,F,0.43526170798898073,0.8095045746233072,3.003853694186997,../data/align_pdb//25nv_aligned.pdb,Q03431,pth1r_human
 pth1r_human,PTH1R,PTH1,Parathyroid hormone,B1,Human,Cryo-EM,25NX,-,2.9,R,Active,100,62,Gs,αs,DNGs: dominant-negative Gs protein,60,Peptide 2 (PTHrP analogue),Peptide,Agonist,,Nanobody-35,,,,"PTH (Human)
 PTH (Rat)
 PTHrP-(1-36) (Human)
 TIP39 (Human)
 PTH (Mouse)
-PTHrP (Human)",Peptide,No,No,"Kim TW, Gerrard EJ, Shin J, Gardella TJ, Wootten D, Sexton PM, Cary BP, Gellman SH",10.1021/JACS.6C02192,2026-06-03,F,0.4281842818428184,0.8303509043271234,2.652225091125487,../data/align_pdb//25nx_aligned.pdb,Q03431,pth1r_human
+PTHrP (Human)",Peptide,No,No,"Kim TW, Gerrard EJ, Shin J, Gardella TJ, Wootten D, Sexton PM, Cary BP, Gellman SH",10.1021/JACS.6C02192,2026-06-03,F,0.4281842818428184,0.8303509043271227,2.6522250911250556,../data/align_pdb//25nx_aligned.pdb,Q03431,pth1r_human
 pth1r_human,PTH1R,PTH1,Parathyroid hormone,B1,Human,Cryo-EM,7VVJ,/structure/refined/7VVJ,3.2,R,Active,100,61,Gs,αs,"Human mini-Gasstar, AHD restored, stabilizing muts",59,PTHrP[1-36],Peptide,Agonist,,Nanobody-35,,,,"PTH (Human)
 PTH (Rat)
 PTHrP-(1-36) (Human)
 TIP39 (Human)
 PTH (Mouse)
-PTHrP (Human)",Peptide,No,No,"Kobayashi K, Kawakami K, Kusakizako T, Miyauchi H, Tomita A, Kobayashi K, Shihoya W, Yamashita K, Nishizawa T, Kato HE, Inoue A, Nureki O",10.1016/J.MOLCEL.2022.07.003,2022-08-03,F,0.41530054644808745,0.803549802892336,3.185557787623318,../data/align_pdb//7vvj_aligned.pdb,Q03431,pth1r_human
+PTHrP (Human)",Peptide,No,No,"Kobayashi K, Kawakami K, Kusakizako T, Miyauchi H, Tomita A, Kobayashi K, Shihoya W, Yamashita K, Nishizawa T, Kato HE, Inoue A, Nureki O",10.1016/J.MOLCEL.2022.07.003,2022-08-03,F,0.41530054644808745,0.8035498028923426,3.185557787622651,../data/align_pdb//7vvj_aligned.pdb,Q03431,pth1r_human
 pth1r_human,PTH1R,PTH1,Parathyroid hormone,B1,Human,Cryo-EM,7VVK,-,3.3,R,Active,100,56,Gs,αs,"Human mini-Gasstar: deletions/muts, stabilizer",58,PTH,Small molecule,Agonist,,Nanobody-35,,,,"PTH (Human)
 PTH (Rat)
 PTHrP-(1-36) (Human)
 TIP39 (Human)
 PTH (Mouse)
-PTHrP (Human)",Peptide,No,No,"Kobayashi K, Kawakami K, Kusakizako T, Miyauchi H, Tomita A, Kobayashi K, Shihoya W, Yamashita K, Nishizawa T, Kato HE, Inoue A, Nureki O",10.1016/J.MOLCEL.2022.07.003,2022-08-03,F,0.4281437125748503,0.7847645016594366,2.5085409442978643,../data/align_pdb//7vvk_aligned.pdb,Q03431,pth1r_human
+PTHrP (Human)",Peptide,No,No,"Kobayashi K, Kawakami K, Kusakizako T, Miyauchi H, Tomita A, Kobayashi K, Shihoya W, Yamashita K, Nishizawa T, Kato HE, Inoue A, Nureki O",10.1016/J.MOLCEL.2022.07.003,2022-08-03,F,0.4281437125748503,0.784764501659437,2.5085409442978994,../data/align_pdb//7vvk_aligned.pdb,Q03431,pth1r_human
 pth1r_human,PTH1R,PTH1,Parathyroid hormone,B1,Human,Cryo-EM,7VVL,/structure/refined/7VVL,2.8,R,Active,100,58,Gs,αs,"Human mini-Gsstar: stabilizing muts, ΔAHD",58,PTH,Small molecule,Agonist,,Nanobody-35,,,,"PTH (Human)
 PTH (Rat)
 PTHrP-(1-36) (Human)
 TIP39 (Human)
 PTH (Mouse)
-PTHrP (Human)",Peptide,No,No,"Kobayashi K, Kawakami K, Kusakizako T, Miyauchi H, Tomita A, Kobayashi K, Shihoya W, Yamashita K, Nishizawa T, Kato HE, Inoue A, Nureki O",10.1016/J.MOLCEL.2022.07.003,2022-08-03,F,0.42196531791907516,0.7945860618256498,2.6807942091402883,../data/align_pdb//7vvl_aligned.pdb,Q03431,pth1r_human
+PTHrP (Human)",Peptide,No,No,"Kobayashi K, Kawakami K, Kusakizako T, Miyauchi H, Tomita A, Kobayashi K, Shihoya W, Yamashita K, Nishizawa T, Kato HE, Inoue A, Nureki O",10.1016/J.MOLCEL.2022.07.003,2022-08-03,F,0.42196531791907516,0.7945860618256498,2.6807942091397745,../data/align_pdb//7vvl_aligned.pdb,Q03431,pth1r_human
 pth1r_human,PTH1R,PTH1,Parathyroid hormone,B1,Human,Cryo-EM,7VVM,/structure/refined/7VVM,3.2,R,Active,100,59,Gs,αs,Mini-Gs (mini-Gasstar),58,Parathyroid hormone,Peptide,Agonist,,Nanobody-35,,,,"PTH (Human)
 PTH (Rat)
 PTHrP-(1-36) (Human)
 TIP39 (Human)
 PTH (Mouse)
-PTHrP (Human)",Peptide,No,No,"Kobayashi K, Kawakami K, Kusakizako T, Miyauchi H, Tomita A, Kobayashi K, Shihoya W, Yamashita K, Nishizawa T, Kato HE, Inoue A, Nureki O",10.1016/J.MOLCEL.2022.07.003,2022-08-03,F,0.4293785310734463,0.775630802527229,3.184162741844899,../data/align_pdb//7vvm_aligned.pdb,Q03431,pth1r_human
+PTHrP (Human)",Peptide,No,No,"Kobayashi K, Kawakami K, Kusakizako T, Miyauchi H, Tomita A, Kobayashi K, Shihoya W, Yamashita K, Nishizawa T, Kato HE, Inoue A, Nureki O",10.1016/J.MOLCEL.2022.07.003,2022-08-03,F,0.4293785310734463,0.7756308025272287,3.184162741845217,../data/align_pdb//7vvm_aligned.pdb,Q03431,pth1r_human
 pth1r_human,PTH1R,PTH1,Parathyroid hormone,B1,Human,Cryo-EM,7VVN,/structure/refined/7VVN,3.8,R,Active,100,50,Gs,αs,Mini-Gs* (Gsstar): stabilizing mutations,58,PTH,Small molecule,Agonist,,Nanobody-35,,,,"PTH (Human)
 PTH (Rat)
 PTHrP-(1-36) (Human)
 TIP39 (Human)
 PTH (Mouse)
-PTHrP (Human)",Peptide,No,No,"Kobayashi K, Kawakami K, Kusakizako T, Miyauchi H, Tomita A, Kobayashi K, Shihoya W, Yamashita K, Nishizawa T, Kato HE, Inoue A, Nureki O",10.1016/J.MOLCEL.2022.07.003,2022-08-03,F,0.44,0.6586116851112204,3.2597713716437915,../data/align_pdb//7vvn_aligned.pdb,Q03431,pth1r_human
+PTHrP (Human)",Peptide,No,No,"Kobayashi K, Kawakami K, Kusakizako T, Miyauchi H, Tomita A, Kobayashi K, Shihoya W, Yamashita K, Nishizawa T, Kato HE, Inoue A, Nureki O",10.1016/J.MOLCEL.2022.07.003,2022-08-03,F,0.44,0.6586116851112203,3.2597713716439163,../data/align_pdb//7vvn_aligned.pdb,Q03431,pth1r_human
 pth1r_human,PTH1R,PTH1,Parathyroid hormone,B1,Human,Cryo-EM,7VVO,/structure/refined/7VVO,4.1,R,Active,100,50,Gs,αs,Mini-Gs (mini-Gasstar),58,PTH,Small molecule,Agonist,,Nanobody-35,,,,"PTH (Human)
 PTH (Rat)
 PTHrP-(1-36) (Human)
 TIP39 (Human)
 PTH (Mouse)
-PTHrP (Human)",Peptide,No,No,"Kobayashi K, Kawakami K, Kusakizako T, Miyauchi H, Tomita A, Kobayashi K, Shihoya W, Yamashita K, Nishizawa T, Kato HE, Inoue A, Nureki O",10.1016/J.MOLCEL.2022.07.003,2022-08-03,F,0.4370860927152318,0.6834571487949973,2.908719544218906,../data/align_pdb//7vvo_aligned.pdb,Q03431,pth1r_human
+PTHrP (Human)",Peptide,No,No,"Kobayashi K, Kawakami K, Kusakizako T, Miyauchi H, Tomita A, Kobayashi K, Shihoya W, Yamashita K, Nishizawa T, Kato HE, Inoue A, Nureki O",10.1016/J.MOLCEL.2022.07.003,2022-08-03,F,0.4370860927152318,0.683457148794997,2.908719544218537,../data/align_pdb//7vvo_aligned.pdb,Q03431,pth1r_human
 pth1r_human,PTH1R,PTH1,Parathyroid hormone,B1,Human,Cryo-EM,7Y35,-,2.9,R,Active,100,62,Gs,αs,Gs heterotrimer,57,abaloparatide,Small molecule,Agonist,,Nanobody-35,,,,"PTH (Human)
 PTH (Rat)
 PTHrP-(1-36) (Human)
 TIP39 (Human)
 PTH (Mouse)
-PTHrP (Human)",Peptide,No,No,-,-,2023-07-05,A,0.42587601078167114,0.8018180838811427,3.3550977229750383,../data/align_pdb//7y35_aligned.pdb,Q03431,pth1r_human
+PTHrP (Human)",Peptide,No,No,-,-,2023-07-05,A,0.42587601078167114,0.8018180838811425,3.3550977229750383,../data/align_pdb//7y35_aligned.pdb,Q03431,pth1r_human
 pth1r_human,PTH1R,PTH1,Parathyroid hormone,B1,Human,Cryo-EM,7Y36,-,2.8,R,Active,100,62,Gs,αs,"Human Gαs-short, rat Gβ1, bovine Gγ2",57,PTH,Small molecule,Agonist,,Nanobody-35,,,,"PTH (Human)
 PTH (Rat)
 PTHrP-(1-36) (Human)
 TIP39 (Human)
 PTH (Mouse)
-PTHrP (Human)",Peptide,No,No,-,-,2023-07-05,A,0.42587601078167114,0.8204650390176923,3.0524420915697252,../data/align_pdb//7y36_aligned.pdb,Q03431,pth1r_human
+PTHrP (Human)",Peptide,No,No,-,-,2023-07-05,A,0.42587601078167114,0.8204650390176909,3.052442091570887,../data/align_pdb//7y36_aligned.pdb,Q03431,pth1r_human
 pth1r_human,PTH1R,PTH1,Parathyroid hormone,B1,Human,Cryo-EM,8FLQ,-,2.5,R,Active,100,61,Gs,αs,DNGas: G226A/A366S,59,PTH,Small molecule,Agonist,,Nanobody-35,,,,"PTH (Human)
 PTH (Rat)
 PTHrP-(1-36) (Human)
 TIP39 (Human)
 PTH (Mouse)
-PTHrP (Human)",Peptide,No,No,"Cary BP, Gerrard EJ, Belousoff MJ, Fletcher MM, Jiang Y, Russell IC, Piper SJ, Wootten D, Sexton PM",10.1016/J.STR.2023.04.002,2023-04-26,F,0.43526170798898073,0.8260804674427318,2.7413010900709924,../data/align_pdb//8flq_aligned.pdb,Q03431,pth1r_human
+PTHrP (Human)",Peptide,No,No,"Cary BP, Gerrard EJ, Belousoff MJ, Fletcher MM, Jiang Y, Russell IC, Piper SJ, Wootten D, Sexton PM",10.1016/J.STR.2023.04.002,2023-04-26,F,0.43526170798898073,0.8260804674427321,2.7413010900711114,../data/align_pdb//8flq_aligned.pdb,Q03431,pth1r_human
 pth1r_human,PTH1R,PTH1,Parathyroid hormone,B1,Human,Cryo-EM,8FLR,-,2.9,R,Active,100,61,Gs,αs,DNGs: DN Gαs subunit,59,PTHrP[1-36],Peptide,Agonist,,Nanobody-35,,,,"PTH (Human)
 PTH (Rat)
 PTHrP-(1-36) (Human)
 TIP39 (Human)
 PTH (Mouse)
-PTHrP (Human)",Peptide,No,No,"Cary BP, Gerrard EJ, Belousoff MJ, Fletcher MM, Jiang Y, Russell IC, Piper SJ, Wootten D, Sexton PM",10.1016/J.STR.2023.04.002,2023-04-26,F,0.43526170798898073,0.8154703076551625,2.908123407621762,../data/align_pdb//8flr_aligned.pdb,Q03431,pth1r_human
+PTHrP (Human)",Peptide,No,No,"Cary BP, Gerrard EJ, Belousoff MJ, Fletcher MM, Jiang Y, Russell IC, Piper SJ, Wootten D, Sexton PM",10.1016/J.STR.2023.04.002,2023-04-26,F,0.43526170798898073,0.815470307655162,2.9081234076218743,../data/align_pdb//8flr_aligned.pdb,Q03431,pth1r_human
 pth1r_human,PTH1R,PTH1,Parathyroid hormone,B1,Human,Cryo-EM,8FLS,-,3.1,R,Active,100,61,Gs,αs,DN Gαs protein,59,abaloparatide,Small molecule,Agonist,,Nanobody-35,,,,"PTH (Human)
 PTH (Rat)
 PTHrP-(1-36) (Human)
 TIP39 (Human)
 PTH (Mouse)
-PTHrP (Human)",Peptide,No,No,"Cary BP, Gerrard EJ, Belousoff MJ, Fletcher MM, Jiang Y, Russell IC, Piper SJ, Wootten D, Sexton PM",10.1016/J.STR.2023.04.002,2023-04-26,F,0.43370165745856354,0.80860081677644,3.029538519949225,../data/align_pdb//8fls_aligned.pdb,Q03431,pth1r_human
+PTHrP (Human)",Peptide,No,No,"Cary BP, Gerrard EJ, Belousoff MJ, Fletcher MM, Jiang Y, Russell IC, Piper SJ, Wootten D, Sexton PM",10.1016/J.STR.2023.04.002,2023-04-26,F,0.43370165745856354,0.8086008167764409,3.02953851994955,../data/align_pdb//8fls_aligned.pdb,Q03431,pth1r_human
 pth1r_human,PTH1R,PTH1,Parathyroid hormone,B1,Human,Cryo-EM,8FLT,-,3.0,R,Active,100,44,Gs,αs,DN Gαs protein,59,M-PTH(1-14),Peptide,Agonist,,Nanobody-35,,,,"PTH (Human)
 PTH (Rat)
 PTHrP-(1-36) (Human)
 TIP39 (Human)
 PTH (Mouse)
-PTHrP (Human)",Peptide,No,No,"Cary BP, Gerrard EJ, Belousoff MJ, Fletcher MM, Jiang Y, Russell IC, Piper SJ, Wootten D, Sexton PM",10.1016/J.STR.2023.04.002,2023-04-26,F,0.4699248120300752,0.6590814134452271,1.657112637656088,../data/align_pdb//8flt_aligned.pdb,Q03431,pth1r_human
+PTHrP (Human)",Peptide,No,No,"Cary BP, Gerrard EJ, Belousoff MJ, Fletcher MM, Jiang Y, Russell IC, Piper SJ, Wootten D, Sexton PM",10.1016/J.STR.2023.04.002,2023-04-26,F,0.4699248120300752,0.6590814134452271,1.657112637655988,../data/align_pdb//8flt_aligned.pdb,Q03431,pth1r_human
 pth1r_human,PTH1R,PTH1,Parathyroid hormone,B1,Human,Cryo-EM,8FLU,-,2.8,R,Active,100,61,Gs,αs,DN Gs protein,58,Long-acting parathyroid hormone analog,Peptide,Agonist,,Nanobody-35,,,,"PTH (Human)
 PTH (Rat)
 PTHrP-(1-36) (Human)
 TIP39 (Human)
 PTH (Mouse)
-PTHrP (Human)",Peptide,No,No,"Cary BP, Gerrard EJ, Belousoff MJ, Fletcher MM, Jiang Y, Russell IC, Piper SJ, Wootten D, Sexton PM",10.1016/J.STR.2023.04.002,2023-04-26,F,0.43526170798898073,0.7944057897463835,3.2589829403406254,../data/align_pdb//8flu_aligned.pdb,Q03431,pth1r_human
+PTHrP (Human)",Peptide,No,No,"Cary BP, Gerrard EJ, Belousoff MJ, Fletcher MM, Jiang Y, Russell IC, Piper SJ, Wootten D, Sexton PM",10.1016/J.STR.2023.04.002,2023-04-26,F,0.43526170798898073,0.7944057897463829,3.258982940341579,../data/align_pdb//8flu_aligned.pdb,Q03431,pth1r_human
 pth1r_human,PTH1R,PTH1,Parathyroid hormone,B1,Human,Cryo-EM,8GW8,-,2.9,R,Active,100,37,Gs,αs,Mini-Gs (short isoform of Gαs),58,PCO371,Small molecule,Agonist,,Nanobody-35,,,,"PTH (Human)
 PTH (Rat)
 PTHrP-(1-36) (Human)
 TIP39 (Human)
 PTH (Mouse)
-PTHrP (Human)",Peptide,No,No,"Kobayashi K, Kawakami K, Kusakizako T, Tomita A, Nishimura M, Sawada K, Okamoto HH, Hiratsuka S, Nakamura G, Kuwabara R, Noda H, Muramatsu H, Shimizu M, Taguchi T, Inoue A, Murata T, Nureki O",10.1038/S41586-023-06169-3,2023-06-14,E,0.5045454545454545,0.45730555543074236,3.8755886432164615,../data/align_pdb//8gw8_aligned.pdb,Q03431,pth1r_human
+PTHrP (Human)",Peptide,No,No,"Kobayashi K, Kawakami K, Kusakizako T, Tomita A, Nishimura M, Sawada K, Okamoto HH, Hiratsuka S, Nakamura G, Kuwabara R, Noda H, Muramatsu H, Shimizu M, Taguchi T, Inoue A, Murata T, Nureki O",10.1038/S41586-023-06169-3,2023-06-14,E,0.5045454545454545,0.45730555543074236,3.87558864321641,../data/align_pdb//8gw8_aligned.pdb,Q03431,pth1r_human
 pth1r_human,PTH1R,PTH1,Parathyroid hormone,B1,Human,Cryo-EM,8HA0,-,2.6,R,Active,100,60,Gs,αs,"mDNGαs: Gi N-term/AHD, G226A/A366S, Gβ1-SmBiT",60,PTH,Small molecule,Agonist,,Nanobody-35,"Cholesterol
 Palmitic acid",Lipid,Cofactor,"PTH (Human)
 PTH (Rat)
 PTHrP-(1-36) (Human)
 TIP39 (Human)
 PTH (Mouse)
-PTHrP (Human)",Peptide,No,No,"Zhao LH, Yuan QN, Dai AT, He XH, Chen CW, Zhang C, Xu YW, Zhou Y, Wang MW, Yang DH, Xu HE",10.1038/S41401-022-01032-Z,2022-12-21,F,0.42618384401114207,0.8101249121890938,2.871562154487947,../data/align_pdb//8ha0_aligned.pdb,Q03431,pth1r_human
+PTHrP (Human)",Peptide,No,No,"Zhao LH, Yuan QN, Dai AT, He XH, Chen CW, Zhang C, Xu YW, Zhou Y, Wang MW, Yang DH, Xu HE",10.1038/S41401-022-01032-Z,2022-12-21,F,0.42618384401114207,0.8101249121890937,2.8715621544893866,../data/align_pdb//8ha0_aligned.pdb,Q03431,pth1r_human
 pth1r_human,PTH1R,PTH1,Parathyroid hormone,B1,Human,Cryo-EM,8JR9,-,2.6,R,Active,100,43,Gs,αs,"bovine Gs/human Gi chimera, 8 stabilizing muts",59,PCO371,Small molecule,Agonist,,Nanobody-35,,,,"PTH (Human)
 PTH (Rat)
 PTHrP-(1-36) (Human)
 TIP39 (Human)
 PTH (Mouse)
-PTHrP (Human)",Peptide,No,No,"Zhao LH, He Q, Yuan Q, Gu Y, He X, Shan H, Li J, Wang K, Li Y, Hu W, Wu K, Shen J, Xu HE",10.1038/S41586-023-06467-W,2023-08-02,E,0.4666666666666667,0.6031564891244304,2.3047754653992305,../data/align_pdb//8jr9_aligned.pdb,Q03431,pth1r_human
+PTHrP (Human)",Peptide,No,No,"Zhao LH, He Q, Yuan Q, Gu Y, He X, Shan H, Li J, Wang K, Li Y, Hu W, Wu K, Shen J, Xu HE",10.1038/S41586-023-06467-W,2023-08-02,E,0.4666666666666667,0.6031564891244303,2.3047754653993815,../data/align_pdb//8jr9_aligned.pdb,Q03431,pth1r_human
 pth1r_human,PTH1R,PTH1,Parathyroid hormone,B1,Human,Cryo-EM,8YFO,-,2.7,R,Active,100,50,Gs,αs,Gs heterotrimer; α5 tail QRMHLRQYELL = Gnas2,60,Ac-LA-PTH,Peptide,Agonist,,Nanobody-35,,,,"PTH (Human)
 PTH (Rat)
 PTHrP-(1-36) (Human)
 TIP39 (Human)
 PTH (Mouse)
-PTHrP (Human)",Peptide,No,No,-,-,2025-09-03,F,0.4414715719063545,0.7056118184304757,2.4562788547032164,../data/align_pdb//8yfo_aligned.pdb,Q03431,pth1r_human
+PTHrP (Human)",Peptide,No,No,-,-,2025-09-03,F,0.4414715719063545,0.7056118184304759,2.4562788547034597,../data/align_pdb//8yfo_aligned.pdb,Q03431,pth1r_human
 pth1r_human,PTH1R,PTH1,Parathyroid hormone,B1,Human,Cryo-EM,8YG4,-,2.6,R,Active,100,48,Gs,αs,-,60,LA-PTH-R1,Peptide,Agonist,,Nanobody-35,,,,"PTH (Human)
 PTH (Rat)
 PTHrP-(1-36) (Human)
 TIP39 (Human)
 PTH (Mouse)
-PTHrP (Human)",Peptide,No,No,-,-,2025-09-03,F,0.43205574912891986,0.6870679443265675,2.2550936343014523,../data/align_pdb//8yg4_aligned.pdb,Q03431,pth1r_human
+PTHrP (Human)",Peptide,No,No,-,-,2025-09-03,F,0.43205574912891986,0.6870679443265676,2.255093634301682,../data/align_pdb//8yg4_aligned.pdb,Q03431,pth1r_human
 pth1r_human,PTH1R,PTH1,Parathyroid hormone,B1,Human,Cryo-EM,9LXP,-,3.2,R,Active,100,51,Beta,Beta-arrestin-1,-,83,Long-acting parathyroid hormone analog,Peptide,Agonist,,,,,,"PTH (Human)
 PTH (Rat)
 PTHrP-(1-36) (Human)
 TIP39 (Human)
 PTH (Mouse)
-PTHrP (Human)",Peptide,No,No,-,-,2026-03-04,E,0.4276315789473684,0.6843034775630553,2.7462493170011717,../data/align_pdb//9lxp_aligned.pdb,Q03431,pth1r_human
+PTHrP (Human)",Peptide,No,No,-,-,2026-03-04,E,0.4276315789473684,0.6843034775630551,2.7462493170015017,../data/align_pdb//9lxp_aligned.pdb,Q03431,pth1r_human
 pth1r_human,PTH1R,PTH1,Parathyroid hormone,B1,Human,Cryo-EM,9LZ1,-,3.2,R,Active,100,46,Beta,Beta-arrestin-1,-,83,Long-acting parathyroid hormone analog,Peptide,Agonist,,,,,,"PTH (Human)
 PTH (Rat)
 PTHrP-(1-36) (Human)
 TIP39 (Human)
 PTH (Mouse)
-PTHrP (Human)",Peptide,No,No,-,-,2026-03-11,D,0.45454545454545453,0.662601530053439,1.6193075787565763,../data/align_pdb//9lz1_aligned.pdb,Q03431,pth1r_human
+PTHrP (Human)",Peptide,No,No,-,-,2026-03-11,D,0.45454545454545453,0.6626015300534392,1.619307578756746,../data/align_pdb//9lz1_aligned.pdb,Q03431,pth1r_human
 pth1r_human,PTH1R,PTH1,Parathyroid hormone,B1,Human,Cryo-EM,9LXR,-,3.1,R,Active,100,50,Beta,Beta-arrestin-1,-,83,Long-acting parathyroid hormone analog,Peptide,Agonist,,,,,,"PTH (Human)
 PTH (Rat)
 PTHrP-(1-36) (Human)
 TIP39 (Human)
 PTH (Mouse)
-PTHrP (Human)",Peptide,No,No,-,-,2025-09-10,E,0.43434343434343436,0.6885862968518571,2.5044212033038717,../data/align_pdb//9lxr_aligned.pdb,Q03431,pth1r_human
+PTHrP (Human)",Peptide,No,No,-,-,2025-09-10,E,0.43434343434343436,0.6885862968518571,2.5044212033035063,../data/align_pdb//9lxr_aligned.pdb,Q03431,pth1r_human
 pth1r_human,PTH1R,PTH1,Parathyroid hormone,B1,Human,Cryo-EM,9LY2,-,3.1,R,Active,100,57,Beta,Beta-arrestin-1,-,80,Long-acting parathyroid hormone analog,Peptide,Agonist,,,,,,"PTH (Human)
 PTH (Rat)
 PTHrP-(1-36) (Human)
 TIP39 (Human)
 PTH (Mouse)
-PTHrP (Human)",Peptide,No,No,-,-,2026-03-04,E,0.41297935103244837,0.7346430644726226,3.3064832009175844,../data/align_pdb//9ly2_aligned.pdb,Q03431,pth1r_human
+PTHrP (Human)",Peptide,No,No,-,-,2026-03-04,E,0.41297935103244837,0.7346430644726225,3.3064832009176652,../data/align_pdb//9ly2_aligned.pdb,Q03431,pth1r_human
 pth1r_human,PTH1R,PTH1,Parathyroid hormone,B1,Human,Cryo-EM,9LY3,-,3.4,R,Active,100,55,Beta,Beta-arrestin-1,Full-length β-arrestin-1,80,Long-acting parathyroid hormone analog,Peptide,Agonist,,,,,,"PTH (Human)
 PTH (Rat)
 PTHrP-(1-36) (Human)
 TIP39 (Human)
 PTH (Mouse)
-PTHrP (Human)",Peptide,No,No,-,-,2026-03-04,E,0.425531914893617,0.7236135984043831,3.213261819659676,../data/align_pdb//9ly3_aligned.pdb,Q03431,pth1r_human
+PTHrP (Human)",Peptide,No,No,-,-,2026-03-04,E,0.425531914893617,0.7236135984043827,3.2132618196595053,../data/align_pdb//9ly3_aligned.pdb,Q03431,pth1r_human
 pth1r_human,PTH1R,PTH1,Parathyroid hormone,B1,Human,Cryo-EM,9LZ0,-,3.8,R,Active,100,46,Beta,Beta-arrestin-1,-,83,Long-acting parathyroid hormone analog,Peptide,Agonist,,,,,,"PTH (Human)
 PTH (Rat)
 PTHrP-(1-36) (Human)
 TIP39 (Human)
 PTH (Mouse)
-PTHrP (Human)",Peptide,No,No,-,-,2026-03-18,E,0.45454545454545453,0.6405209205768313,2.311531867597773,../data/align_pdb//9lz0_aligned.pdb,Q03431,pth1r_human
+PTHrP (Human)",Peptide,No,No,-,-,2026-03-18,E,0.45454545454545453,0.6405209205768312,2.311531867597749,../data/align_pdb//9lz0_aligned.pdb,Q03431,pth1r_human
 pth1r_human,PTH1R,PTH1,Parathyroid hormone,B1,Human,Cryo-EM,9LZ2,-,3.0,R,Active,100,46,Beta,Beta-arrestin-1,β-arr1 stabilized by Fab30,83,Long-acting parathyroid hormone analog,Peptide,Agonist,,,,,,"PTH (Human)
 PTH (Rat)
 PTHrP-(1-36) (Human)
 TIP39 (Human)
 PTH (Mouse)
-PTHrP (Human)",Peptide,No,No,-,-,2026-03-11,E,0.4548736462093863,0.6633513175454385,1.5944027536434306,../data/align_pdb//9lz2_aligned.pdb,Q03431,pth1r_human
+PTHrP (Human)",Peptide,No,No,-,-,2026-03-11,E,0.4548736462093863,0.6633513175454385,1.5944027536433618,../data/align_pdb//9lz2_aligned.pdb,Q03431,pth1r_human
 pth1r_human,PTH1R,PTH1,Parathyroid hormone,B1,Human,X-ray,6FJ3,-,2.5,A,Inactive,0,61,-,-,-,-,ePTH,Peptide,Agonist (partial),GlgA glycogen synthase,,"Oleic acid
 Acetic acid
 Chloride ion
@@ -1085,7 +1085,7 @@ PTH (Rat)
 PTHrP-(1-36) (Human)
 TIP39 (Human)
 PTH (Mouse)
-PTHrP (Human)",Peptide,No,No,"Ehrenmann J, Schoppe J, Klenk C, Rappas M, Kummer L, Dore AS, Pluckthun A",10.1038/S41594-018-0151-4,2018-11-21,A,0.4375,0.7837832472677607,3.3437525875241483,../data/align_pdb//6fj3_aligned.pdb,Q03431,pth1r_human
+PTHrP (Human)",Peptide,No,No,"Ehrenmann J, Schoppe J, Klenk C, Rappas M, Kummer L, Dore AS, Pluckthun A",10.1038/S41594-018-0151-4,2018-11-21,A,0.4375,0.7837832472677616,3.3437525875252274,../data/align_pdb//6fj3_aligned.pdb,Q03431,pth1r_human
 pth2r_human,PTH2R,PTH2,Parathyroid hormone,B1,Human,Cryo-EM,7F16,-,2.8,R,Active,100,68,Gs,αs,DN human Gs: 8 stabilizing mutations,58,Tuberoinfundibular peptide of 39 residues,Peptide,Agonist,,Nanobody-35,"Cholesterol
 Palmitic acid",Lipid,Cofactor,"PTH (Human)
 PTH (Rat)
@@ -1094,19 +1094,19 @@ TIP39 (Human)
 PTHrP-(1-34) (human) (Human)
 TIP39 (Mouse)
 PTH (Mouse)
-PTHrP (Human)",Peptide,No,No,"Wang X, Cheng X, Zhao L, Wang Y, Ye C, Zou X, Dai A, Cong Z, Chen J, Zhou Q, Xia T, Jiang H, Xu HE, Yang D, Wang MW",10.1073/PNAS.2101279118,2021-08-18,A,0.3803191489361702,0.7863513474989996,3.7061409590637227,../data/align_pdb//7f16_aligned.pdb,P49190,pth2r_human
+PTHrP (Human)",Peptide,No,No,"Wang X, Cheng X, Zhao L, Wang Y, Ye C, Zou X, Dai A, Cong Z, Chen J, Zhou Q, Xia T, Jiang H, Xu HE, Yang D, Wang MW",10.1073/PNAS.2101279118,2021-08-18,A,0.3803191489361702,0.7863513474989992,3.706140959064497,../data/align_pdb//7f16_aligned.pdb,P49190,pth2r_human
 sctr_human,SCTR,secretin,Glucagon,B1,Human,Cryo-EM,6WI9,/structure/refined/6WI9,4.3,R,Active,100,83,Gs,αs,DNGαsv2: A366S mutation,49,SECRETIN,Protein,Agonist,,Nanobody-35,,,,"VIP (Human)
 secretin (Pig)
 secretin (Mouse)","Peptide
-Protein",No,No,"Dong M, Deganutti G, Piper SJ, Liang YL, Khoshouei M, Belousoff MJ, Harikumar KG, Reynolds CA, Glukhova A, Furness SGB, Christopoulos A, Danev R, Wootten D, Sexton PM, Miller LJ",10.1038/S41467-020-17791-4,2020-08-12,F,0.4592391304347826,0.8135419973145509,2.640256559562005,../data/align_pdb//6wi9_aligned.pdb,P47872,sctr_human
+Protein",No,No,"Dong M, Deganutti G, Piper SJ, Liang YL, Khoshouei M, Belousoff MJ, Harikumar KG, Reynolds CA, Glukhova A, Furness SGB, Christopoulos A, Danev R, Wootten D, Sexton PM, Miller LJ",10.1038/S41467-020-17791-4,2020-08-12,F,0.4592391304347826,0.8135419973145507,2.64025655956226,../data/align_pdb//6wi9_aligned.pdb,P47872,sctr_human
 sctr_human,SCTR,secretin,Glucagon,B1,Human,Cryo-EM,6WZG,/structure/refined/6WZG,2.3,R,Active,100,86,Gs,αs,DNGasv2: A366S mutation,61,SECRETIN,Protein,Agonist,,Nanobody-35,,,,"VIP (Human)
 secretin (Pig)
 secretin (Mouse)","Peptide
-Protein",No,No,"Dong M, Deganutti G, Piper SJ, Liang YL, Khoshouei M, Belousoff MJ, Harikumar KG, Reynolds CA, Glukhova A, Furness SGB, Christopoulos A, Danev R, Wootten D, Sexton PM, Miller LJ",10.1038/S41467-020-17791-4,2020-08-12,B,0.45646437994722955,0.8289461197475663,2.98629121541173,../data/align_pdb//6wzg_aligned.pdb,P47872,sctr_human
+Protein",No,No,"Dong M, Deganutti G, Piper SJ, Liang YL, Khoshouei M, Belousoff MJ, Harikumar KG, Reynolds CA, Glukhova A, Furness SGB, Christopoulos A, Danev R, Wootten D, Sexton PM, Miller LJ",10.1038/S41467-020-17791-4,2020-08-12,B,0.45646437994722955,0.8289461197475659,2.986291215411784,../data/align_pdb//6wzg_aligned.pdb,P47872,sctr_human
 sctr_human,SCTR,secretin,Glucagon,B1,Human,Cryo-EM,7D3S,/structure/refined/7D3S,2.9,R,Active,100,60,Gs,αs,"Mini-Gs: AHD reverted, but not resolved",58,SECRETIN,Protein,Agonist,,Nanobody-35,,,,"VIP (Human)
 secretin (Pig)
 secretin (Mouse)","Peptide
-Protein",No,No,"Fukuhara S, Kobayashi K, Kusakizako T, Iida W, Kato M, Shihoya W, Nureki O",10.1016/J.BBRC.2020.08.042,2020-11-04,B,0.5112781954887218,0.6558509721901403,1.3575956898898234,../data/align_pdb//7d3s_aligned.pdb,P47872,sctr_human
+Protein",No,No,"Fukuhara S, Kobayashi K, Kusakizako T, Iida W, Kato M, Shihoya W, Nureki O",10.1016/J.BBRC.2020.08.042,2020-11-04,B,0.5112781954887218,0.6558509721901398,1.3575956898899058,../data/align_pdb//7d3s_aligned.pdb,P47872,sctr_human
 vipr1_human,VIPR1,VPAC1,VIP and PACAP,B1,Human,Cryo-EM,6VN7,/structure/refined/6VN7,3.2,R,Active,100,57,Gs,αs,DN Gs: 8 muts; C-term HiBiT fusion,61,PACAP-27 (Human),Protein,Agonist,,Nanobody-35,"Cholesterol
 Palmitic acid",Lipid,Cofactor,"VIP (Human)
 PACAP-27 (Human)
@@ -1119,7 +1119,7 @@ GHRH (Rat)
 secretin (Pig)
 secretin (Mouse)
 PHI (Mouse)","Peptide
-Protein",No,No,"Duan J, Shen DD, Zhou XE, Bi P, Liu QF, Tan YX, Zhuang YW, Zhang HB, Xu PY, Huang SJ, Ma SS, He XH, Melcher K, Zhang Y, Xu HE, Jiang Y",10.1038/S41467-020-17933-8,2020-09-02,A,0.5437262357414449,0.6495969101262866,1.3567202066438147,../data/align_pdb//6vn7_aligned.pdb,P32241,vipr1_human
+Protein",No,No,"Duan J, Shen DD, Zhou XE, Bi P, Liu QF, Tan YX, Zhuang YW, Zhang HB, Xu PY, Huang SJ, Ma SS, He XH, Melcher K, Zhang Y, Xu HE, Jiang Y",10.1038/S41467-020-17933-8,2020-09-02,A,0.5437262357414449,0.6495969101262865,1.3567202066439392,../data/align_pdb//6vn7_aligned.pdb,P32241,vipr1_human
 vipr1_human,VIPR1,VPAC1,VIP and PACAP,B1,Human,Cryo-EM,8E3Y,-,2.3,R,Active,100,81,Gs,αs,DNGsV2: A366S mutation,56,PACAP-27 (Human),Protein,Agonist,,Nanobody-35,,,,"VIP (Human)
 PACAP-27 (Human)
 PACAP-38 (Human)
@@ -1131,7 +1131,7 @@ GHRH (Rat)
 secretin (Pig)
 secretin (Mouse)
 PHI (Mouse)","Peptide
-Protein",No,No,"Piper SJ, Deganutti G, Lu J, Zhao P, Liang YL, Lu Y, Fletcher MM, Hossain MA, Christopoulos A, Reynolds CA, Danev R, Sexton PM, Wootten D",10.1038/S41467-022-34629-3,2022-11-23,F,0.4489247311827957,0.8173979014997852,2.9650737392514186,../data/align_pdb//8e3y_aligned.pdb,P32241,vipr1_human
+Protein",No,No,"Piper SJ, Deganutti G, Lu J, Zhao P, Liang YL, Lu Y, Fletcher MM, Hossain MA, Christopoulos A, Reynolds CA, Danev R, Sexton PM, Wootten D",10.1038/S41467-022-34629-3,2022-11-23,F,0.4489247311827957,0.8173979014997852,2.9650737392521456,../data/align_pdb//8e3y_aligned.pdb,P32241,vipr1_human
 vipr1_human,VIPR1,VPAC1,VIP and PACAP,B1,Human,Cryo-EM,8E3Z,/structure/refined/8E3Z,2.7,R,Active,100,81,Gs,αs,DNGsV2: A366S mutation,55,Vasoactive intestinal polypeptide,Small molecule,Agonist,,Nanobody-35,,,,"VIP (Human)
 PACAP-27 (Human)
 PACAP-38 (Human)
@@ -1143,7 +1143,7 @@ GHRH (Rat)
 secretin (Pig)
 secretin (Mouse)
 PHI (Mouse)","Peptide
-Protein",No,No,"Piper SJ, Deganutti G, Lu J, Zhao P, Liang YL, Lu Y, Fletcher MM, Hossain MA, Christopoulos A, Reynolds CA, Danev R, Sexton PM, Wootten D",10.1038/S41467-022-34629-3,2022-11-23,F,0.4489247311827957,0.803734797672706,2.9712618557694017,../data/align_pdb//8e3z_aligned.pdb,P32241,vipr1_human
+Protein",No,No,"Piper SJ, Deganutti G, Lu J, Zhao P, Liang YL, Lu Y, Fletcher MM, Hossain MA, Christopoulos A, Reynolds CA, Danev R, Sexton PM, Wootten D",10.1038/S41467-022-34629-3,2022-11-23,F,0.4489247311827957,0.8037347976727046,2.9712618557692894,../data/align_pdb//8e3z_aligned.pdb,P32241,vipr1_human
 vipr2_human,VIPR2,VPAC2,VIP and PACAP,B1,Human,Cryo-EM,7VQX,-,2.7,R,Active,100,82,Gs,αs,DN bovine Gs: 9 stabilizing mutations,60,PACAP-27 (Human),Protein,Agonist,,Nanobody-35,,,,"VIP (Human)
 PACAP-27 (Human)
 PACAP-38 (Human)
@@ -1154,7 +1154,7 @@ GHRH (Rat)
 secretin (Pig)
 secretin (Mouse)
 PHI (Mouse)","Peptide
-Protein",No,No,"Xu Y, Feng W, Zhou Q, Liang A, Li J, Dai A, Zhao F, Yan J, Chen CW, Li H, Zhao LH, Xia T, Jiang Y, Xu HE, Yang D, Wang MW",10.1038/S41467-022-30041-Z,2022-05-18,F,0.42382271468144045,0.7624752135060816,3.619724229299878,../data/align_pdb//7vqx_aligned.pdb,P41587,vipr2_human
+Protein",No,No,"Xu Y, Feng W, Zhou Q, Liang A, Li J, Dai A, Zhao F, Yan J, Chen CW, Li H, Zhao LH, Xia T, Jiang Y, Xu HE, Yang D, Wang MW",10.1038/S41467-022-30041-Z,2022-05-18,F,0.42382271468144045,0.7624752135060814,3.6197242293000205,../data/align_pdb//7vqx_aligned.pdb,P41587,vipr2_human
 vipr2_human,VIPR2,VPAC2,VIP and PACAP,B1,Human,Cryo-EM,7WBJ,-,3.4,R,Active,100,81,Gs,αs,DN Gs heterotrimer: Gα 9 muts incl A366S,60,PACAP-27 (Human),Protein,Agonist,,Nanobody-35,,,,"VIP (Human)
 PACAP-27 (Human)
 PACAP-38 (Human)
@@ -1165,4 +1165,4 @@ GHRH (Rat)
 secretin (Pig)
 secretin (Mouse)
 PHI (Mouse)","Peptide
-Protein",No,No,"Xu Y, Feng W, Zhou Q, Liang A, Li J, Dai A, Zhao F, Yan J, Chen CW, Li H, Zhao LH, Xia T, Jiang Y, Xu HE, Yang D, Wang MW",10.1038/S41467-022-30041-Z,2022-05-18,A,0.4178272980501393,0.7557026313338052,3.6696272010171245,../data/align_pdb//7wbj_aligned.pdb,P41587,vipr2_human
+Protein",No,No,"Xu Y, Feng W, Zhou Q, Liang A, Li J, Dai A, Zhao F, Yan J, Chen CW, Li H, Zhao LH, Xia T, Jiang Y, Xu HE, Yang D, Wang MW",10.1038/S41467-022-30041-Z,2022-05-18,A,0.4178272980501393,0.7557026313338052,3.6696272010178546,../data/align_pdb//7wbj_aligned.pdb,P41587,vipr2_human
