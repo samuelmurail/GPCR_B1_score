@@ -9,6 +9,7 @@ __pycache__/
 # Data files
 data/align_pdb/*
 data/cif_bio_assembly1/*
+data/gn_table/*
 
 # Temperorary files
 tmp*

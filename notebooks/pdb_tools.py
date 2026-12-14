@@ -1,8 +1,24 @@
 import os
+import sys
+import re
+from tqdm import tqdm
+import inspect
+
 import pdb_cpp
 from pdb_cpp import rcsb, core, alignment, geom
 from pdb_cpp.core import tmalign_ca
 
+_ENTRY_METADATA_FIELDS = [
+    "rcsb_accession_info.initial_release_date",
+    "rcsb_entry_info.resolution_combined",
+    "rcsb_entry_info.experimental_method",
+    "exptl.method",
+    "polymer_entities.rcsb_polymer_entity_container_identifiers.asym_ids",
+    "polymer_entities.rcsb_polymer_entity_container_identifiers.reference_sequence_identifiers.database_name",
+    "polymer_entities.rcsb_polymer_entity_container_identifiers.reference_sequence_identifiers.database_accession",
+    "polymer_entities.entity_poly.rcsb_entity_polymer_type",
+    "polymer_entities.entity_poly.pdbx_seq_one_letter_code",
+]
 
 def load_pdb_assembly(pdb_id, pdb_path):
     pdb_id = pdb_id.lower()
@@ -64,3 +80,87 @@ def compute_identity(seq1, seq2, print_alignment=False):
     identity = id_num / min(len(align_seqs[0]) - insert_num_1, len(align_seqs[1]) - insert_num_2)
     # coverage = (len(seq1) - insert_num_1) / len(seq1)
     return identity
+
+
+
+def _resolve_response(response):
+    """rcsbapi returns a coroutine in Jupyter on Python 3.14+; run it off the notebook's event loop."""
+    if not inspect.isawaitable(response):
+        return response
+
+    async def _await():
+        return await response
+
+    with ThreadPoolExecutor(max_workers=1) as executor:
+        return executor.submit(asyncio.run, _await()).result()
+
+
+def _entry_data_from_record(data):
+    resolution = data.get("rcsb_entry_info", {}).get("resolution_combined") or []
+    methods = data.get("exptl", [])
+    metadata = {
+        "release_date": data.get("rcsb_accession_info", {}).get("initial_release_date"),
+        "resolution": resolution[0] if resolution else None,
+        "method": methods[0].get("method") if methods else data.get("rcsb_entry_info", {}).get("experimental_method"),
+    }
+    chains = {}
+    for entity in data.get("polymer_entities", []):
+        polymer = entity.get("entity_poly", {})
+        identifiers = entity.get("rcsb_polymer_entity_container_identifiers", {})
+        reference_sequences = identifiers.get("reference_sequence_identifiers") or []
+        uniprot_ids = [
+            reference.get("database_accession")
+            for reference in reference_sequences
+            if (reference.get("database_name") or "").lower() == "uniprot"
+            and reference.get("database_accession")
+        ]
+        sequence = polymer.get("pdbx_seq_one_letter_code", "")
+        sequence_length_aa = len(re.findall(r"\([^)]*\)|[A-Z]", sequence))
+        polymer_type = polymer.get("rcsb_entity_polymer_type", "")
+        has_non_canonical_residues = (
+            polymer_type.lower() == "protein"
+            and bool(re.search(r"\([^)]*\)", sequence))
+        )
+        for asym_id in identifiers.get("asym_ids", []):
+            chains[asym_id] = {
+                "chain_type": 5 if polymer_type.lower() == "protein" else 7,
+                "polymer_type": polymer_type,
+                "entity_id": str(identifiers.get("entity_id", "")),
+                "uniprot_ids": uniprot_ids,
+                "sequence_length_aa": sequence_length_aa,
+                "has_non_canonical_residues": has_non_canonical_residues,
+                "unprocessed_entity_non_canonical_sequence": sequence,
+            }
+    return metadata, chains
+
+
+def fetch_entry_data(pdb_ids, batch_size=250):
+    """Fetch entry metadata and polymer sequences in bounded RCSB GraphQL batches."""
+    from rcsbapi.data import DataQuery
+
+    results = {}
+    batches = [
+        [str(pdb_id).upper() for pdb_id in pdb_ids[start : start + batch_size]]
+        for start in range(0, len(pdb_ids), batch_size)
+    ]
+    batch_iterator = tqdm(
+        batches,
+        desc="Fetching RCSB metadata",
+        unit="batch",
+        file=sys.stderr,
+        disable=False,
+        mininterval=0,
+        miniters=1,
+    )
+
+    for batch in batch_iterator:
+        response = _resolve_response(DataQuery(
+            input_type="entries",
+            input_ids=batch,
+            return_data_list=_ENTRY_METADATA_FIELDS,
+        ).exec(batch_size=batch_size))
+        for entry in response.get("data", {}).get("entries", []):
+            pdb_id = entry.get("rcsb_id")
+            if pdb_id:
+                results[pdb_id.upper()] = _entry_data_from_record(entry)
+    return results
