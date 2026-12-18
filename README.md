@@ -10,8 +10,8 @@ compares Cα–Cα distance matrices between **active** and **inactive**
 structures. The result is a set of inter-residue distances that best
 discriminate the two states, the basis for the score.
 
-Current dataset (GPCRdb export of 2026-12-11): **200 structures**, 16
-receptors, 176 active (`Degree active (%) >= 50`) and 24 inactive; 157
+Current dataset (GPCRdb export of 2026-12-11, plus 5 entries added by notebook
+01b): **205 structures**, 16 receptors, 181 active (`Degree active (%) >= 50`) and 24 inactive; 170
 generic positions are resolved in every structure.
 
 ## Repository layout
@@ -23,6 +23,7 @@ generic positions are resolved in every structure.
 │   ├── opm/6x18.pdb, 6x18_TMD.pdb                  # reference structure (GLP-1R, OPM-oriented) and its TMD
 │   ├── GPCRdb_structures_*.csv                     # intermediate/final tables (see pipeline below)
 │   ├── conservation_score.csv                      # per-position occupancy and conservation
+│   ├── pymol/activation_switches.pml               # PyMOL session: states + microswitches (from 06)
 │   ├── cif_bio_assembly1/   (git-ignored)          # downloaded RCSB biological assemblies
 │   ├── align_pdb/           (git-ignored)          # aligned structures, *_aligned.pdb and *_map_res.pdb
 │   └── gn_table/            (git-ignored)          # per-receptor generic-number tables from GPCRdb
@@ -78,11 +79,13 @@ UniProt and GPCRdb APIs).
 | # | Notebook | What it does | Output |
 | --- | --- | --- | --- |
 | 01 | `01_clean_databse.ipynb` | Flattens the two-row Excel header of the GPCRdb export. | `GPCRdb_structures_full.csv` |
-| 02 | `02_select_GPCR_B1.ipynb` | Downloads biological assembly 1 of each PDB entry; extracts the TMD of the reference `6x18` (chain R); identifies the receptor chain by sequence identity to the reference (with manual overrides for ambiguous entries); superimposes each structure on the reference with TM-align. Adds `receptor_chain`, `seq_identity`, `TM_score`, `RMSD`, `pdb_path`. | `cif_bio_assembly1/`, `align_pdb/*_aligned.pdb`, `GPCRdb_structures_full_TM_score.csv` |
+| 01b | `01b_add_missing_structures.ipynb` | **Temporary.** Adds class B1 entries released too late for the GPCRdb export, with metadata from the RCSB API (currently the five PTH1R constitutively active mutants 22QR/22QX/22RA/22RE/22RF). Run after 01; re-running 01 overwrites it. | appends to `GPCRdb_structures_full.csv` |
+| 02 | `02_select_GPCR_B1.ipynb` | Downloads biological assembly 1 of each PDB entry; extracts the TMD of the reference `6x18` (chain R); identifies the receptor chain by sequence identity to the reference TMD (normalised by the reference length, so a short chain cannot outscore a full receptor); superimposes each structure on the reference **TMD** with TM-align — fitting the whole chain would trade TMD accuracy for ECD overlap (median TM-score 0.94 vs 0.62). Adds `receptor_chain`, `seq_identity`, `TM_score`, `RMSD`, `pdb_path`. | `cif_bio_assembly1/`, `align_pdb/*_aligned.pdb`, `GPCRdb_structures_full_TM_score.csv` |
 | 03 | `03_Add Uniprot.ipynb` | Retrieves the UniProt accession of the receptor chain from RCSB (filtering out fusion partners such as T4 lysozyme), the UniProt entry name, and the per-residue generic-number table (GPCRdb(B) and Wootten schemes) from the GPCRdb API. | `gn_table/<entry_name>.csv`, `GPCRdb_structures_uniprots.csv` |
-| 04 | `04_map_resids_GPCR.ipynb` | Aligns each PDB receptor sequence to its UniProt sequence and writes the Wootten generic number of every residue in the B-factor column (0 = unassigned). Adds `sequence` and `seq_map`. | `align_pdb/*_map_res.pdb`, `GPCRdb_structures_uniprots_seq.csv` |
+| 04 | `04_map_resids_GPCR.ipynb` | Maps each receptor residue to its UniProt position via author numbering (the offset is estimated from a global alignment, which alone slips by one residue around engineered mutations) and writes the Wootten generic number of every residue in the B-factor column (0 = unassigned). Adds `sequence` and `seq_map`. | `align_pdb/*_map_res.pdb`, `GPCRdb_structures_uniprots_seq.csv` |
 | 05 | `05_check_conservation.ipynb` | For each generic position, counts how many structures resolve it and computes conservation (frequency of the most common residue). Plots both. | `conservation_score.csv` |
-| 06 | `06_compute all_distances.ipynb` | Keeps the positions resolved in all structures, computes Cα distance matrices, averages them over active and inactive structures, and selects the 100 most discriminating residue pairs (excluding pairs within ±4 positions of an already chosen pair). Ranks them by ROC AUC (ties broken by Cohen's *d*) and plots the ranking as a dumbbell chart plus the best 16 as box/strip panels. | `GPCRdb_structures_uniprots_with_distances.csv` (`dist X.YY-Z.WW` columns, `Active` flag) |
+| 06 | `06_compute all_distances.ipynb` | Keeps the positions resolved in all structures, computes Cα distance matrices, averages them over active and inactive structures, and selects the 100 most discriminating residue pairs (excluding pairs within ±4 generic-number positions of an already chosen pair on the same helix, and pairs whose values across structures correlate at |r| > 0.95 with one already chosen). Ranks them by ROC AUC (ties broken by Cohen's *d*) and plots the ranking as a dumbbell chart plus the best 16 as box/strip panels. | `GPCRdb_structures_uniprots_with_distances.csv` (`dist X.YY-Z.WW` columns, `Active` flag) |
+| — | *validation section* | Re-scores the same distances against a label independent of geometry (transducer bound yes/no), since GPCRdb's `Degree active (%)` is itself computed from intracellular Cα–Cα distances. | — |
 
 ### Main output
 
@@ -90,6 +93,24 @@ UniProt and GPCRdb APIs).
 entry, with the GPCRdb metadata, receptor chain, UniProt ID, alignment
 quality (`TM_score`, `RMSD`), the `Active` label and the 100 selected
 distances (Å), named by Wootten numbers (e.g. `dist 3.55-6.49`).
+
+### 3D view
+
+Notebook 06 writes `data/pymol/activation_switches.pml`, a PyMOL session that loads
+representative structures in different activation states — all already superimposed —
+and marks up the class B1 activation machinery:
+
+```bash
+pymol data/pymol/activation_switches.pml
+```
+
+Each state keeps its own colour, so a microswitch residue appears once per state and
+the motion is visible directly. Side chains are shown for the PxxG kink (6.47, 6.50),
+the HETX network (2.50, 3.50, 6.42, 7.57), the central polar network (2.60, 3.43,
+6.52, 7.49) and the conserved anchors (2.46, 3.46, 7.50). Scenes `F1`–`F6` jump
+between overview, each motif, and the top activation distances (red where the distance
+shortens on activation, blue where it lengthens). Named selections: `receptors`,
+`tmd`, `switches`, `sw_PxxG`, `sw_HETX`, `sw_central`, `sw_anchor`.
 
 ### Using the mapped structures
 

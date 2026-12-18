@@ -61,6 +61,14 @@ def align_coor(prot_coor, ref_coor, chain_1, chain_2):
 
 
 def compute_identity(seq1, seq2, print_alignment=False):
+    """Identity of seq1 to the reference seq2, normalised by the REFERENCE length.
+
+    Normalising by min(len(seq1), len(seq2)) lets a short chain that happens to match a
+    subsequence of the reference score near 1.0: an 11-residue peptide outscored the
+    receptor chain for 7KNU, and four 49-residue chains outscored it for 6E3Y/6UUN/
+    6UUS/6UVA. Dividing by the reference length makes the score a coverage-weighted
+    identity, so a fragment can never beat a full-length receptor chain.
+    """
     align_seqs = pdb_cpp.alignment.align_seq(seq1, seq2)
     if print_alignment:
         pdb_cpp.alignment.print_align_seq(align_seqs[0], align_seqs[1])
@@ -77,7 +85,7 @@ def compute_identity(seq1, seq2, print_alignment=False):
         elif align_seqs[1][i] == '-':
             insert_num_2 += 1
 
-    identity = id_num / min(len(align_seqs[0]) - insert_num_1, len(align_seqs[1]) - insert_num_2)
+    identity = id_num / (len(align_seqs[1]) - insert_num_2)
     # coverage = (len(seq1) - insert_num_1) / len(seq1)
     return identity
 
